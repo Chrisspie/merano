@@ -3,20 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Sala na przyjęcia i&nbsp;catering w&nbsp;Otwocku&nbsp;— komunie, chrzciny, urodziny | Bistro Merano</title>
-<meta name="description" content="Przyjęcia okolicznościowe w Otwocku: sala ponad 100 m² na piętrze Bistro Merano, menu szefa kuchni Łukasza Pielaka, catering okolicznościowy, firmowy i świąteczny. Sprawdź wolny termin.">
+<title>Sala na przyjęcia i catering w Otwocku — komunie, chrzciny, stypy | Bistro Merano</title>
+<meta name="description" content="Sala na przyjęcia w Otwocku dla 20–70 gości, na wyłączność, nad Bistro Merano. Komunie, chrzciny, urodziny, stypy i spotkania firmowe. Menu od 149 zł/os. z obsługą. Catering z dowozem. Sprawdź wolny termin.">
 <meta name="theme-color" content="#7a2b44">
 <!-- Po przeniesieniu na merano.pl podmień adresy w og:* i w JSON-LD na docelową domenę. -->
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pl_PL">
 <meta property="og:site_name" content="Bistro Merano">
-<meta property="og:title" content="Przyjęcia i catering w Otwocku — Bistro Merano">
-<meta property="og:description" content="Komunie, chrzciny, urodziny i spotkania firmowe w sali na piętrze Merano. Menu szefa kuchni, obsługa i catering z dowozem.">
+<meta property="og:title" content="Sala na przyjęcia i catering w Otwocku — Bistro Merano">
+<meta property="og:description" content="Komunie, chrzciny, urodziny, stypy i spotkania firmowe w sali na wyłączność nad Bistro Merano. Menu szefa kuchni, obsługa i catering z dowozem.">
 <meta property="og:url" content="https://happy-bay-010d0a503.3.azurestaticapps.net/05-przyjecia-catering.html">
 <meta property="og:image" content="https://happy-bay-010d0a503.3.azurestaticapps.net/zdjecia/sala-przyjecie.jpg">
 <meta property="og:image:alt" content="Sala Bistro Merano przygotowana na przyjęcie">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" as="image" href="zdjecia/sala-przyjecie.jpg" imagesrcset="zdjecia/sala-przyjecie-800.jpg 800w, zdjecia/sala-przyjecie.jpg 1450w" imagesizes="(max-width: 860px) 100vw, 52vw">
+<link rel="preload" as="image" href="zdjecia/sala-przyjecie.jpg" imagesrcset="zdjecia/sala-przyjecie-800.jpg 800w, zdjecia/sala-przyjecie.jpg 1450w" imagesizes="(max-width: 860px) 100vw, 50vw">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -34,11 +34,17 @@
     "addressLocality": "Otwock",
     "addressCountry": "PL"
   },
-  "hasMap": "https://www.google.com/maps/search/?api=1&query=Bistro%20Merano%20Sosnowa%203%20Otwock",
+  "areaServed": ["Otwock", "Józefów", "Karczew", "Celestynów"],
+  "hasMap": "https://www.google.com/maps/place/?q=place_id:ChIJc4MYfIkqGUcRKydgJwmicEI",
+  "openingHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday"], "opens": "10:00", "closes": "21:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Friday","Saturday"], "opens": "10:00", "closes": "23:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "11:00", "closes": "21:00"}
+  ],
   "sameAs": ["https://www.facebook.com/bistromerano", "https://www.instagram.com/meranobistro/"],
   "makesOffer": [
-    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Przyjęcia okolicznościowe w sali bankietowej", "areaServed": "Otwock"}},
-    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Catering okolicznościowy, firmowy i świąteczny", "areaServed": "Otwock i okolice"}}
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Sala na przyjęcia okolicznościowe: komunie, chrzciny, urodziny, stypy, spotkania firmowe", "areaServed": "Otwock"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Catering okolicznościowy, firmowy i świąteczny z dowozem", "areaServed": "Otwock i okolice"}}
   ]
 }
 </script>
@@ -46,27 +52,28 @@
 :root{
   --paper:#f7f2ea; --paper-2:#efe6d9; --card:#fffdf9; --ink:#2a2320; --muted:#6a5f58; --line:#e0d5c6;
   --accent:#7a2b44; --accent-deep:#561d30; --accent-soft:#f4e4e5; --on-accent:#fff8f1;
-  --gold:#b0803f; --gold-light:#e3c99f; --on-dark-muted:#cbbfb3;
+  --gold:#8a5e22; --gold-light:#e3c99f; --on-dark-muted:#cbbfb3;
   --serif:Georgia,"Times New Roman",serif; --sans:"Helvetica Neue",Arial,Helvetica,sans-serif;
   --gutter:56px; --max:1240px; --radius:18px;
   color-scheme:light;
 }
 *,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:96px}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:92px}
 body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 var(--sans);overflow-x:hidden}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit}
-h1,h2,h3,p,figure,ul,ol{margin:0}
+h1,h2,h3,p,figure,ul,ol,dl,dd{margin:0}
 h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.02em;line-height:1.08;text-wrap:balance}
-h2{font-size:clamp(34px,4.2vw,58px)}
+h2{font-size:clamp(32px,4vw,54px)}
 h3{font-size:26px;line-height:1.15}
 em{font-style:italic}
 :focus-visible{outline:3px solid var(--gold);outline-offset:4px}
 .wrap{width:min(var(--max),100% - 2*var(--gutter));margin-inline:auto}
 .kicker{font:700 11px/1.4 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
-.lead{font-size:18px;line-height:1.7;color:var(--muted);max-width:33em}
+.lead{font-size:18px;line-height:1.65;color:var(--muted);max-width:34em}
 .text{color:var(--muted);max-width:34em}
-.section{padding-block:clamp(72px,9vw,128px)}
+.section{padding-block:clamp(72px,9vw,124px)}
 .alt{background:var(--paper-2)}
 .section-head{display:grid;grid-template-columns:1.15fr 1fr;gap:24px 64px;align-items:end;margin-bottom:clamp(36px,5vw,56px)}
 .section-head h2{margin-top:14px}
@@ -75,23 +82,24 @@ em{font-style:italic}
 svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 
 /* Przyciski */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:14px;min-height:54px;padding:14px 26px;border:1px solid var(--accent);border-radius:999px;background:var(--accent);color:var(--on-accent);font:700 15px/1.2 var(--sans);text-decoration:none;cursor:pointer;transition:background-color .15s,border-color .15s,color .15s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:54px;padding:14px 26px;border:1px solid var(--accent);border-radius:999px;background:var(--accent);color:var(--on-accent);font:700 15px/1.2 var(--sans);text-decoration:none;cursor:pointer;transition:background-color .15s,border-color .15s,color .15s}
 .btn:hover{background:var(--accent-deep);border-color:var(--accent-deep)}
+.btn:disabled{opacity:.6;cursor:wait}
 .btn-ghost{background:transparent;color:var(--ink);border-color:rgba(42,35,32,.35)}
 .btn-ghost:hover{background:var(--ink);border-color:var(--ink);color:var(--paper)}
 .btn-light{background:var(--paper);border-color:var(--paper);color:var(--ink)}
 .btn-light:hover{background:var(--card);border-color:var(--card)}
 .btn-sm{min-height:44px;padding:10px 20px;font-size:14px}
-.link{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:15px;color:var(--accent);text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:4px}
+.link{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:15px;color:var(--accent);text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:3px}
 .link:hover{color:var(--accent-deep)}
-.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
 
-/* Oznaczenia danych do potwierdzenia */
+/* Oznaczenia projektu */
 .tbc{text-decoration:underline dotted var(--gold);text-decoration-thickness:2px;text-underline-offset:.2em}
 .tbc::after{content:"*";color:var(--gold);font-weight:700;margin-left:1px}
+.fill{display:inline;background:#fbe3a6;color:#4d3608;padding:0 5px;border-radius:5px;font-weight:700;font-family:var(--sans);font-size:.9em;font-style:normal;letter-spacing:0;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .clean .tbc{text-decoration:none}
 .clean .tbc::after{content:none}
-.placeholder-note{display:none}
 
 /* Pasek projektu */
 .projectbar{background:var(--ink);color:var(--on-dark-muted);font-size:13px}
@@ -103,12 +111,12 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
 .projectbar button:hover{border-color:var(--paper)}
 
 /* Nagłówek */
-.header{position:sticky;top:0;z-index:50;background:rgba(247,242,234,.93);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.header-inner{display:flex;align-items:center;gap:28px;min-height:78px}
+.header{position:sticky;top:0;z-index:50;background:rgba(247,242,234,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;gap:26px;min-height:74px}
 .brand{display:block;text-decoration:none;flex-shrink:0}
-.brand img{width:112px}
+.brand img{width:108px}
 .brand span{display:block;margin-top:2px;text-align:center;font-size:9px;letter-spacing:.32em;color:var(--muted)}
-.nav{display:flex;gap:26px;margin-left:auto;font-size:14px}
+.nav{display:flex;gap:24px;margin-left:auto;font-size:14px}
 .nav a{text-decoration:none;padding-block:6px}
 .nav a:hover{color:var(--accent)}
 .header-phone{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:15px;text-decoration:none;white-space:nowrap}
@@ -121,83 +129,110 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
 .menu-mobile nav a:hover{background:var(--paper)}
 
 /* Hero */
-.hero{padding-top:clamp(36px,5vw,72px)}
-.hero-grid{display:grid;grid-template-columns:1fr 1.04fr;gap:clamp(36px,5vw,76px);align-items:center}
-.hero h1{font-size:clamp(44px,5.7vw,82px);margin-top:20px;letter-spacing:-.03em}
-.hero h1 em{color:var(--accent)}
-.hero .lead{margin-top:26px}
-.hero-note{display:flex;align-items:center;gap:10px;margin-top:20px;font-size:14px;color:var(--muted)}
+.hero{padding-top:clamp(24px,3vw,44px)}
+.hero-grid{display:grid;grid-template-columns:1.14fr 1fr;gap:clamp(32px,4.2vw,56px);align-items:center}
+.hero h1{font-size:clamp(38px,4.3vw,64px);margin-top:16px;letter-spacing:-.03em}
+.hero h1 em{display:block;color:var(--accent)}
+.kick-rating{text-decoration:underline;text-decoration-color:rgba(42,35,32,.35);text-underline-offset:3px;color:var(--ink);white-space:nowrap}
+.kick-rating span{color:var(--gold)}
+.kick-rating:hover{color:var(--accent)}
+.hero .lead{margin-top:20px}
+.quals{display:flex;flex-wrap:wrap;gap:5px;list-style:none;padding:0;margin-top:20px}
+.quals li{display:inline-flex;align-items:center;gap:6px;padding:6px 11px 6px 8px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-size:13px;font-weight:700;white-space:nowrap}
+.quals svg{width:17px;height:17px;color:var(--accent)}
+.quick{display:grid;grid-template-columns:1fr 1fr auto;gap:10px;align-items:end;margin-top:22px;padding:12px;background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:0 12px 30px rgba(42,35,32,.08)}
+.quick label{display:grid;gap:4px;font-size:12px;font-weight:700;color:var(--muted);padding-left:4px;min-width:0}
+.quick input,.quick select{width:100%;min-height:50px;border:1px solid #d6c9b8;border-radius:12px;padding:10px 12px;font:16px/1.3 var(--sans);background:#fff;color:var(--ink)}
+.quick input:focus,.quick select:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(122,43,68,.18)}
+.quick .btn{min-height:50px;padding-inline:22px}
+.hero-alt{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:16px;font-size:14px;color:var(--muted)}
+.hero-alt a{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:var(--ink);text-decoration:none}
+.hero-alt a:hover{color:var(--accent)}
 .hero-media{position:relative}
 .hero-media img{width:100%;aspect-ratio:5/6;object-fit:cover;border-radius:var(--radius)}
-.badge{position:absolute;left:-30px;bottom:36px;display:flex;gap:14px;align-items:flex-start;max-width:290px;padding:18px 22px;background:var(--card);border-radius:16px;box-shadow:0 20px 44px rgba(42,35,32,.18);text-decoration:none}
-.badge b{display:block;font:400 20px/1.2 var(--serif)}
-.badge small{display:block;margin-top:4px;font-size:13px;color:var(--muted);line-height:1.45}
-.dot{width:10px;height:10px;margin-top:7px;border-radius:50%;background:#3f8f5b;box-shadow:0 0 0 5px rgba(63,143,91,.16);flex-shrink:0}
-.facts{display:grid;grid-template-columns:repeat(4,1fr);margin-top:clamp(48px,6vw,84px);border-top:1px solid var(--line)}
-.fact{padding:26px 24px 6px 0}
-.fact + .fact{padding-left:24px;border-left:1px solid var(--line)}
-.fact b{display:block;font:400 clamp(30px,3.2vw,44px)/1 var(--serif);letter-spacing:-.02em}
-.fact span{display:block;margin-top:10px;font-size:14px;color:var(--muted);line-height:1.5}
+.badge{position:absolute;left:-28px;bottom:32px;display:flex;gap:14px;align-items:center;max-width:300px;padding:16px 20px;background:var(--card);border-radius:16px;box-shadow:0 20px 44px rgba(42,35,32,.18);text-decoration:none}
+.badge .stars{color:var(--gold);font-size:17px;letter-spacing:1px;white-space:nowrap}
+.badge b{display:block;font:400 19px/1.25 var(--serif)}
+.badge small{display:block;margin-top:2px;font-size:13px;color:var(--muted)}
+
+/* Rozwidlenie: sala / catering */
+.fork{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:clamp(40px,5vw,64px)}
+.fork-card{display:grid;gap:8px;align-content:start;padding:28px 30px;border-radius:var(--radius);background:var(--card);border:1px solid var(--line);text-decoration:none;transition:border-color .15s,transform .15s}
+.fork-card:hover{border-color:var(--accent);transform:translateY(-3px)}
+.fork-card b{font:400 clamp(23px,2.2vw,28px)/1.2 var(--serif)}
+.fork-card .meta{font-size:15px;color:var(--muted)}
+.fork-card .go{margin-top:6px;display:inline-flex;align-items:center;gap:10px;font-weight:700;color:var(--accent)}
+.fork-card.dark{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.fork-card.dark .kicker,.fork-card.dark .go{color:var(--gold-light)}
+.fork-card.dark .meta{color:var(--on-dark-muted)}
+.fork-card.dark .tbc{text-decoration-color:var(--gold-light)}
 
 /* Sezon */
-.season{margin-top:clamp(48px,6vw,80px);background:var(--accent-deep);color:var(--on-accent)}
-.season-grid{display:grid;grid-template-columns:auto 1fr 1fr;gap:28px;align-items:stretch;padding-block:30px}
-.season-label{display:flex;align-items:center;font:700 11px/1.4 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--gold-light);padding-right:6px}
+.season{margin-top:clamp(40px,5vw,64px);background:var(--accent-deep);color:var(--on-accent)}
+.season-grid{display:grid;grid-template-columns:auto 1fr 1fr;gap:28px;align-items:stretch;padding-block:28px}
+.season-label{margin:0;display:flex;align-items:center;font:700 11px/1.4 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--gold-light);padding-right:6px}
 .season-item{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-left:28px;border-left:1px solid rgba(255,248,241,.2)}
 .season-item small{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-light);font-weight:700}
-.season-item h3{font-size:24px;margin-top:6px}
-.season-item p{font-size:14px;color:#e8d6d8;margin-top:6px;max-width:28em}
+.season-item h3{font-size:23px;margin-top:6px}
+.season-item p{font-size:14px;color:#ecd9db;margin-top:6px;max-width:30em}
+.season-item .tbc{text-decoration-color:var(--gold-light)}
+.season-item .tbc::after{color:var(--gold-light)}
 .season-item .btn{flex-shrink:0}
 
 /* Okazje */
 .occasions{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.occ{display:flex;flex-direction:column;gap:14px;padding:30px 28px 26px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);transition:border-color .15s,transform .15s}
+.occ{display:flex;flex-direction:column;gap:12px;padding:30px 28px 26px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);transition:border-color .15s,transform .15s}
 .occ:hover{border-color:var(--accent);transform:translateY(-3px)}
 .occ.featured{background:var(--accent-soft);border-color:#e6c9cd}
 .occ .meta{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
-.occ h3{font-size:30px}
+.occ h3{font-size:29px}
 .occ p{color:var(--muted);font-size:15px}
 .occ .more{margin-top:auto;padding-top:8px;display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:15px;color:var(--accent);text-decoration:none}
 .occ .more:hover{color:var(--accent-deep)}
 .occ .tag{align-self:flex-start;font-size:12px;font-weight:700;padding:5px 12px;border-radius:999px;background:var(--accent);color:var(--on-accent)}
 
 /* Sala */
-.sala-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(36px,5vw,76px);align-items:center}
-.sala-grid img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius)}
+.sala-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(36px,5vw,72px);align-items:start}
+.sala-photos{display:grid;gap:16px;position:sticky;top:100px}
+.sala-photos img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius)}
+.sala-photos .pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.sala-photos .pair img{aspect-ratio:1/1}
 .sala-grid h2{margin-top:14px}
-.sala-grid .text{margin-top:22px}
-.checks{list-style:none;padding:0;margin-top:28px;display:grid}
-.checks li{display:flex;gap:14px;align-items:flex-start;padding:13px 0;border-top:1px solid var(--line);font-size:15px}
-.checks li:last-child{border-bottom:1px solid var(--line)}
-.checks svg{color:var(--gold);margin-top:2px}
-.sala-row{display:grid;grid-template-columns:1.6fr 1fr;gap:20px;margin-top:20px}
-.sala-row figure{position:relative}
-.sala-row figure img{width:100%;height:100%;min-height:300px;max-height:420px;object-fit:cover;border-radius:var(--radius)}
-.sala-row figcaption{position:absolute;left:16px;bottom:16px;right:16px;max-width:max-content;padding:8px 14px;border-radius:999px;background:rgba(42,35,32,.78);color:var(--paper);font-size:13px}
-.visit{display:flex;flex-direction:column;justify-content:space-between;gap:24px;padding:32px;background:var(--ink);color:var(--paper);border-radius:var(--radius)}
-.visit h3{font-size:30px}
-.visit p{color:var(--on-dark-muted);margin-top:12px;font-size:15px}
-.visit .btn{align-self:flex-start}
+.sala-grid .text{margin-top:20px}
+.spec{display:grid;grid-template-columns:1fr 1fr;gap:0 28px;margin-top:28px}
+.spec div{padding:14px 0;border-top:1px solid #d9ccba}
+.spec dt{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+.spec dd{margin-top:4px;font-size:15px;line-height:1.5}
+.visit{display:flex;justify-content:space-between;align-items:center;gap:24px;margin-top:28px;padding:26px 28px;background:var(--ink);color:var(--paper);border-radius:var(--radius)}
+.visit h3{font-size:24px}
+.visit p{color:var(--on-dark-muted);margin-top:6px;font-size:15px}
+.visit .tbc{text-decoration-color:var(--gold-light)}
+.visit .btn{flex-shrink:0}
 
-/* W cenie */
-.included{display:grid;grid-template-columns:.9fr 1.3fr;gap:clamp(36px,6vw,96px);align-items:start}
+/* W cenie i dopłaty */
+.included{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(36px,6vw,88px);align-items:start}
 .included h2{margin-top:14px}
-.honest{margin-top:30px;padding:24px 26px;border-left:3px solid var(--gold);background:var(--card);border-radius:0 14px 14px 0}
-.honest b{display:block;font:400 22px/1.25 var(--serif)}
-.honest p{margin-top:8px;font-size:15px;color:var(--muted)}
-.inc-list{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 36px}
-.inc-list li{display:flex;gap:14px;padding:20px 0;border-top:1px solid var(--line)}
+.fees{margin-top:30px;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.fees h3{font-size:22px;padding:22px 24px 6px}
+.fees p.sub{padding:0 24px 14px;font-size:14px;color:var(--muted)}
+.fees table{width:100%;border-collapse:collapse;font-size:15px}
+.fees th,.fees td{padding:13px 24px;border-top:1px solid var(--line);text-align:left;font-weight:400;vertical-align:top}
+.fees td{text-align:right;font-weight:700;white-space:nowrap}
+.fees tr.free td{color:#2f6b45}
+.fees .foot{padding:14px 24px 18px;border-top:1px solid var(--line);font-size:13px;color:var(--muted);background:var(--paper)}
+.inc-list{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 32px}
+.inc-list li{display:flex;gap:14px;padding:18px 0;border-top:1px solid var(--line)}
 .inc-list svg{color:var(--accent);margin-top:3px}
 .inc-list b{display:block;font-size:16px}
-.inc-list span{display:block;font-size:14px;color:var(--muted);margin-top:4px}
+.inc-list span{display:block;font-size:14px;color:var(--muted);margin-top:3px}
 
 /* Pakiety */
 .packages{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch}
 .pkg{display:flex;flex-direction:column;padding:34px 30px 30px;background:var(--card);border:1px solid var(--line);border-radius:22px}
 .pkg .for{margin-top:8px;font-size:14px;color:var(--muted);min-height:2.9em}
-.pkg .price{margin-top:22px;font:400 50px/1 var(--serif);letter-spacing:-.02em}
+.pkg .price{margin-top:20px;font:400 50px/1 var(--serif);letter-spacing:-.02em}
 .pkg .price small{display:block;margin-top:8px;font:14px/1.4 var(--sans);color:var(--muted);letter-spacing:0}
-.pkg ul{list-style:none;padding:0;margin:26px 0 30px;display:grid;gap:14px;border-top:1px solid var(--line);padding-top:24px}
+.pkg ul{list-style:none;padding:24px 0 0;margin:24px 0 28px;display:grid;gap:14px;border-top:1px solid var(--line)}
 .pkg li b{display:block;font-size:15px}
 .pkg li span{display:block;font-size:14px;color:var(--muted);margin-top:2px}
 .pkg .btn{margin-top:auto}
@@ -210,14 +245,15 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
 .pkg-notes{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:28px}
 .pkg-notes p{font-size:14px;color:var(--muted);padding-top:16px;border-top:1px solid var(--line)}
 .pkg-notes b{display:block;color:var(--ink);font-size:15px;margin-bottom:2px}
-.menu-foot{margin-top:22px;font-size:14px;color:var(--muted)}
 
 /* Kalkulator */
-.calc{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(28px,5vw,72px);margin-top:56px;padding:clamp(26px,4.5vw,56px);background:var(--ink);color:var(--paper);border-radius:24px}
+.calc{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(28px,5vw,72px);margin-top:56px;padding:clamp(24px,4.5vw,56px);background:var(--ink);color:var(--paper);border-radius:24px}
 .calc .kicker{color:var(--gold-light)}
 .calc h3{font-size:clamp(28px,3vw,38px);margin-top:12px}
-.calc fieldset{border:0;padding:0;margin:28px 0 0;min-width:0}
+.calc fieldset{border:0;padding:0;margin:26px 0 0;min-width:0}
 .calc legend{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--on-dark-muted);margin-bottom:12px;padding:0}
+.calc .tbc{text-decoration-color:var(--gold-light)}
+.calc .tbc::after{color:var(--gold-light)}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chips label{position:relative}
 .chips input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
@@ -231,11 +267,15 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
 .stepper button:hover{background:rgba(255,255,255,.2)}
 .stepper input{width:64px;background:transparent;border:0;color:var(--paper);font:400 28px/1 var(--serif);text-align:center;-moz-appearance:textfield;appearance:textfield}
 .stepper input::-webkit-outer-spin-button,.stepper input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.opts{display:grid;gap:12px}
+.opt{display:flex;gap:12px;align-items:flex-start;font-size:15px;cursor:pointer}
+.opt input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--gold-light);flex-shrink:0}
 .result{display:flex;flex-direction:column;justify-content:center;padding:clamp(24px,3vw,36px);border-radius:18px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12)}
 .result small{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--on-dark-muted)}
-.result output{display:block;margin-top:10px;font:400 clamp(46px,5.4vw,68px)/1 var(--serif);letter-spacing:-.02em}
-.result p{margin-top:14px;font-size:14px;color:var(--on-dark-muted)}
-.result .btn{margin-top:24px;align-self:flex-start}
+.result output{display:block;margin-top:10px;font:400 clamp(46px,5.4vw,66px)/1 var(--serif);letter-spacing:-.02em}
+.result .per{margin-top:10px;font-size:15px;color:var(--paper)}
+.result p{margin-top:10px;font-size:14px;color:var(--on-dark-muted)}
+.result .btn{margin-top:22px;align-self:flex-start}
 
 /* Szef */
 .chef{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,6vw,96px);align-items:center}
@@ -244,93 +284,152 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
 .chef-media img:last-child{transform:translateY(48px)}
 .chef h2{margin-top:14px}
 .chef .text{margin-top:22px}
-.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
 .pills span{padding:8px 16px;border:1px solid var(--line);border-radius:999px;font-size:14px;background:var(--card)}
 
-/* Jak to działa */
+/* Proces i gwarancje */
 .how{background:var(--ink);color:var(--paper)}
 .how .kicker{color:var(--gold-light)}
 .how .text{color:var(--on-dark-muted)}
+.how .tbc{text-decoration-color:var(--gold-light)}
+.how .tbc::after{color:var(--gold-light)}
 .steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(255,255,255,.16)}
 .steps li{padding:30px 28px 0 0}
 .steps li + li{padding-left:28px;border-left:1px solid rgba(255,255,255,.16)}
 .steps .n{display:block;font:400 46px/1 var(--serif);color:var(--gold-light)}
-.steps h3{font-size:24px;margin-top:22px}
+.steps h3{font-size:24px;margin-top:20px}
 .steps p{margin-top:12px;font-size:15px;color:var(--on-dark-muted)}
-.steps .tbc{text-decoration-color:var(--gold-light)}
+.promise{display:grid;grid-template-columns:.85fr 1.6fr;gap:clamp(28px,5vw,72px);margin-top:64px;padding:clamp(26px,4vw,44px);border-radius:22px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12)}
+.promise h3{font-size:clamp(26px,2.6vw,34px)}
+.coord{display:flex;gap:16px;align-items:center;margin-top:24px}
+.avatar{width:58px;height:58px;border-radius:50%;background:var(--gold-light);color:var(--ink);display:grid;place-items:center;flex-shrink:0}
+.avatar svg{width:28px;height:28px}
+.coord b{display:block;font-size:16px}
+.coord div > span{display:block;font-size:14px;color:var(--on-dark-muted)}
+.promise-list{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:24px 32px}
+.promise-list li{display:flex;gap:14px}
+.promise-list svg{color:var(--gold-light);margin-top:4px}
+.promise-list b{display:block;font:400 20px/1.3 var(--serif)}
+.promise-list p{margin-top:6px;font-size:14px;color:var(--on-dark-muted)}
 
 /* Catering */
-.cat{display:grid;grid-template-columns:.95fr 1.1fr;gap:clamp(36px,6vw,96px);align-items:start}
-.cat-media{position:sticky;top:110px}
+.cat{display:grid;grid-template-columns:.9fr 1.15fr;gap:clamp(36px,6vw,88px);align-items:start}
+.cat-media{position:sticky;top:100px}
 .cat-media img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--radius)}
 .cat h2{margin-top:14px}
-.cat .text{margin-top:22px}
-.cat-types{display:grid;gap:14px;margin-top:34px}
-.cat-type{display:grid;grid-template-columns:150px 1fr;gap:20px;padding:22px 24px;background:var(--card);border:1px solid var(--line);border-radius:16px}
+.cat .text{margin-top:20px}
+.cat-types{display:grid;gap:12px;margin-top:30px}
+.cat-type{display:grid;grid-template-columns:170px 1fr;gap:20px;padding:20px 24px;background:var(--card);border:1px solid var(--line);border-radius:16px}
 .cat-type h3{font-size:22px}
+.cat-type .from{display:block;margin-top:6px;font-weight:700;font-size:14px;color:var(--accent)}
 .cat-type p{font-size:15px;color:var(--muted)}
-.logistics{list-style:none;padding:0;margin-top:30px;display:grid;grid-template-columns:1fr 1fr;gap:12px 28px}
+.levels-title{margin-top:30px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
+.levels{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:12px}
+.level{padding:18px;border:1px solid var(--line);border-radius:14px;background:var(--paper-2)}
+.level b{display:block;font-size:15px}
+.level span{display:block;font-size:13px;color:var(--muted);margin-top:4px;line-height:1.5}
+.level .p{font-weight:700;color:var(--accent);font-size:14px;margin-top:10px}
+.logistics{list-style:none;padding:0;margin-top:26px;display:grid;grid-template-columns:1fr 1fr;gap:12px 28px}
 .logistics li{display:flex;gap:12px;font-size:15px}
 .logistics svg{color:var(--gold);margin-top:2px}
 
 /* Opinie */
-.rating{display:flex;align-items:center;gap:18px;justify-self:end;text-decoration:none;padding:16px 22px;background:var(--card);border:1px solid var(--line);border-radius:16px}
+.rating{display:flex;align-items:center;gap:16px;justify-self:end;padding:16px 22px;background:var(--card);border:1px solid var(--line);border-radius:16px;text-decoration:none}
+.rating:hover{border-color:var(--accent)}
 .stars{color:var(--gold);font-size:20px;letter-spacing:2px}
-.rating b{display:block;font:400 22px/1.2 var(--serif)}
+.rating b{display:block;font:400 21px/1.25 var(--serif)}
 .rating small{font-size:13px;color:var(--muted)}
 .reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.review{display:flex;flex-direction:column;gap:16px;padding:30px 28px;border:1.5px dashed #cdbba5;border-radius:var(--radius);background:rgba(255,253,249,.6)}
+.review{display:flex;flex-direction:column;gap:14px;padding:30px 28px;border:1.5px dashed #cdbba5;border-radius:var(--radius);background:rgba(255,253,249,.6)}
 .review .q{font:400 64px/0.6 var(--serif);color:var(--gold);height:28px}
 .review b{font:400 22px/1.3 var(--serif)}
 .review p{font-size:14px;color:var(--muted)}
 .review small{margin-top:auto;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
-.reviews-foot{margin-top:30px}
+.proof-links{display:flex;flex-wrap:wrap;gap:14px 28px;margin-top:30px}
+.review.real{border:1px solid var(--line);background:var(--card)}
+.review .stars{font-size:16px;letter-spacing:2px}
+.review blockquote{margin:0}
+.review blockquote p{font:400 20px/1.45 var(--serif);color:var(--ink)}
+.reviews-note{margin-top:18px;font-size:13px;color:var(--muted)}
 
 /* FAQ */
-.faq{display:grid;grid-template-columns:.8fr 1.4fr;gap:clamp(36px,6vw,96px);align-items:start}
-.faq-head{position:sticky;top:120px}
+.faq{display:grid;grid-template-columns:.75fr 1.45fr;gap:clamp(36px,6vw,96px);align-items:start}
+.faq-head{position:sticky;top:110px}
 .faq-head h2{margin-top:14px}
 .faq-head p{margin-top:20px}
 .faq-head a{font-weight:700;color:var(--accent);text-decoration:none;white-space:nowrap}
 .faq-list details{border-top:1px solid var(--line)}
 .faq-list details:last-child{border-bottom:1px solid var(--line)}
-.faq-list summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:24px;padding:22px 0;cursor:pointer;font:400 21px/1.3 var(--serif)}
+.faq-list summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:24px;padding:20px 0;cursor:pointer;font:400 21px/1.3 var(--serif)}
 .faq-list summary::-webkit-details-marker{display:none}
-.faq-list summary::after{content:"";width:12px;height:12px;flex-shrink:0;border-right:1.6px solid var(--accent);border-bottom:1.6px solid var(--accent);transform:rotate(45deg) translateY(-4px);transition:transform .2s}
+.faq-list summary::after{content:"";width:12px;height:12px;flex-shrink:0;margin-right:4px;border-right:1.6px solid var(--accent);border-bottom:1.6px solid var(--accent);transform:rotate(45deg) translateY(-4px);transition:transform .2s}
 .faq-list details[open] summary::after{transform:rotate(-135deg) translateY(-2px)}
 .faq-list summary:hover{color:var(--accent)}
-.faq-list details p{padding:0 40px 24px 0;color:var(--muted);max-width:40em}
+.faq-list details p{padding:0 40px 22px 0;color:var(--muted);max-width:42em}
 
 /* Zapytanie */
 .ask{background:var(--accent);color:var(--on-accent)}
-.ask-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(36px,6vw,96px);align-items:start}
+.ask-grid{display:grid;grid-template-columns:.9fr 1.1fr;grid-template-areas:"intro form" "contacts form";grid-template-rows:auto 1fr;column-gap:clamp(36px,6vw,88px);align-items:start}
+.ask-intro{grid-area:intro}
+.ask-contacts{grid-area:contacts}
+.ask .form{grid-area:form}
 .ask .kicker{color:var(--gold-light)}
 .ask h2{margin-top:14px}
-.ask .lead{color:#efd9db;margin-top:22px}
+.ask .lead{color:#f0dcde;margin-top:20px}
 .ask .tbc{text-decoration-color:var(--gold-light)}
 .ask .tbc::after{color:var(--gold-light)}
-.contact-list{list-style:none;padding:0;margin-top:40px;display:grid;gap:22px}
+.coord-card{display:flex;gap:16px;align-items:center;margin-top:30px;padding:18px 20px;border-radius:16px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16)}
+.coord-card b{display:block;font-size:16px}
+.coord-card div > span{display:block;font-size:14px;color:#ecd5d8}
+.contact-list{list-style:none;padding:0;margin-top:26px;display:grid;gap:20px}
 .contact-list li{display:flex;gap:16px;align-items:flex-start}
 .contact-list svg{width:22px;height:22px;margin-top:3px;color:var(--gold-light)}
 .contact-list small{display:block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#e2c4c8}
 .contact-list a,.contact-list span{text-decoration:none;font-size:17px}
 .contact-list .big{font:400 32px/1.2 var(--serif)}
+.contact-list .note{display:block;margin-top:2px;font-size:14px;color:#ecd5d8}
 .contact-list a:hover{text-decoration:underline}
-.form{padding:clamp(24px,3.5vw,40px);background:var(--card);color:var(--ink);border-radius:24px;box-shadow:0 30px 60px rgba(40,10,20,.25)}
+.urgent{margin-top:26px;padding:16px 18px;border-left:3px solid var(--gold-light);background:rgba(0,0,0,.12);border-radius:0 12px 12px 0;font-size:15px}
+.urgent a{font-weight:700;white-space:nowrap}
+.form{padding:clamp(22px,3.5vw,40px);background:var(--card);color:var(--ink);border-radius:24px;box-shadow:0 30px 60px rgba(40,10,20,.25)}
 .form h3{font-size:28px}
 .form .sub{margin-top:6px;font-size:14px;color:var(--muted)}
-.fields{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
-.field{display:grid;gap:6px;min-width:0}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:5px;margin:20px 0 0;background:var(--paper-2);border-radius:999px;border:0;min-width:0}
+.seg legend{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.seg label{position:relative}
+.seg input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.seg span{display:flex;justify-content:center;align-items:center;min-height:44px;padding:6px 10px;border-radius:999px;font-weight:700;font-size:14px;text-align:center;line-height:1.2}
+.seg input:checked + span{background:var(--card);color:var(--accent);box-shadow:0 2px 8px rgba(42,35,32,.14)}
+.seg input:focus-visible + span{outline:3px solid var(--gold);outline-offset:2px}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.field{display:grid;gap:6px;min-width:0;align-content:start}
 .field.full{grid-column:1/-1}
 .field label{font-size:13px;font-weight:700}
 .field label small{font-weight:400;color:var(--muted)}
 .field input,.field select,.field textarea{width:100%;min-height:50px;padding:12px 14px;border:1px solid #d6c9b8;border-radius:12px;background:#fff;color:var(--ink);font:16px/1.4 var(--sans)}
-.field textarea{min-height:104px;resize:vertical}
+.field input:disabled{background:var(--paper);color:var(--muted)}
+.field textarea{min-height:96px;resize:vertical}
 .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(122,43,68,.18)}
-.form .btn{width:100%;margin-top:22px}
-.form-note{margin-top:14px;font-size:13px;color:var(--muted);text-align:center}
-.form-status{margin-top:14px;padding:14px 16px;border-radius:12px;background:#e7f2ea;color:#22492f;font-size:14px}
-.form-status[hidden]{display:none}
+.field .check{display:flex;gap:8px;align-items:center;font-size:13px;font-weight:400;color:var(--muted);cursor:pointer}
+.field .check input{width:18px;height:18px;min-height:0;margin:0;accent-color:var(--accent)}
+.more-fields{grid-column:1/-1}
+.more-fields summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:8px;min-height:40px;font-weight:700;font-size:14px;color:var(--accent)}
+.more-fields summary::-webkit-details-marker{display:none}
+.more-fields summary::before{content:"+";display:grid;place-items:center;width:22px;height:22px;border-radius:50%;border:1.5px solid currentColor;font-size:15px;line-height:1}
+.more-fields[open] summary::before{content:"−"}
+.more-fields .fields{margin-top:10px}
+.form .btn[type=submit]{width:100%;margin-top:20px}
+.sla{display:flex;gap:10px;align-items:flex-start;margin-top:14px;font-size:14px}
+.sla svg{color:var(--accent);margin-top:1px}
+.form-note{margin-top:10px;font-size:12.5px;color:var(--muted)}
+.success{padding:8px 0}
+.success h3{font-size:32px}
+.success p{margin-top:12px;color:var(--muted)}
+.success ul{list-style:none;padding:0;margin-top:20px;border-top:1px solid var(--line)}
+.success li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.success li span{color:var(--muted)}
+.success li b{text-align:right}
+.success .actions{margin-top:24px}
 
 /* Stopka */
 .footer{background:var(--ink);color:var(--on-dark-muted);font-size:14px}
@@ -341,10 +440,9 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
 .footer a:hover{color:var(--paper)}
 .footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-block:22px 28px;display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;font-size:12px}
 
-/* Przycisk przyklejony na telefonie */
 .sticky-cta{display:none}
 
-@media (max-width:1100px){
+@media (max-width:1180px){
   .nav,.header-phone .num{display:none}
   .menu-mobile{display:block}
   .header-inner{gap:12px}
@@ -357,20 +455,23 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
   .pkg .for{min-height:0}
   .pkg-notes{grid-template-columns:1fr}
   .footer-grid{grid-template-columns:1fr 1fr}
+  .quick{grid-template-columns:1fr 1fr}
+  .quick .btn{grid-column:1/-1}
+  .levels{grid-template-columns:1fr}
 }
 @media (max-width:860px){
   :root{--gutter:28px}
   .header .btn-sm{display:none}
-  .section-head,.hero-grid,.sala-grid,.included,.calc,.chef,.cat,.faq,.ask-grid{grid-template-columns:1fr}
-  .hero-media img{aspect-ratio:4/3}
-  .badge{position:relative;left:auto;bottom:auto;margin:-40px 14px 0;max-width:none}
-  .facts{grid-template-columns:1fr 1fr}
-  .fact:nth-child(3){padding-left:0;border-left:0}
-  .fact:nth-child(n+3){border-top:1px solid var(--line)}
+  .section-head,.hero-grid,.sala-grid,.included,.calc,.chef,.cat,.faq,.ask-grid,.promise{grid-template-columns:1fr}
+  .ask-grid{grid-template-areas:"intro" "form" "contacts";row-gap:28px}
+  .coord-card{margin-top:8px}
+  .hero-media img{aspect-ratio:16/10}
+  .badge{position:relative;left:auto;bottom:auto;margin:-34px 14px 0;max-width:none}
+  .fork{grid-template-columns:1fr}
   .season-grid{grid-template-columns:1fr;gap:22px}
   .season-item{padding-left:0;border-left:0;flex-direction:column;align-items:flex-start}
   .season-item + .season-item{padding-top:22px;border-top:1px solid rgba(255,248,241,.2)}
-  .sala-row{grid-template-columns:1fr}
+  .sala-photos{position:static}
   .inc-list{grid-template-columns:1fr}
   .steps{grid-template-columns:1fr 1fr;gap:0}
   .steps li:nth-child(3){padding-left:0;border-left:0}
@@ -380,6 +481,7 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
   .faq-head{position:static}
   .reviews{grid-template-columns:1fr}
   .rating{justify-self:start}
+  .visit{flex-direction:column;align-items:flex-start}
   .sticky-cta{display:grid;grid-template-columns:1fr 1.35fr;gap:8px;position:fixed;z-index:60;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));padding:8px;border-radius:999px;background:rgba(42,35,32,.95);box-shadow:0 14px 34px rgba(0,0,0,.25);transition:transform .25s,opacity .25s}
   .sticky-cta a{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;color:var(--paper)}
   .sticky-cta a.primary{background:var(--accent)}
@@ -389,18 +491,28 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
 @media (max-width:620px){
   :root{--gutter:18px}
   .projectbar{font-size:12px}
-  .brand img{width:98px}
-  .hero h1{font-size:clamp(40px,11.5vw,52px)}
-  .lead{font-size:17px}
-  .actions .btn{width:100%}
+  .brand img{width:96px}
+  .header-inner{min-height:66px}
+  .hero{padding-top:22px}
+  .hero h1{font-size:clamp(36px,10.4vw,46px)}
+  .hero .lead{font-size:16.5px;margin-top:16px}
+  .quals{margin-top:18px;gap:6px}
+  .quals li{font-size:13px;padding:6px 12px 6px 9px}
+  .quick{margin-top:18px;padding:10px;gap:8px}
   .occasions{grid-template-columns:1fr}
   .occ{padding:26px 22px 22px}
+  .spec{grid-template-columns:1fr}
+  .fees th,.fees td{padding:12px 16px}
+  .fees h3{padding:20px 16px 6px}
+  .fees p.sub{padding:0 16px 14px}
+  .fees .foot{padding:14px 16px 16px}
+  .fees td{white-space:normal}
   .chef-media img:last-child{transform:translateY(32px)}
   .chef-media{padding-bottom:32px}
   .steps{grid-template-columns:1fr}
   .steps li,.steps li + li{padding:24px 0 0;border-left:0;margin-top:24px;border-top:1px solid rgba(255,255,255,.16)}
   .steps li:first-child{margin-top:0;border-top:0}
-  .steps{border-top:1px solid rgba(255,255,255,.16)}
+  .promise-list{grid-template-columns:1fr}
   .cat-type{grid-template-columns:1fr;gap:6px}
   .logistics{grid-template-columns:1fr}
   .steppers{grid-template-columns:1fr}
@@ -426,16 +538,18 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
   <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></symbol>
   <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
   <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4m8-4v4"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.8"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></symbol>
+  <symbol id="i-sms" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 10.5h8"/></symbol>
 </svg>
 <a class="skip" href="#tresc">Przejdź do treści</a>
 
-<div class="projectbar" role="note">
+<aside class="projectbar" aria-label="Informacja o projekcie">
   <div class="wrap">
     <a href="index.html">← Wszystkie projekty</a>
-    <p>Projekt 05 · podstrona sprzedażowa. <b>Liczby, ceny i&nbsp;obietnice z&nbsp;kropkowanym podkreśleniem*</b> są przykładowe&nbsp;— do potwierdzenia z&nbsp;Merano.</p>
-    <button type="button" id="toggle-tbc" aria-pressed="false">Ukryj oznaczenia</button>
+    <p>Projekt 05. <b>Podkreślenie kropkami*</b> = dane przykładowe do potwierdzenia, <span class="fill">[żółte pole]</span> = informacja do uzupełnienia przez Merano.</p>
+    <button type="button" id="toggle-tbc" aria-pressed="false">Ukryj oznaczenia*</button>
   </div>
-</div>
+</aside>
 
 <header class="header">
   <div class="wrap header-inner">
@@ -446,20 +560,22 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
     <nav class="nav" aria-label="Menu główne">
       <a href="#okazje">Okazje</a>
       <a href="#sala">Sala</a>
-      <a href="#menu">Menu i&nbsp;ceny</a>
+      <a href="#menu">Ceny</a>
       <a href="#catering">Catering</a>
+      <a href="#opinie">Opinie</a>
       <a href="#faq">Pytania</a>
       <a href="http://www.merano.pl/menu/">Restauracja ↗</a>
     </nav>
-    <a class="header-phone" href="tel:+48227794065" aria-label="Zadzwoń: 22 779 40 65"><svg class="i"><use href="#i-phone"/></svg><span class="num">22&nbsp;779&nbsp;40&nbsp;65</span></a>
+    <a class="header-phone" href="tel:+48227794065" data-loc="naglowek" aria-label="Zadzwoń: 22 779 40 65"><svg class="i"><use href="#i-phone"/></svg><span class="num">22&nbsp;779&nbsp;40&nbsp;65</span></a>
     <a class="btn btn-sm" href="#termin">Sprawdź termin</a>
     <details class="menu-mobile">
       <summary>Menu <span aria-hidden="true">☰</span></summary>
       <nav aria-label="Menu mobilne">
         <a href="#okazje">Okazje</a>
         <a href="#sala">Sala</a>
-        <a href="#menu">Menu i&nbsp;ceny</a>
+        <a href="#menu">Ceny</a>
         <a href="#catering">Catering</a>
+        <a href="#opinie">Opinie</a>
         <a href="#faq">Pytania</a>
         <a href="#termin">Sprawdź termin</a>
         <a href="http://www.merano.pl/menu/">Restauracja ↗</a>
@@ -472,39 +588,61 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
   <section class="hero" id="poczatek">
     <div class="wrap hero-grid">
       <div class="hero-copy">
-        <p class="kicker">Przyjęcia i&nbsp;catering · Otwock, ul.&nbsp;Sosnowa&nbsp;3</p>
-        <h1>Wasze przyjęcie w&nbsp;Otwocku. <em>Resztą zajmiemy się my.</em></h1>
-        <p class="lead">Komunia, chrzciny, urodziny albo spotkanie firmowe. Sala ponad 100&nbsp;m² na piętrze Bistro Merano, menu układane przez szefa kuchni Łukasza Pielaka i&nbsp;obsługa, dzięki której możecie po prostu świętować.</p>
-        <div class="actions">
-          <a class="btn" href="#termin">Sprawdź wolny termin <svg class="i"><use href="#i-arrow"/></svg></a>
-          <a class="btn btn-ghost" href="tel:+48227794065"><svg class="i"><use href="#i-phone"/></svg> 22&nbsp;779&nbsp;40&nbsp;65</a>
-        </div>
-        <p class="hero-note"><svg class="i"><use href="#i-clock"/></svg> <span>Odpowiadamy <span class="tbc">w&nbsp;ciągu 24&nbsp;godzin</span>, z&nbsp;wolnymi terminami i&nbsp;wstępną wyceną.</span></p>
+        <p class="kicker"><a class="kick-rating" href="#opinie"><span aria-hidden="true">★</span> 4,7 w&nbsp;Google</a> · Bistro Merano · ul.&nbsp;Sosnowa&nbsp;3, Otwock</p>
+        <h1>Sala na przyjęcia w&nbsp;Otwocku. <em><span class="tbc">Do&nbsp;70&nbsp;gości</span>, <span class="tbc">tylko dla Was</span>.</em></h1>
+        <p class="lead">Komunie, chrzciny, urodziny, stypy i&nbsp;spotkania firmowe w&nbsp;klimatyzowanej sali ponad 100&nbsp;m² nad Bistro Merano. Menu szefa kuchni z&nbsp;napojami i&nbsp;obsługą, <span class="tbc">bez opłaty za salę</span>.</p>
+        <ul class="quals" aria-label="Najważniejsze informacje">
+          <li><svg class="i"><use href="#i-check"/></svg><span class="tbc">20–70&nbsp;gości</span></li>
+          <li><svg class="i"><use href="#i-check"/></svg><span class="tbc">na wyłączność</span></li>
+          <li><svg class="i"><use href="#i-check"/></svg><span class="tbc">od 149&nbsp;zł/os.</span></li>
+          <li><svg class="i"><use href="#i-check"/></svg><span class="tbc">odpowiedź w&nbsp;24 h</span></li>
+        </ul>
+        <form class="quick" id="quick" aria-label="Szybkie sprawdzenie terminu">
+          <label>Termin przyjęcia<input type="date" id="q-data" name="q-data"></label>
+          <label>Liczba gości<select id="q-goscie" name="q-goscie">
+            <option value="">Wybierz…</option>
+            <option>do 20</option><option>20–30</option><option>30–40</option><option>40–50</option><option>50–60</option><option>60–70</option><option>ponad 70</option>
+          </select></label>
+          <button class="btn" type="submit">Sprawdź termin <svg class="i"><use href="#i-arrow"/></svg></button>
+        </form>
+        <p class="hero-alt">
+          <a href="tel:+48227794065" data-loc="hero"><svg class="i"><use href="#i-phone"/></svg>albo zadzwońcie: 22&nbsp;779&nbsp;40&nbsp;65</a>
+          <a href="#catering" data-tryb="catering">Szukacie tylko cateringu z&nbsp;dowozem? →</a>
+        </p>
       </div>
       <div class="hero-media">
-        <img src="zdjecia/sala-przyjecie.jpg" srcset="zdjecia/sala-przyjecie-800.jpg 800w, zdjecia/sala-przyjecie.jpg 1450w" sizes="(max-width: 860px) 100vw, 52vw" width="1450" height="967" alt="Sala na piętrze Bistro Merano przygotowana na rodzinne przyjęcie: długie stoły z białymi obrusami, kwiaty i balony" fetchpriority="high">
-        <a class="badge" href="#termin" data-okazja="Komunia">
-          <span class="dot" aria-hidden="true"></span>
-          <span><b>Komunie 2027&nbsp;— zapisy otwarte</b><small>Majowe niedziele rezerwujemy z&nbsp;wyprzedzeniem. Sprawdźcie swoją datę.</small></span>
+        <img src="zdjecia/sala-przyjecie.jpg" srcset="zdjecia/sala-przyjecie-800.jpg 800w, zdjecia/sala-przyjecie.jpg 1450w" sizes="(max-width: 860px) 100vw, 50vw" width="1450" height="967" alt="Sala na piętrze Bistro Merano udekorowana na rodzinne przyjęcie: długie stoły z białymi obrusami, kwiaty i balony" fetchpriority="high">
+        <a class="badge" href="#opinie">
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <span><b>4,7 / 5 w&nbsp;Google</b><small><span class="tbc">871 opinii</span> gości · przeczytajcie</small></span>
         </a>
       </div>
     </div>
-    <div class="wrap facts">
-      <div class="fact"><b>100+ m²</b><span>sali na piętrze, z&nbsp;klimatyzacją i&nbsp;nagłośnieniem</span></div>
-      <div class="fact"><b class="tbc">do 70</b><span>gości przy stołach, w&nbsp;układzie dopasowanym do Was</span></div>
-      <div class="fact"><b class="tbc">od 149&nbsp;zł</b><span>za osobę dorosłą, z&nbsp;napojami, kawą i&nbsp;herbatą</span></div>
-      <div class="fact"><b>3 miejsca</b><span>sala na piętrze, restauracja lub ogród&nbsp;— zależnie od liczby gości</span></div>
+
+    <div class="wrap fork" aria-label="Czego szukacie?">
+      <a class="fork-card" href="#sala">
+        <span class="kicker">Przyjęcie w&nbsp;naszej sali</span>
+        <b>Sala ponad 100&nbsp;m², menu szefa kuchni i&nbsp;obsługa kelnerska.</b>
+        <span class="meta"><span class="tbc">20–70&nbsp;gości</span> · <span class="tbc">od 149&nbsp;zł/os.</span> · klimatyzacja · ogród dla mniejszych grup</span>
+        <span class="go">Zobaczcie salę i&nbsp;ceny <svg class="i"><use href="#i-arrow"/></svg></span>
+      </a>
+      <a class="fork-card dark" href="#catering" data-tryb="catering">
+        <span class="kicker">Catering z&nbsp;dowozem</span>
+        <b>Nasza kuchnia u&nbsp;Was: w&nbsp;domu, w&nbsp;firmie, w&nbsp;plenerze.</b>
+        <span class="meta"><span class="tbc">od 10&nbsp;osób</span> · <span class="tbc">od 59&nbsp;zł/os.</span> · Otwock i&nbsp;okolice</span>
+        <span class="go">Zobaczcie catering <svg class="i"><use href="#i-arrow"/></svg></span>
+      </a>
     </div>
 
-    <!-- Pasek sezonowy: aktualizować co kwartał (np. styczeń: komunie, wrzesień: wigilie firmowe). -->
+    <!-- Pasek sezonowy: aktualizować co kwartał (styczeń: komunie, wrzesień: wigilie firmowe). -->
     <div class="season">
       <div class="wrap season-grid">
-        <p class="season-label">Teraz rezerwujemy</p>
+        <h2 class="season-label">Wolne terminy</h2>
         <div class="season-item">
           <div>
             <small>Grudzień 2026</small>
             <h3>Wigilie firmowe i&nbsp;catering świąteczny</h3>
-            <p>Kolacja dla zespołu w&nbsp;Merano albo świąteczne dania z&nbsp;dowozem do biura i&nbsp;domu.</p>
+            <p>Sala: wolne <span class="tbc">15 i&nbsp;18&nbsp;grudnia</span>. Catering świąteczny zamawiacie <span class="tbc">do 20&nbsp;grudnia</span>.</p>
           </div>
           <a class="btn btn-light btn-sm" href="#termin" data-okazja="Spotkanie firmowe / wigilia">Zapytaj</a>
         </div>
@@ -512,7 +650,7 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
           <div>
             <small>Maj 2027</small>
             <h3>Przyjęcia komunijne</h3>
-            <p>Najlepsze terminy znikają pierwsze. Zarezerwujcie salę, menu ustalimy później.</p>
+            <p>Wolne niedziele: <span class="tbc">9, 23 i&nbsp;30 maja</span>. Zarezerwujcie salę, menu ustalimy później.</p>
           </div>
           <a class="btn btn-light btn-sm" href="#termin" data-okazja="Komunia">Sprawdź datę</a>
         </div>
@@ -525,80 +663,83 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
       <div class="section-head">
         <div>
           <p class="kicker">Okazje</p>
-          <h2 id="okazje-h">Na jaką okazję szukacie miejsca?</h2>
+          <h2 id="okazje-h">Przyjęcia okolicznościowe w&nbsp;Otwocku. Na jaką okazję?</h2>
         </div>
-        <p class="text">Każde przyjęcie ma inny rytm: komunia zaczyna się po mszy, konsolacja potrzebuje ciszy, osiemnastka&nbsp;— miejsca do tańca. Organizujemy je od lat i&nbsp;wiemy, o&nbsp;co zapytać.</p>
+        <p class="text">Każde przyjęcie ma inny rytm: komunia zaczyna się po mszy, stypa potrzebuje ciszy, osiemnastka&nbsp;— miejsca do tańca. Organizujemy je od lat i&nbsp;wiemy, o&nbsp;co zapytać.</p>
       </div>
       <div class="occasions">
         <article class="occ featured">
-          <span class="tag">Zapisy na maj 2027</span>
+          <span class="tag">Wolne niedziele w&nbsp;maju 2027</span>
           <h3>Komunia święta</h3>
           <p>Obiad zaraz po uroczystości w&nbsp;kościele, menu dziecięce, podanie tortu i&nbsp;stół słodki. Dzieci mają swoje miejsce, dorośli&nbsp;— spokojną rozmowę.</p>
           <p class="meta">zwykle 30–60&nbsp;gości</p>
-          <a class="more" href="#termin" data-okazja="Komunia">Zapytaj o&nbsp;termin <svg class="i"><use href="#i-arrow"/></svg></a>
+          <a class="more" href="#termin" data-okazja="Komunia">Sprawdź termin komunii <svg class="i"><use href="#i-arrow"/></svg></a>
         </article>
         <article class="occ">
           <h3>Chrzciny</h3>
-          <p>Rodzinny obiad dla dziadków, chrzestnych i&nbsp;najbliższych. Bez pośpiechu, z&nbsp;miejscem na wózek i&nbsp;chwilą ciszy dla maluszka.</p>
+          <p>Rodzinny obiad dla dziadków, chrzestnych i&nbsp;najbliższych. Dania podajemy tak, żeby rodzice też zdążyli zjeść ciepłe.</p>
           <p class="meta">zwykle 15–40&nbsp;gości</p>
-          <a class="more" href="#termin" data-okazja="Chrzciny">Zapytaj o&nbsp;termin <svg class="i"><use href="#i-arrow"/></svg></a>
+          <a class="more" href="#termin" data-okazja="Chrzciny">Sprawdź termin chrzcin <svg class="i"><use href="#i-arrow"/></svg></a>
         </article>
         <article class="occ">
           <h3>Urodziny i&nbsp;jubileusze</h3>
-          <p>Osiemnastki, okrągłe urodziny, rocznice ślubu. Kolacja serwowana albo bufet&nbsp;— tak, jak lubicie się bawić.</p>
+          <p>Osiemnastki, okrągłe urodziny, rocznice ślubu. Kolacja serwowana albo bufet, z&nbsp;miejscem do tańca&nbsp;— tak, jak lubicie się bawić.</p>
           <p class="meta">zwykle 20–70&nbsp;gości</p>
-          <a class="more" href="#termin" data-okazja="Urodziny / jubileusz">Zapytaj o&nbsp;termin <svg class="i"><use href="#i-arrow"/></svg></a>
+          <a class="more" href="#termin" data-okazja="Urodziny / jubileusz">Sprawdź termin <svg class="i"><use href="#i-arrow"/></svg></a>
         </article>
         <article class="occ">
-          <h3>Spotkania firmowe</h3>
+          <h3>Spotkania firmowe i&nbsp;wigilie</h3>
           <p>Wigilie firmowe, jubileusze, szkolenia z&nbsp;lunchem i&nbsp;przerwą kawową. Menu w&nbsp;Waszym budżecie, faktura VAT.</p>
           <p class="meta">zwykle 10–70&nbsp;osób</p>
-          <a class="more" href="#termin" data-okazja="Spotkanie firmowe / wigilia">Zapytaj o&nbsp;termin <svg class="i"><use href="#i-arrow"/></svg></a>
+          <a class="more" href="#termin" data-okazja="Spotkanie firmowe / wigilia">Sprawdź termin <svg class="i"><use href="#i-arrow"/></svg></a>
         </article>
         <article class="occ">
-          <h3>Konsolacja</h3>
-          <p>Ciepły posiłek i&nbsp;spokojne miejsce po pożegnaniu bliskiej osoby. Zorganizujemy ją z&nbsp;wyczuciem, także w&nbsp;krótkim terminie.</p>
+          <h3>Stypa (konsolacja)</h3>
+          <p>Ciepły posiłek i&nbsp;spokojne miejsce po pożegnaniu bliskiej osoby. Organizujemy ją z&nbsp;wyczuciem, <span class="tbc">nawet na następny dzień</span>.</p>
           <p class="meta">wszystko ustalimy w&nbsp;jednej rozmowie</p>
-          <a class="more" href="tel:+48227794065">Zadzwońcie: 22&nbsp;779&nbsp;40&nbsp;65 <svg class="i"><use href="#i-phone"/></svg></a>
+          <a class="more" href="tel:+48227794065" data-loc="stypa">Zadzwońcie: 22&nbsp;779&nbsp;40&nbsp;65 <svg class="i"><use href="#i-phone"/></svg></a>
         </article>
         <article class="occ">
           <h3>Kameralne spotkania</h3>
           <p>Zaręczyny, rocznica, niedzielny obiad w&nbsp;większym gronie. W&nbsp;restauracji na parterze albo, w&nbsp;ciepłe miesiące, w&nbsp;ogrodzie.</p>
           <p class="meta">zwykle <span class="tbc">do 20&nbsp;gości</span></p>
-          <a class="more" href="#termin" data-okazja="Kameralne spotkanie">Zapytaj o&nbsp;termin <svg class="i"><use href="#i-arrow"/></svg></a>
+          <a class="more" href="#termin" data-okazja="Kameralne spotkanie">Sprawdź termin <svg class="i"><use href="#i-arrow"/></svg></a>
         </article>
       </div>
     </div>
   </section>
 
   <section class="section alt" id="sala" aria-labelledby="sala-h">
-    <div class="wrap">
-      <div class="sala-grid">
-        <img src="zdjecia/sala-nakryta.jpg" srcset="zdjecia/sala-nakryta-800.jpg 800w, zdjecia/sala-nakryta.jpg 1450w" sizes="(max-width: 860px) 100vw, 55vw" width="1450" height="966" alt="Sala bankietowa Merano: nakryte stoły z białymi obrusami, pokrowce na krzesłach, lampy i stanowisko bufetowe pod oknem" loading="lazy">
-        <div>
-          <p class="kicker">Sala na piętrze</p>
-          <h2 id="sala-h">Ponad 100&nbsp;m² <span class="tbc">tylko dla Waszych gości</span>.</h2>
-          <p class="text">Jasna sala nad restauracją, z&nbsp;dużymi oknami i&nbsp;osobną przestrzenią na bufet. Stoły ustawiamy pod Wasze przyjęcie: jeden długi stół, dwa rzędy albo podkowa&nbsp;— z&nbsp;miejscem na tort i&nbsp;stół słodki.</p>
-          <ul class="checks">
-            <li><svg class="i"><use href="#i-check"/></svg><span><span class="tbc">Do 70&nbsp;gości</span> przy stołach</span></li>
-            <li><svg class="i"><use href="#i-check"/></svg><span>Klimatyzacja i&nbsp;nagłośnienie</span></li>
-            <li><svg class="i"><use href="#i-check"/></svg><span>Osobne piętro, oddzielone od gości restauracji</span></li>
-            <li><svg class="i"><use href="#i-check"/></svg><span>Stanowisko bufetowe z&nbsp;podgrzewaczami</span></li>
-            <li><svg class="i"><use href="#i-check"/></svg><span><span class="tbc">Miejsce do tańca</span> na urodziny i&nbsp;jubileusze</span></li>
-          </ul>
+    <div class="wrap sala-grid">
+      <div class="sala-photos">
+        <img src="zdjecia/sala-nakryta.jpg" srcset="zdjecia/sala-nakryta-800.jpg 800w, zdjecia/sala-nakryta.jpg 1450w" sizes="(max-width: 860px) 100vw, 50vw" width="1450" height="966" alt="Sala bankietowa Merano: nakryte stoły z białymi obrusami, pokrowce na krzesłach, lampy i stanowisko bufetowe pod oknem" loading="lazy">
+        <div class="pair">
+          <img src="zdjecia/bufet-800.jpg" width="800" height="533" alt="Gość nakłada przekąski z bufetu Merano; na pierwszym planie monoporcje deserów z malinami" loading="lazy">
+          <img src="zdjecia/sala-przyjecie-800.jpg" width="800" height="533" alt="Udekorowana sala Merano z kwiatami i balonami podczas rodzinnego przyjęcia" loading="lazy">
         </div>
       </div>
-      <div class="sala-row">
-        <figure>
-          <img src="zdjecia/bufet.jpg" srcset="zdjecia/bufet-800.jpg 800w, zdjecia/bufet.jpg 1450w" sizes="(max-width: 860px) 100vw, 60vw" width="1450" height="967" alt="Gość nakłada przekąski z bufetu Merano; na pierwszym planie monoporcje deserów z malinami" loading="lazy">
-          <figcaption>Bufet na przyjęciu w&nbsp;Merano</figcaption>
-        </figure>
+      <div>
+        <p class="kicker">Sala na piętrze</p>
+        <h2 id="sala-h">Sala na przyjęcia w&nbsp;Otwocku: ponad 100&nbsp;m² <span class="tbc">na wyłączność</span>.</h2>
+        <p class="text">Jasna sala nad restauracją, z&nbsp;dużymi oknami i&nbsp;miejscem na bufet. Stoły ustawiamy pod Wasze przyjęcie: jeden długi stół, dwa rzędy albo podkowa&nbsp;— z&nbsp;miejscem na tort i&nbsp;stół słodki.</p>
+        <dl class="spec">
+          <div><dt>Liczba gości</dt><dd><span class="tbc">20–70 przy stołach</span>, <span class="tbc">do 90 na stojąco</span></dd></div>
+          <div><dt>Wyłączność</dt><dd>Osobne piętro, <span class="tbc">tylko Wasi goście</span></dd></div>
+          <div><dt>Wejście</dt><dd>Parter <span class="tbc">bez barier</span>; na piętro: <span class="fill">[schody / winda]</span></dd></div>
+          <div><dt>Parking</dt><dd><span class="fill">[gdzie i&nbsp;ile miejsc]</span></dd></div>
+          <div><dt>Klimat</dt><dd>Klimatyzacja, duże okna</dd></div>
+          <div><dt>Dźwięk i&nbsp;obraz</dt><dd>Nagłośnienie, <span class="tbc">mikrofon</span>, projektor: <span class="fill">[tak / nie]</span></dd></div>
+          <div><dt>Dla dzieci</dt><dd><span class="tbc">Krzesełka do karmienia, kącik zabaw</span></dd></div>
+          <div><dt>Taniec</dt><dd><span class="tbc">Miejsce na parkiet, własny DJ do 23:00</span></dd></div>
+          <div><dt>Dekorowanie</dt><dd>Wejście do sali <span class="tbc">2&nbsp;godziny przed przyjęciem</span></dd></div>
+          <div><dt>Ogród</dt><dd>Dla mniejszych grup, w&nbsp;ciepłe miesiące</dd></div>
+        </dl>
         <div class="visit">
           <div>
             <h3>Zobaczcie salę na żywo.</h3>
-            <p>Wpadnijcie na krótki spacer po sali&nbsp;— pokażemy układy stołów, opowiemy o&nbsp;menu i&nbsp;sprawdzimy wolne terminy. <span class="tbc">15&nbsp;minut, bez zobowiązań.</span></p>
+            <p>Krótki spacer, układy stołów i&nbsp;wolne terminy. <span class="tbc">15&nbsp;minut, bez zobowiązań.</span></p>
           </div>
-          <a class="btn btn-light" href="#termin" data-okazja="Obejrzenie sali">Umówcie wizytę <svg class="i"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-light" href="#termin" data-okazja="Obejrzenie sali">Umówcie wizytę</a>
         </div>
       </div>
     </div>
@@ -608,21 +749,33 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
     <div class="wrap included">
       <div>
         <p class="kicker">W&nbsp;cenie przyjęcia</p>
-        <h2 id="cena-h">Przyjeżdżacie na gotowe.</h2>
-        <div class="honest">
-          <b>Jasna wycena, bez niespodzianek.</b>
-          <p>W&nbsp;ofercie zobaczycie cenę za osobę i&nbsp;listę tego, co obejmuje. Dodatki, takie jak dekoracje czy przedłużenie przyjęcia, wypisujemy osobno&nbsp;— zanim cokolwiek zarezerwujecie.</p>
+        <h2 id="cena-h">Przyjeżdżacie na gotowe. Bez ukrytych kosztów.</h2>
+        <div class="fees">
+          <h3>Wszystkie dopłaty w&nbsp;jednym miejscu</h3>
+          <p class="sub">Innych opłat nie ma. Każdą z&nbsp;nich zobaczycie w&nbsp;wycenie, zanim cokolwiek zarezerwujecie.</p>
+          <table>
+            <tbody>
+              <tr class="free"><th scope="row">Wynajem sali</th><td><span class="tbc">0&nbsp;zł od 20&nbsp;osób</span></td></tr>
+              <tr class="free"><th scope="row">Obsługa, nakrycie, napoje zimne, kawa i&nbsp;herbata</th><td>w&nbsp;cenie menu</td></tr>
+              <tr class="free"><th scope="row">Podanie i&nbsp;pokrojenie Waszego tortu</th><td><span class="tbc">0&nbsp;zł</span></td></tr>
+              <tr><th scope="row">Własny alkohol (korkowe)</th><td><span class="tbc">15&nbsp;zł / os.</span></td></tr>
+              <tr><th scope="row">Przedłużenie przyjęcia</th><td><span class="tbc">300&nbsp;zł / godz.</span></td></tr>
+              <tr><th scope="row">Tort z&nbsp;Merano</th><td><span class="tbc">od 120&nbsp;zł / kg</span></td></tr>
+              <tr><th scope="row">Dekoracje: kwiaty, balony, winietki</th><td><span class="tbc">od 300&nbsp;zł</span></td></tr>
+            </tbody>
+          </table>
+          <p class="foot">Ceny brutto (z&nbsp;VAT). Dla firm wystawiamy fakturę.</p>
         </div>
       </div>
       <ul class="inc-list">
-        <li><svg class="i"><use href="#i-check"/></svg><div><b>Sala na czas przyjęcia</b><span class="tbc">Na wyłączność, bez opłaty za wynajem przy menu dla min. 20&nbsp;osób</span></div></li>
+        <li><svg class="i"><use href="#i-check"/></svg><div><b>Sala na czas przyjęcia</b><span class="tbc">Na wyłączność, bez opłaty przy menu od 20&nbsp;osób</span></div></li>
         <li><svg class="i"><use href="#i-check"/></svg><div><b>Nakrycie stołów</b><span>Obrusy, serwetki, pokrowce na krzesła i&nbsp;zastawa</span></div></li>
         <li><svg class="i"><use href="#i-check"/></svg><div><b>Obsługa kelnerska</b><span>Przez całe przyjęcie, od powitania do deseru</span></div></li>
         <li><svg class="i"><use href="#i-check"/></svg><div><b>Menu z&nbsp;szefem kuchni</b><span>Z&nbsp;daniami dla dzieci i&nbsp;gości na diecie</span></div></li>
         <li><svg class="i"><use href="#i-check"/></svg><div><b>Napoje bez limitu</b><span class="tbc">Woda, soki, napoje gazowane, kawa i&nbsp;herbata</span></div></li>
-        <li><svg class="i"><use href="#i-check"/></svg><div><b>Podanie tortu</b><span class="tbc">Własnego albo zamówionego u&nbsp;nas</span></div></li>
-        <li><svg class="i"><use href="#i-check"/></svg><div><b>Własny alkohol</b><span class="tbc">Schłodzimy i&nbsp;podamy; opłatę ustalamy przy rezerwacji</span></div></li>
-        <li><svg class="i"><use href="#i-check"/></svg><div><b>Pomoc w&nbsp;dekoracji</b><span>Kwiaty, balony, winietki&nbsp;— na życzenie</span></div></li>
+        <li><svg class="i"><use href="#i-check"/></svg><div><b>Podanie tortu</b><span>Waszego albo zamówionego u&nbsp;nas</span></div></li>
+        <li><svg class="i"><use href="#i-check"/></svg><div><b>Opiekun przyjęcia</b><span>Jedna osoba od zapytania do rozliczenia</span></div></li>
+        <li><svg class="i"><use href="#i-check"/></svg><div><b>Sprzątanie po przyjęciu</b><span>Wychodzicie, kiedy chcecie&nbsp;— resztą zajmujemy się my</span></div></li>
       </ul>
     </div>
   </section>
@@ -632,15 +785,15 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
       <div class="section-head">
         <div>
           <p class="kicker">Menu i&nbsp;ceny</p>
-          <h2 id="menu-h">Trzy sprawdzone propozycje. Każdą dopasujemy do Was.</h2>
+          <h2 id="menu-h">Menu i&nbsp;ceny przyjęć: trzy pakiety <span class="tbc">od 149&nbsp;zł/os.</span></h2>
         </div>
-        <p class="text">Ceny za osobę dorosłą, z&nbsp;napojami zimnymi, kawą i&nbsp;herbatą. Poniżej przykładowe dania&nbsp;— ostateczne menu układamy razem, z&nbsp;tego, co akurat jest w&nbsp;sezonie.</p>
+        <p class="text">Ceny brutto za osobę dorosłą, z&nbsp;napojami zimnymi, kawą, herbatą i&nbsp;obsługą. Poniżej przykładowe dania&nbsp;— ostateczne menu układamy razem, z&nbsp;tego, co akurat jest w&nbsp;sezonie.</p>
       </div>
       <div class="packages">
         <article class="pkg">
           <h3>Obiad rodzinny</h3>
-          <p class="for">Na chrzciny i&nbsp;mniejsze komunie</p>
-          <p class="price"><span class="tbc">149&nbsp;zł</span><small>za osobę · ok.&nbsp;4&nbsp;godziny</small></p>
+          <p class="for">Na chrzciny, mniejsze komunie i&nbsp;stypy</p>
+          <p class="price"><span class="tbc">149&nbsp;zł</span><small>za osobę · <span class="tbc">ok.&nbsp;4&nbsp;godziny</span></small></p>
           <ul>
             <li><b>Przystawka serwowana</b><span>np. tatar z&nbsp;łososia z&nbsp;ogórkiem i&nbsp;koprem</span></li>
             <li><b>Zupa</b><span>rosół z&nbsp;domowym makaronem albo krem sezonowy</span></li>
@@ -653,7 +806,7 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
           <span class="pkg-badge">Najczęściej wybierany</span>
           <h3>Przyjęcie</h3>
           <p class="for">Na komunie, urodziny i&nbsp;rocznice</p>
-          <p class="price"><span class="tbc">199&nbsp;zł</span><small>za osobę · ok.&nbsp;6&nbsp;godzin</small></p>
+          <p class="price"><span class="tbc">199&nbsp;zł</span><small>za osobę · <span class="tbc">ok.&nbsp;6&nbsp;godzin</span></small></p>
           <ul>
             <li><b>Wszystko z&nbsp;obiadu rodzinnego</b><span>przystawka, zupa, danie główne, deser</span></li>
             <li><b>Zimne przekąski na stołach</b><span>deska wędlin i&nbsp;serów, sałatki, pasty, pieczywo</span></li>
@@ -684,7 +837,7 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
       <form class="calc" id="kalkulator" aria-labelledby="calc-h" onsubmit="return false">
         <div>
           <p class="kicker">Kalkulator</p>
-          <h3 id="calc-h">Policzcie orientacyjny koszt przyjęcia</h3>
+          <h3 id="calc-h">Policzcie koszt przyjęcia z&nbsp;dopłatami</h3>
           <fieldset>
             <legend>Pakiet</legend>
             <div class="chips">
@@ -714,12 +867,20 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
               </div>
             </div>
           </fieldset>
+          <fieldset>
+            <legend>Dopłaty</legend>
+            <div class="opts">
+              <label class="opt"><input type="checkbox" id="x-alk" data-per-adult="15"><span>Własny alkohol (korkowe <span class="tbc">15&nbsp;zł/os. dorosłej</span>)</span></label>
+              <label class="opt"><input type="checkbox" id="x-czas" data-flat="300"><span>Przedłużenie o&nbsp;godzinę (<span class="tbc">300&nbsp;zł</span>)</span></label>
+            </div>
+          </fieldset>
         </div>
         <div class="result" aria-live="polite">
-          <small>Orientacyjny koszt</small>
-          <output id="wynik" for="dorosli dzieci">ok.&nbsp;8 760&nbsp;zł</output>
+          <small>Szacunkowy koszt całkowity</small>
+          <output id="wynik" for="dorosli dzieci">ok.&nbsp;8760&nbsp;zł</output>
+          <p class="per" id="wynik-os">ok.&nbsp;183&nbsp;zł na gościa</p>
           <p id="wynik-opis">40&nbsp;dorosłych × 199&nbsp;zł + 8&nbsp;dzieci × 99,50&nbsp;zł</p>
-          <p>Kwota orientacyjna. Dokładną wycenę wyślemy po krótkiej rozmowie o&nbsp;menu.</p>
+          <p>Brutto, z&nbsp;napojami i&nbsp;obsługą. Dokładną wycenę wyślemy po krótkiej rozmowie o&nbsp;menu.</p>
           <a class="btn btn-light" href="#termin" id="calc-send">Wyślij zapytanie z&nbsp;tą wyceną <svg class="i"><use href="#i-arrow"/></svg></a>
         </div>
       </form>
@@ -735,9 +896,9 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
       <div>
         <p class="kicker">Kto gotuje</p>
         <h2 id="szef-h">Menu Waszego przyjęcia układa szef kuchni.</h2>
-        <p class="text">Łukasz Pielak prowadzi kuchnię Merano i&nbsp;sam ustala menu przyjęć. Łączy kuchnię polską z&nbsp;fusion i&nbsp;smakami Orientu&nbsp;— tak, żeby babcia dostała swój rosół, a&nbsp;reszta stołu coś, o&nbsp;co zapyta przy deserze.</p>
+        <p class="text">Łukasz Pielak jest właścicielem i&nbsp;szefem kuchni Merano, więc menu przyjęć ustala osobiście. Łączy kuchnię polską z&nbsp;fusion i&nbsp;smakami Orientu&nbsp;— tak, żeby babcia dostała swój rosół, a&nbsp;reszta stołu coś, o&nbsp;co zapyta przy deserze.</p>
         <div class="pills" aria-label="Rodzaje kuchni"><span>Kuchnia polska</span><span>Fusion</span><span>Smaki Orientu</span><span>Menu na zamówienie</span></div>
-        <div class="actions"><a class="link" href="http://www.merano.pl/menu/">Zobacz kartę restauracji <svg class="i"><use href="#i-arrow"/></svg></a></div>
+        <div class="actions"><a class="link" href="http://www.merano.pl/menu/">Zobaczcie kartę restauracji <svg class="i"><use href="#i-arrow"/></svg></a></div>
       </div>
     </div>
   </section>
@@ -749,38 +910,60 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
           <p class="kicker">Jak to działa</p>
           <h2 id="jak-h">Od pierwszego telefonu do ostatniego kawałka tortu.</h2>
         </div>
-        <p class="text">Cztery kroki, jedna osoba po naszej stronie. Wiecie, co się dzieje i&nbsp;ile to kosztuje&nbsp;— na każdym etapie.</p>
+        <p class="text">Cztery kroki i&nbsp;jedna osoba po naszej stronie. Na każdym etapie wiecie, co się dzieje i&nbsp;ile to kosztuje.</p>
       </div>
       <ol class="steps">
-        <li><span class="n">01</span><h3>Zapytanie</h3><p>Zostawcie datę i&nbsp;liczbę gości w&nbsp;formularzu albo zadzwońcie. Odpowiemy <span class="tbc">w&nbsp;ciągu 24&nbsp;godzin</span> z&nbsp;wolnymi terminami i&nbsp;wstępną wyceną.</p></li>
+        <li><span class="n">01</span><h3>Zapytanie</h3><p>Zostawcie termin i&nbsp;liczbę gości albo zadzwońcie. Oddzwonimy <span class="tbc">w&nbsp;ciągu 24&nbsp;godzin</span> z&nbsp;wolnymi terminami, przykładowym menu i&nbsp;wyceną.</p></li>
         <li><span class="n">02</span><h3>Rozmowa i&nbsp;menu</h3><p>Spotykamy się w&nbsp;Merano: oglądacie salę, ustalamy menu, układ stołów i&nbsp;dekoracje. <span class="tbc">Wybrane dania możecie spróbować wcześniej.</span></p></li>
-        <li><span class="n">03</span><h3>Rezerwacja</h3><p>Termin potwierdza <span class="tbc">zaliczka 20%</span>. Ostateczną liczbę gości podajecie <span class="tbc">7&nbsp;dni przed przyjęciem</span>.</p></li>
+        <li><span class="n">03</span><h3>Rezerwacja</h3><p>Termin potwierdza <span class="tbc">zaliczka 20%</span>. Liczbę gości możecie zmienić <span class="tbc">do 7&nbsp;dni przed przyjęciem</span>.</p></li>
         <li><span class="n">04</span><h3>Dzień przyjęcia</h3><p>Sala nakryta, kuchnia gotowa, obsługa czeka. Wy witacie gości i&nbsp;świętujecie, my pilnujemy reszty.</p></li>
       </ol>
+      <div class="promise">
+        <div>
+          <p class="kicker">Bez wpadek</p>
+          <h3>Na dniu przyjęcia gwarantujemy:</h3>
+          <div class="coord">
+            <span class="avatar" aria-hidden="true"><svg class="i"><use href="#i-user"/></svg></span>
+            <div><b><span class="fill">[Imię]</span>, opiekun(ka) przyjęć</b><span>prowadzi Wasze przyjęcie i&nbsp;jest na sali w&nbsp;dniu imprezy</span></div>
+          </div>
+        </div>
+        <ul class="promise-list">
+          <li><svg class="i"><use href="#i-check"/></svg><div><b>Ciepłe dania na czas.</b><p>Podajemy według harmonogramu ustalonego z&nbsp;Wami. Zupa trafia na stół, gdy wszyscy siedzą.</p></div></li>
+          <li><svg class="i"><use href="#i-check"/></svg><div><b>Półmiski nie pustoszeją.</b><p>Jeśli czegoś zabraknie, <span class="tbc">dokładamy bez dopłaty</span>.</p></div></li>
+          <li><svg class="i"><use href="#i-check"/></svg><div><b>Płacicie za faktycznych gości.</b><p>Rozliczenie <span class="tbc">po przyjęciu</span>, według potwierdzonej liczby osób.</p></div></li>
+          <li><svg class="i"><use href="#i-check"/></svg><div><b>Plan B na pogodę i&nbsp;spóźnienia.</b><p>Przyjęcie w&nbsp;ogrodzie ma zawsze rezerwę w&nbsp;środku, a&nbsp;kuchnia czeka, jeśli msza się przedłuży.</p></div></li>
+        </ul>
+      </div>
     </div>
   </section>
 
   <section class="section" id="catering" aria-labelledby="catering-h">
     <div class="wrap cat">
       <div class="cat-media">
-        <img src="zdjecia/desery.jpg" srcset="zdjecia/desery-800.jpg 800w, zdjecia/desery.jpg 1450w" sizes="(max-width: 860px) 100vw, 45vw" width="1450" height="967" alt="Monoporcje deserów z malinami i płatkami migdałów oraz sałatka z ośmiornicą na drewnianych podstawkach" loading="lazy">
+        <img src="zdjecia/desery.jpg" srcset="zdjecia/desery-800.jpg 800w, zdjecia/desery.jpg 1450w" sizes="(max-width: 860px) 100vw, 42vw" width="1450" height="967" alt="Monoporcje deserów z malinami i płatkami migdałów oraz sałatka z ośmiornicą na drewnianych podstawkach" loading="lazy">
       </div>
       <div>
-        <p class="kicker">Catering</p>
-        <h2 id="catering-h">Kuchnia Merano u&nbsp;Was&nbsp;— w&nbsp;domu, w&nbsp;biurze, w&nbsp;ogrodzie.</h2>
+        <p class="kicker">Catering z&nbsp;dowozem</p>
+        <h2 id="catering-h">Catering okolicznościowy i&nbsp;firmowy: Otwock i&nbsp;okolice.</h2>
         <p class="text">Przygotujemy i&nbsp;dowieziemy jedzenie na przyjęcie w&nbsp;domu, spotkanie w&nbsp;firmie albo wydarzenie w&nbsp;plenerze. Od zestawu przekąsek dla <span class="tbc">10&nbsp;osób</span> po pełny bufet z&nbsp;obsługą kelnerską.</p>
         <div class="cat-types">
-          <div class="cat-type"><h3>Okolicznościowy</h3><p>Urodziny, komunia czy chrzciny w&nbsp;domu. Zimne płyty, dania ciepłe w&nbsp;podgrzewaczach, ciasta i&nbsp;monoporcje.</p></div>
-          <div class="cat-type"><h3>Firmowy</h3><p>Spotkania, szkolenia, eventy. Finger food, lunch dla zespołu, przerwy kawowe. Faktura VAT.</p></div>
-          <div class="cat-type"><h3>Świąteczny</h3><p>Wigilia w&nbsp;domu lub w&nbsp;firmie: pierogi, barszcz, ryby i&nbsp;ciasta. Zamówienia przyjmujemy <span class="tbc">do 20&nbsp;grudnia</span>.</p></div>
+          <div class="cat-type"><div><h3>Okolicznościowy</h3><span class="from tbc">od 69&nbsp;zł/os.</span></div><p>Urodziny, komunia czy chrzciny w&nbsp;domu. Zimne płyty, dania ciepłe w&nbsp;podgrzewaczach, ciasta i&nbsp;monoporcje.</p></div>
+          <div class="cat-type"><div><h3>Firmowy</h3><span class="from tbc">od 59&nbsp;zł/os.</span></div><p>Spotkania, szkolenia, eventy. Finger food, lunch dla zespołu, przerwy kawowe. Faktura VAT.</p></div>
+          <div class="cat-type"><div><h3>Świąteczny</h3><span class="from tbc">od 89&nbsp;zł/os.</span></div><p>Wigilia w&nbsp;domu lub w&nbsp;firmie: pierogi, barszcz, ryby i&nbsp;ciasta. Zamówienia <span class="tbc">do 20&nbsp;grudnia</span>.</p></div>
+        </div>
+        <p class="levels-title">Jak przyjedzie jedzenie?</p>
+        <div class="levels">
+          <div class="level"><b>Dowóz</b><span>Dania w&nbsp;ekologicznych opakowaniach, ciepłe w&nbsp;termoboksach.</span><span class="p tbc">w&nbsp;cenie menu</span></div>
+          <div class="level"><b>Dowóz z&nbsp;zastawą</b><span>Porcelana, półmiski i&nbsp;podgrzewacze; odbieramy je następnego dnia.</span><span class="p tbc">+15&nbsp;zł/os.</span></div>
+          <div class="level"><b>Z&nbsp;obsługą</b><span>Kelner rozstawia bufet, podaje i&nbsp;sprząta po przyjęciu.</span><span class="p tbc">od 300&nbsp;zł</span></div>
         </div>
         <ul class="logistics">
-          <li><svg class="i"><use href="#i-pin"/></svg><span>Dowóz: <span class="tbc">Otwock, Józefów, Karczew, Celestynów</span> i&nbsp;okolice</span></li>
-          <li><svg class="i"><use href="#i-check"/></svg><span>Zamówienia <span class="tbc">od 10&nbsp;osób</span></span></li>
-          <li><svg class="i"><use href="#i-check"/></svg><span>Naczynia, podgrzewacze i&nbsp;obsługa&nbsp;— na życzenie</span></li>
+          <li><svg class="i"><use href="#i-pin"/></svg><span>Dowóz w&nbsp;Otwocku <span class="tbc">gratis</span>; <span class="tbc">Józefów, Karczew, Celestynów: 30&nbsp;zł</span></span></li>
+          <li><svg class="i"><use href="#i-check"/></svg><span>Zamówienia <span class="tbc">od 10&nbsp;osób</span>, <span class="tbc">min. 3&nbsp;dni wcześniej</span></span></li>
+          <li><svg class="i"><use href="#i-clock"/></svg><span>Dostawa o&nbsp;godzinie, którą wybierzecie</span></li>
           <li><svg class="i"><use href="#i-pin"/></svg><span>Odbiór osobisty przy ul.&nbsp;Sosnowej&nbsp;3</span></li>
         </ul>
-        <div class="actions"><a class="btn" href="#termin" data-okazja="Catering">Zapytaj o&nbsp;catering <svg class="i"><use href="#i-arrow"/></svg></a></div>
+        <div class="actions"><a class="btn" href="#termin" data-okazja="Catering okolicznościowy">Poproś o&nbsp;wycenę cateringu <svg class="i"><use href="#i-arrow"/></svg></a></div>
       </div>
     </div>
   </section>
@@ -790,34 +973,37 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
       <div class="section-head">
         <div>
           <p class="kicker">Opinie gości</p>
-          <h2 id="opinie-h">Co mówią goście po przyjęciu.</h2>
+          <h2 id="opinie-h">Co mówią goście Merano.</h2>
         </div>
-        <a class="rating" href="https://www.google.com/maps/search/?api=1&amp;query=Bistro%20Merano%20Sosnowa%203%20Otwock" target="_blank" rel="noopener">
+        <a class="rating" href="https://www.google.com/maps/place/?q=place_id:ChIJc4MYfIkqGUcRKydgJwmicEI" target="_blank" rel="noopener">
           <span class="stars" aria-hidden="true">★★★★★</span>
-          <span><b><span class="tbc">[ocena]</span> / 5 w&nbsp;Google</b><small><span class="tbc">[liczba]</span> opinii · zobacz wszystkie ↗</small></span>
+          <span><b>4,7 / 5 w&nbsp;Google</b><small><span class="tbc">871 opinii</span> · zobaczcie wszystkie ↗</small></span>
         </a>
       </div>
       <div class="reviews">
-        <article class="review">
-          <span class="q" aria-hidden="true">“</span>
-          <b>Miejsce na prawdziwą opinię o&nbsp;jedzeniu.</b>
-          <p>Wybierz z&nbsp;Google opinię gościa przyjęcia, który chwali menu i&nbsp;smak dań. Wklej cytat bez zmian, 2–3 zdania.</p>
-          <small>Imię · okazja · miesiąc i&nbsp;rok</small>
+        <article class="review real">
+          <span class="stars" aria-label="5 na 5 gwiazdek">★★★★★</span>
+          <blockquote><p>„Na równie wielkie uznanie zasługuje menadżer […] To ktoś, dla kogo naprawdę nie ma rzeczy niemożliwych. Potrafi zadbać o&nbsp;każdy szczegół, zorganizować wszystko z&nbsp;uśmiechem i&nbsp;klasą […]”</p></blockquote>
+          <small>Maria K · opinia z&nbsp;Google</small>
         </article>
-        <article class="review">
-          <span class="q" aria-hidden="true">“</span>
-          <b>Miejsce na opinię o&nbsp;organizacji i&nbsp;obsłudze.</b>
-          <p>Najlepiej od rodzica po komunii albo chrzcinach: że wszystko poszło sprawnie i&nbsp;nie musieli się niczym martwić.</p>
-          <small>Imię · okazja · miesiąc i&nbsp;rok</small>
+        <article class="review real">
+          <span class="stars" aria-label="5 na 5 gwiazdek">★★★★★</span>
+          <blockquote><p>„Obsługa przemiła i&nbsp;naprawdę zainteresowana gośćmi – aż chce się wracać! Wielki plus za kucharza, który sam wyszedł zapytać, czy wszystko smakuje 🙂 Jedzenie to po prostu poezja!”</p></blockquote>
+          <small>Z&nbsp;notatnika codzienności · opinia z&nbsp;Google</small>
         </article>
-        <article class="review">
-          <span class="q" aria-hidden="true">“</span>
-          <b>Miejsce na opinię o&nbsp;sali i&nbsp;atmosferze.</b>
-          <p>Opinia, która mówi o&nbsp;wyglądzie sali, dekoracjach albo o&nbsp;tym, że goście chcieli zostać dłużej.</p>
-          <small>Imię · okazja · miesiąc i&nbsp;rok</small>
+        <article class="review real">
+          <span class="stars" aria-label="5 na 5 gwiazdek">★★★★★</span>
+          <blockquote><p>„Zamówiony catering przyjechał na czas, pięknie podany […] i&nbsp;pyszny”</p></blockquote>
+          <small>Opinia o&nbsp;cateringu · kartaweb.menu</small>
         </article>
       </div>
-      <p class="reviews-foot"><a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Bistro%20Merano%20Sosnowa%203%20Otwock" target="_blank" rel="noopener">Wszystkie opinie w&nbsp;Mapach Google ↗</a></p>
+      <p class="reviews-note">Fragmenty prawdziwych opinii, cytowane bez zmian. <span class="fill">[Docelowo: dodać 1–2 opinie gości komunii lub chrzcin.]</span></p>
+      <div class="proof-links">
+        <a class="link" href="https://www.google.com/maps/place/?q=place_id:ChIJc4MYfIkqGUcRKydgJwmicEI" target="_blank" rel="noopener">Wszystkie opinie w&nbsp;Mapach Google ↗</a>
+        <a class="link" href="https://www.instagram.com/meranobistro/" target="_blank" rel="noopener">Zdjęcia z&nbsp;przyjęć na Instagramie ↗</a>
+        <a class="link" href="https://www.facebook.com/bistromerano" target="_blank" rel="noopener">Merano na Facebooku ↗</a>
+        <a class="link" href="https://search.google.com/local/writereview?placeid=ChIJc4MYfIkqGUcRKydgJwmicEI" target="_blank" rel="noopener">Byliście u&nbsp;nas na przyjęciu? Zostawcie opinię ↗</a>
+      </div>
     </div>
   </section>
 
@@ -825,25 +1011,29 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
     <div class="wrap faq">
       <div class="faq-head">
         <p class="kicker">Pytania</p>
-        <h2 id="faq-h">O&nbsp;to pytacie najczęściej.</h2>
-        <p class="text">Nie ma tu Waszego pytania? Zadzwońcie: <a href="tel:+48227794065">22&nbsp;779&nbsp;40&nbsp;65</a></p>
+        <h2 id="faq-h">Pytania o&nbsp;przyjęcia i&nbsp;catering.</h2>
+        <p class="text">Nie ma tu Waszego pytania? Zadzwońcie: <a href="tel:+48227794065" data-loc="faq">22&nbsp;779&nbsp;40&nbsp;65</a></p>
       </div>
       <div class="faq-list">
         <details open>
           <summary>Ile osób zmieści sala?</summary>
-          <p>Przy stołach <span class="tbc">do ok.&nbsp;70&nbsp;osób</span>. Mniejsze spotkania, <span class="tbc">do ok.&nbsp;20&nbsp;osób</span>, organizujemy w&nbsp;restauracji na parterze albo, w&nbsp;ciepłe miesiące, w&nbsp;ogrodzie.</p>
+          <p>Przy stołach <span class="tbc">od 20 do 70&nbsp;osób</span>, na stojąco <span class="tbc">do 90</span>. Mniejsze spotkania, <span class="tbc">do 20&nbsp;osób</span>, organizujemy w&nbsp;restauracji na parterze albo, w&nbsp;ciepłe miesiące, w&nbsp;ogrodzie.</p>
         </details>
         <details>
           <summary>Czy sala będzie tylko dla nas?</summary>
           <p>Tak. Sala na piętrze <span class="tbc">jest na czas przyjęcia do Waszej wyłącznej dyspozycji</span> i&nbsp;jest oddzielona od gości restauracji na parterze.</p>
         </details>
         <details>
-          <summary>Ile kosztuje przyjęcie?</summary>
-          <p>Menu zaczynają się <span class="tbc">od 149&nbsp;zł za osobę dorosłą</span>, z&nbsp;napojami zimnymi, kawą i&nbsp;herbatą. Dzieci <span class="tbc">do 10&nbsp;lat płacą połowę</span>. Orientacyjny koszt policzycie w&nbsp;<a href="#kalkulator" class="link" style="padding-bottom:0">kalkulatorze</a>.</p>
+          <summary>Sala jest na piętrze. Czy dotrą do niej seniorzy i&nbsp;osoby na wózku?</summary>
+          <p>Wejście do restauracji na parterze jest <span class="tbc">dostępne dla osób na wózkach</span>. <span class="fill">[Do sali na piętrze prowadzi winda / schody z&nbsp;poręczą, … stopni; obsługa pomaga wejść gościom, którym jest trudniej.]</span> Dla mniejszych grup możemy przygotować przyjęcie na parterze. Napiszcie o&nbsp;tym w&nbsp;zapytaniu, a&nbsp;przygotujemy miejsca najbliżej wejścia.</p>
+        </details>
+        <details>
+          <summary>Ile kosztuje przyjęcie i&nbsp;czy są dodatkowe opłaty?</summary>
+          <p>Menu kosztuje <span class="tbc">od 149&nbsp;zł za osobę dorosłą</span>, z&nbsp;napojami, kawą, herbatą i&nbsp;obsługą, a&nbsp;dzieci <span class="tbc">do 10&nbsp;lat płacą połowę</span>. Wszystkie możliwe dopłaty są wypisane w&nbsp;<a class="link" style="padding-bottom:0" href="#w-cenie">tabeli dopłat</a>, a&nbsp;całość policzycie w&nbsp;<a class="link" style="padding-bottom:0" href="#kalkulator">kalkulatorze</a>.</p>
         </details>
         <details>
           <summary>Czy możemy przynieść własny tort i&nbsp;alkohol?</summary>
-          <p><span class="tbc">Tak.</span> Tort przechowamy, podamy i&nbsp;pokroimy. Alkohol schłodzimy i&nbsp;podamy w&nbsp;trakcie przyjęcia&nbsp;— szczegóły ustalimy przy rezerwacji.</p>
+          <p>Tak. Tort przechowamy, podamy i&nbsp;pokroimy <span class="tbc">bez opłaty</span>. Własny alkohol schłodzimy i&nbsp;podamy; korkowe wynosi <span class="tbc">15&nbsp;zł od osoby dorosłej</span>.</p>
         </details>
         <details>
           <summary>Czy przygotujecie dania dla dzieci i&nbsp;osób na diecie?</summary>
@@ -851,19 +1041,27 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
         </details>
         <details>
           <summary>Jak wygląda rezerwacja i&nbsp;zaliczka?</summary>
-          <p>Po ustaleniu menu potwierdzamy termin <span class="tbc">zaliczką 20%</span>. Ostateczną liczbę gości podajecie <span class="tbc">7&nbsp;dni przed przyjęciem</span>, a&nbsp;resztę rozliczamy po przyjęciu.</p>
+          <p>Po ustaleniu menu potwierdzamy termin <span class="tbc">zaliczką 20%</span>. Resztę rozliczamy <span class="tbc">po przyjęciu</span>, za faktyczną liczbę gości.</p>
+        </details>
+        <details>
+          <summary>Co, jeśli zmieni się liczba gości albo musimy odwołać przyjęcie?</summary>
+          <p>Liczbę gości możecie zmienić bez kosztów <span class="tbc">do 7&nbsp;dni przed przyjęciem</span>&nbsp;— płacicie za faktyczną liczbę osób. Przy odwołaniu <span class="fill">[do … dni przed terminem zaliczkę zwracamy w&nbsp;całości / przenosimy na inny termin]</span>.</p>
         </details>
         <details>
           <summary>Do której godziny może trwać przyjęcie?</summary>
-          <p>Obiad rodzinny trwa zwykle około 4&nbsp;godzin, przyjęcie wieczorne <span class="tbc">może trwać do północy</span>. Dłuższą zabawę ustalimy indywidualnie.</p>
+          <p>Obiad rodzinny trwa zwykle <span class="tbc">około 4&nbsp;godzin</span>, przyjęcie wieczorne może trwać <span class="tbc">do północy</span>. Każda dodatkowa godzina kosztuje <span class="tbc">300&nbsp;zł</span>.</p>
         </details>
         <details>
           <summary>Gdzie zaparkować?</summary>
-          <p><span class="tbc">[Do uzupełnienia: najbliższy parking, liczba miejsc i&nbsp;dojście od stacji PKP Otwock.]</span> Gościom z&nbsp;daleka wyślemy dokładny dojazd razem z&nbsp;potwierdzeniem rezerwacji.</p>
+          <p><span class="fill">[Najbliższy parking, liczba miejsc i&nbsp;dojście od stacji PKP Otwock.]</span> Dokładny dojazd wyślemy razem z&nbsp;potwierdzeniem rezerwacji, żebyście mogli przekazać go gościom.</p>
         </details>
         <details>
-          <summary>Czy zorganizujecie konsolację w&nbsp;krótkim terminie?</summary>
-          <p>Tak. Zadzwońcie pod <a href="tel:+48227794065">22&nbsp;779&nbsp;40&nbsp;65</a>&nbsp;— menu, godzinę i&nbsp;liczbę osób ustalimy w&nbsp;jednej rozmowie.</p>
+          <summary>Ile kosztuje catering z&nbsp;dowozem i&nbsp;co dokładnie przyjedzie?</summary>
+          <p>Zestawy okolicznościowe <span class="tbc">od 69&nbsp;zł/os.</span>, firmowe <span class="tbc">od 59&nbsp;zł/os.</span>, zamówienia <span class="tbc">od 10&nbsp;osób</span> i&nbsp;<span class="tbc">min. 3&nbsp;dni wcześniej</span>. Dowóz w&nbsp;Otwocku <span class="tbc">gratis</span>. Dania ciepłe przywozimy w&nbsp;termoboksach; zastawę z&nbsp;podgrzewaczami <span class="tbc">(+15&nbsp;zł/os.)</span> i&nbsp;obsługę kelnerską <span class="tbc">(od 300&nbsp;zł)</span> dodajemy na życzenie.</p>
+        </details>
+        <details>
+          <summary>Czy zorganizujecie stypę w&nbsp;krótkim terminie?</summary>
+          <p>Tak, <span class="tbc">nawet na następny dzień</span>. Zadzwońcie pod <a href="tel:+48227794065" data-loc="faq-stypa">22&nbsp;779&nbsp;40&nbsp;65</a>&nbsp;— menu, godzinę i&nbsp;liczbę osób ustalimy w&nbsp;jednej rozmowie.</p>
         </details>
       </div>
     </div>
@@ -871,64 +1069,91 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
 
   <section class="section ask" id="termin" aria-labelledby="termin-h">
     <div class="wrap ask-grid">
-      <div>
+      <div class="ask-intro">
         <p class="kicker">Sprawdź termin</p>
-        <h2 id="termin-h">Napiszcie, kiedy i&nbsp;ilu Was będzie. Resztę dopytamy.</h2>
-        <p class="lead">Odpowiadamy <span class="tbc">w&nbsp;ciągu 24&nbsp;godzin</span>, z&nbsp;wolnymi terminami i&nbsp;wstępną wyceną. Zapytanie do niczego nie zobowiązuje.</p>
-        <ul class="contact-list">
-          <li><svg class="i"><use href="#i-phone"/></svg><div><small>Wolicie porozmawiać?</small><a class="big" href="tel:+48227794065">22&nbsp;779&nbsp;40&nbsp;65</a></div></li>
-          <li><svg class="i"><use href="#i-mail"/></svg><div><small>E-mail</small><a href="mailto:bistromerano@gmail.com">bistromerano@gmail.com</a></div></li>
-          <li><svg class="i"><use href="#i-pin"/></svg><div><small>Adres</small><a href="https://www.google.com/maps/search/?api=1&amp;query=Bistro%20Merano%20Sosnowa%203%20Otwock" target="_blank" rel="noopener">ul.&nbsp;Sosnowa&nbsp;3, 05-400 Otwock ↗</a></div></li>
-          <li><svg class="i"><use href="#i-clock"/></svg><div><small>Restauracja otwarta</small><span class="tbc">codziennie 8:00–22:00</span></div></li>
-        </ul>
+        <h2 id="termin-h">Sprawdźcie, czy Wasz termin jest wolny.</h2>
+        <p class="lead">5 pól, 30 sekund. Oddzwonimy <span class="tbc">w&nbsp;ciągu 24&nbsp;godzin</span> z&nbsp;wolnymi terminami, przykładowym menu i&nbsp;wyceną. Bez zobowiązań i&nbsp;bez zaliczki na tym etapie.</p>
       </div>
-      <form class="form" id="zapytanie" novalidate>
-        <h3>Zapytanie o&nbsp;przyjęcie</h3>
-        <p class="sub">Pola z&nbsp;gwiazdką są wymagane. Zajmie to minutę.</p>
-        <div class="fields">
-          <div class="field full">
-            <label for="f-okazja">Okazja *</label>
-            <select id="f-okazja" name="okazja" required>
-              <option value="">Wybierz…</option>
-              <option>Komunia</option>
-              <option>Chrzciny</option>
-              <option>Urodziny / jubileusz</option>
-              <option>Spotkanie firmowe / wigilia</option>
-              <option>Konsolacja</option>
-              <option>Kameralne spotkanie</option>
-              <option>Catering</option>
-              <option>Obejrzenie sali</option>
-              <option>Inna okazja</option>
-            </select>
+      <div class="ask-contacts">
+        <div class="coord-card">
+          <span class="avatar" aria-hidden="true"><svg class="i"><use href="#i-user"/></svg></span>
+          <div><b><span class="fill">[Imię]</span>, opiekun(ka) przyjęć</b><span>odbiera telefon i&nbsp;prowadzi Wasze przyjęcie</span></div>
+        </div>
+        <ul class="contact-list">
+          <li><svg class="i"><use href="#i-phone"/></svg><div><small>Wolicie porozmawiać?</small><a class="big" href="tel:+48227794065" data-loc="termin">22&nbsp;779&nbsp;40&nbsp;65</a><span class="note">Odbieramy w&nbsp;godzinach otwarcia: pn–czw 10–21, pt–sob 10–23, nd 11–21</span></div></li>
+          <li><svg class="i"><use href="#i-sms"/></svg><div><small>SMS lub WhatsApp</small><span class="fill">[numer komórkowy]</span></div></li>
+          <li><svg class="i"><use href="#i-mail"/></svg><div><small>E-mail</small><a href="mailto:bistromerano@gmail.com">bistromerano@gmail.com</a></div></li>
+          <li><svg class="i"><use href="#i-pin"/></svg><div><small>Adres</small><a href="https://www.google.com/maps/place/?q=place_id:ChIJc4MYfIkqGUcRKydgJwmicEI" target="_blank" rel="noopener">ul.&nbsp;Sosnowa&nbsp;3, 05-400 Otwock ↗</a></div></li>
+        </ul>
+        <p class="urgent">Stypa albo pilny termin? Dzwońcie śmiało, także wieczorem: <a href="tel:+48227794065" data-loc="termin-pilne">22&nbsp;779&nbsp;40&nbsp;65</a></p>
+      </div>
+      <!-- Docelowo wpisz w data-endpoint adres obsługi formularza (np. Formspree, Web3Forms albo formularz WordPress). Pusty = awaryjnie program pocztowy. -->
+      <form class="form" id="zapytanie" novalidate data-endpoint="">
+        <div class="form-body" id="form-body">
+          <h3 id="form-h">Zapytanie o&nbsp;termin</h3>
+          <p class="sub">Pola z&nbsp;gwiazdką są wymagane. Resztę dopytamy przez telefon.</p>
+          <fieldset class="seg">
+            <legend>Czego szukacie?</legend>
+            <label><input type="radio" name="tryb" value="sala" id="t-sala" checked><span>Przyjęcie w&nbsp;sali</span></label>
+            <label><input type="radio" name="tryb" value="catering" id="t-catering"><span>Catering z&nbsp;dowozem</span></label>
+          </fieldset>
+          <div class="fields">
+            <div class="field full">
+              <label for="f-okazja">Okazja *</label>
+              <select id="f-okazja" name="okazja" required></select>
+            </div>
+            <div class="field">
+              <label for="f-data" id="l-data">Termin przyjęcia</label>
+              <input id="f-data" name="data" type="date">
+              <label class="check"><input type="checkbox" id="f-elastyczny" name="elastyczny"> Termin elastyczny / jeszcze nie wiemy</label>
+            </div>
+            <div class="field">
+              <label for="f-goscie" id="l-goscie">Liczba gości *</label>
+              <select id="f-goscie" name="goscie" required>
+                <option value="">Wybierz…</option>
+                <option>do 20</option><option>20–30</option><option>30–40</option><option>40–50</option><option>50–60</option><option>60–70</option><option>ponad 70</option>
+              </select>
+            </div>
+            <div class="field full" id="w-miejsce" hidden>
+              <label for="f-miejsce">Miejscowość dostawy *</label>
+              <input id="f-miejsce" name="miejsce" type="text" autocomplete="address-level2" placeholder="np. Józefów">
+            </div>
+            <div class="field">
+              <label for="f-imie">Imię *</label>
+              <input id="f-imie" name="imie" type="text" autocomplete="given-name" required>
+            </div>
+            <div class="field">
+              <label for="f-tel">Telefon *</label>
+              <input id="f-tel" name="telefon" type="tel" autocomplete="tel" inputmode="tel" placeholder="np. 600 100 200" required pattern="\+?[0-9\s\-]{9,17}" title="Numer telefonu, np. 600 100 200">
+            </div>
+            <details class="more-fields" id="more">
+              <summary>Dodaj szczegóły (e-mail, diety, tort, alkohol)</summary>
+              <div class="fields">
+                <div class="field full">
+                  <label for="f-email">E-mail <small>(jeśli wolicie odpowiedź mailem)</small></label>
+                  <input id="f-email" name="email" type="email" autocomplete="email">
+                </div>
+                <div class="field full">
+                  <label for="f-wiad">Wiadomość</label>
+                  <textarea id="f-wiad" name="wiadomosc" placeholder="np. 3 osoby na diecie bezglutenowej, przyniesiemy własny tort"></textarea>
+                </div>
+              </div>
+            </details>
           </div>
-          <div class="field">
-            <label for="f-data">Data <small>(jeśli znacie)</small></label>
-            <input id="f-data" name="data" type="date">
-          </div>
-          <div class="field">
-            <label for="f-goscie">Liczba gości *</label>
-            <input id="f-goscie" name="goscie" type="number" inputmode="numeric" min="1" max="200" placeholder="np. 40" required>
-          </div>
-          <div class="field">
-            <label for="f-imie">Imię *</label>
-            <input id="f-imie" name="imie" type="text" autocomplete="given-name" required>
-          </div>
-          <div class="field">
-            <label for="f-tel">Telefon *</label>
-            <input id="f-tel" name="telefon" type="tel" autocomplete="tel" inputmode="tel" placeholder="np. 600 100 200" required>
-          </div>
-          <div class="field full">
-            <label for="f-email">E-mail <small>(opcjonalnie)</small></label>
-            <input id="f-email" name="email" type="email" autocomplete="email">
-          </div>
-          <div class="field full">
-            <label for="f-wiad">Wiadomość <small>(opcjonalnie)</small></label>
-            <textarea id="f-wiad" name="wiadomosc" placeholder="np. 3 osoby na diecie bezglutenowej, przyniesiemy własny tort"></textarea>
+          <button class="btn" type="submit" id="f-submit">Sprawdź dostępność terminu <svg class="i"><use href="#i-arrow"/></svg></button>
+          <p class="sla"><svg class="i"><use href="#i-clock"/></svg><span>Oddzwonimy <span class="tbc">w&nbsp;ciągu 24&nbsp;godzin</span> (zapytania z&nbsp;weekendu: <span class="tbc">w&nbsp;poniedziałek do 12:00</span>). Bez zobowiązań.</span></p>
+          <p class="form-note">Numer telefonu wykorzystamy tylko do odpowiedzi na to zapytanie.</p>
+        </div>
+        <div class="success" id="success" hidden>
+          <h3 id="success-h" tabindex="-1">Dziękujemy!</h3>
+          <p id="success-text"></p>
+          <ul id="success-sum"></ul>
+          <div class="actions">
+            <a class="btn btn-ghost" id="vcard" download="Bistro-Merano.vcf" href="#">Zapiszcie nasz numer</a>
+            <a class="btn btn-ghost" id="mail-again" href="#" hidden>Otwórz wiadomość ponownie</a>
+            <button class="btn btn-ghost" type="button" id="f-again">Zmień dane</button>
           </div>
         </div>
-        <button class="btn" type="submit">Wyślij zapytanie <svg class="i"><use href="#i-arrow"/></svg></button>
-        <p class="form-status" id="form-status" role="status" hidden></p>
-        <p class="form-note">W&nbsp;tym projekcie formularz otwiera program pocztowy z&nbsp;gotową wiadomością. Na docelowej stronie trafi prosto do skrzynki Merano.</p>
       </form>
     </div>
   </section>
@@ -949,16 +1174,16 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
     </div>
     <div>
       <b>Catering</b>
-      <a href="#catering">Okolicznościowy</a>
-      <a href="#catering">Firmowy</a>
-      <a href="#catering">Świąteczny</a>
-      <a href="#termin" data-okazja="Catering">Zamów wycenę</a>
+      <a href="#catering" data-okazja="Catering okolicznościowy">Okolicznościowy</a>
+      <a href="#catering" data-okazja="Catering firmowy">Firmowy</a>
+      <a href="#catering" data-okazja="Catering świąteczny">Świąteczny</a>
+      <a href="#termin" data-okazja="Catering okolicznościowy">Poproś o&nbsp;wycenę</a>
     </div>
     <div>
       <b>Kontakt</b>
-      <a href="tel:+48227794065">22&nbsp;779&nbsp;40&nbsp;65</a>
+      <a href="tel:+48227794065" data-loc="stopka">22&nbsp;779&nbsp;40&nbsp;65</a>
       <a href="mailto:bistromerano@gmail.com">bistromerano@gmail.com</a>
-      <a href="https://www.google.com/maps/search/?api=1&amp;query=Bistro%20Merano%20Sosnowa%203%20Otwock" target="_blank" rel="noopener">ul.&nbsp;Sosnowa&nbsp;3, Otwock ↗</a>
+      <a href="https://www.google.com/maps/place/?q=place_id:ChIJc4MYfIkqGUcRKydgJwmicEI" target="_blank" rel="noopener">ul.&nbsp;Sosnowa&nbsp;3, Otwock ↗</a>
       <a href="https://www.facebook.com/bistromerano" target="_blank" rel="noopener">Facebook ↗</a>
       <a href="https://www.instagram.com/meranobistro/" target="_blank" rel="noopener">Instagram ↗</a>
     </div>
@@ -969,117 +1194,194 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
   </div>
 </footer>
 
-<nav class="sticky-cta" id="sticky-cta" aria-label="Szybki kontakt">
-  <a href="tel:+48227794065"><svg class="i"><use href="#i-phone"/></svg> Zadzwoń</a>
+<nav class="sticky-cta hidden" id="sticky-cta" aria-label="Szybki kontakt">
+  <a href="tel:+48227794065" data-loc="pasek-mobilny"><svg class="i"><use href="#i-phone"/></svg> Zadzwoń</a>
   <a class="primary" href="#termin"><svg class="i"><use href="#i-cal"/></svg> Sprawdź termin</a>
 </nav>
 
 <script>
 (function(){
   var root = document.documentElement;
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  window.dataLayer = window.dataLayer || [];
+  function track(ev, p){ try { var o = {event: ev}; for (var k in p) o[k] = p[k]; window.dataLayer.push(o); } catch (e) {} }
+  var $ = function(id){ return document.getElementById(id); };
 
-  // Oznaczenia danych do potwierdzenia
-  var toggle = document.getElementById('toggle-tbc');
+  // Oznaczenia projektu
+  var toggle = $('toggle-tbc');
   toggle.addEventListener('click', function(){
     var clean = root.classList.toggle('clean');
     toggle.setAttribute('aria-pressed', clean ? 'true' : 'false');
-    toggle.textContent = clean ? 'Pokaż oznaczenia' : 'Ukryj oznaczenia';
+    toggle.textContent = clean ? 'Pokaż oznaczenia*' : 'Ukryj oznaczenia*';
   });
 
   // Menu mobilne zamyka się po wyborze
   var mm = document.querySelector('.menu-mobile');
   mm.addEventListener('click', function(e){ if (e.target.closest('a')) mm.removeAttribute('open'); });
 
-  // Kalkulator
-  var calc = document.getElementById('kalkulator');
-  var adults = document.getElementById('dorosli');
-  var kids = document.getElementById('dzieci');
-  var out = document.getElementById('wynik');
-  var desc = document.getElementById('wynik-opis');
   var fmt = function(n, d){ return n.toLocaleString('pl-PL', {minimumFractionDigits:d||0, maximumFractionDigits:d||0}); };
-  var clamp = function(el){
-    var v = parseInt(el.value, 10); var min = +el.min, max = +el.max;
-    if (isNaN(v)) v = min; v = Math.max(min, Math.min(max, v)); el.value = v; return v;
-  };
-  var state = {};
-  function update(){
-    var pkg = calc.querySelector('input[name="pakiet"]:checked');
-    var price = +pkg.dataset.price, a = clamp(adults), k = clamp(kids);
-    var total = Math.round((a * price + k * price / 2) / 10) * 10;
-    var half = price / 2;
-    out.textContent = 'ok. ' + fmt(total) + ' zł';
-    desc.textContent = a + ' ' + (a === 1 ? 'dorosły' : 'dorosłych') + ' × ' + price + ' zł' + (k ? ' + ' + k + ' ' + (k === 1 ? 'dziecko' : 'dzieci') + ' × ' + fmt(half, half % 1 ? 2 : 0) + ' zł' : '');
-    state = {pakiet: pkg.value, dorosli: a, dzieci: k, total: total};
-  }
-  calc.addEventListener('change', update);
-  adults.addEventListener('input', function(){ if (adults.value !== '') update(); });
-  kids.addEventListener('input', function(){ if (kids.value !== '') update(); });
-  calc.querySelectorAll('[data-step]').forEach(function(b){
-    b.addEventListener('click', function(){
-      var el = document.getElementById(b.dataset.target);
-      el.value = (parseInt(el.value, 10) || 0) + (+b.dataset.step); update();
-    });
-  });
-  update();
+  function guestsRange(n){ if (n <= 20) return 'do 20'; if (n > 70) return 'ponad 70'; var lo = Math.max(20, Math.floor((n - 1) / 10) * 10); return lo + '–' + (lo + 10); }
 
-  // Formularz zapytania
-  var form = document.getElementById('zapytanie');
-  var sel = document.getElementById('f-okazja');
-  var msg = document.getElementById('f-wiad');
-  var guests = document.getElementById('f-goscie');
-  var date = document.getElementById('f-data');
-  var status = document.getElementById('form-status');
-  var d = new Date(); d.setMinutes(d.getMinutes() - d.getTimezoneOffset());
-  date.min = d.toISOString().slice(0, 10);
+  // ---------- Formularz zapytania ----------
+  var form = $('zapytanie'), sel = $('f-okazja'), date = $('f-data'), flex = $('f-elastyczny'), guests = $('f-goscie');
+  var place = $('f-miejsce'), placeWrap = $('w-miejsce'), imie = $('f-imie'), tel = $('f-tel'), msg = $('f-wiad'), more = $('more');
+  var submit = $('f-submit');
+  var OCC = {
+    sala: ['Komunia', 'Chrzciny', 'Urodziny / jubileusz', 'Spotkanie firmowe / wigilia', 'Stypa (konsolacja)', 'Kameralne spotkanie', 'Obejrzenie sali', 'Inna okazja'],
+    catering: ['Catering okolicznościowy', 'Catering firmowy', 'Catering świąteczny', 'Inna okazja']
+  };
+  var today = new Date(); today.setMinutes(today.getMinutes() - today.getTimezoneOffset());
+  date.min = $('q-data').min = today.toISOString().slice(0, 10);
+
+  function mode(){ return form.querySelector('input[name="tryb"]:checked').value; }
+  function setMode(m){
+    $('t-' + m).checked = true;
+    var keep = sel.value;
+    sel.innerHTML = '<option value="">Wybierz…</option>' + OCC[m].map(function(o){ return '<option>' + o + '</option>'; }).join('');
+    if (OCC[m].indexOf(keep) > -1) sel.value = keep;
+    var cat = m === 'catering';
+    placeWrap.hidden = !cat; place.required = cat;
+    $('l-data').textContent = cat ? 'Termin dostawy' : 'Termin przyjęcia';
+    $('l-goscie').textContent = cat ? 'Liczba osób *' : 'Liczba gości *';
+    submit.firstChild.textContent = cat ? 'Poproś o wycenę cateringu ' : 'Sprawdź dostępność terminu ';
+    $('form-h').textContent = cat ? 'Zapytanie o catering' : 'Zapytanie o termin';
+  }
+  form.querySelectorAll('input[name="tryb"]').forEach(function(r){ r.addEventListener('change', function(){ setMode(r.value); }); });
+  setMode('sala');
+
+  flex.addEventListener('change', function(){ date.disabled = flex.checked; if (flex.checked) date.value = ''; });
 
   function setOccasion(v){
     if (!v) return;
-    for (var i = 0; i < sel.options.length; i++) if (sel.options[i].text === v) { sel.selectedIndex = i; return; }
+    setMode(OCC.catering.indexOf(v) > -1 && v !== 'Inna okazja' ? 'catering' : 'sala');
+    sel.value = v;
+  }
+  function setPackageLine(line){
+    msg.value = (line + '\n' + msg.value.replace(/^Pakiet:.*\n?/m, '')).trim();
+    more.open = true;
   }
   document.addEventListener('click', function(e){
-    var a = e.target.closest('[data-okazja],[data-pakiet]');
+    var a = e.target.closest('[data-okazja],[data-pakiet],[data-tryb],a[href^="tel:"]');
     if (!a) return;
-    setOccasion(a.dataset.okazja);
-    if (a.dataset.pakiet) msg.value = ('Pakiet: ' + a.dataset.pakiet + '\n' + msg.value.replace(/^Pakiet:.*\n?/m, '')).trim();
+    if (a.matches('a[href^="tel:"]')) { track('click_to_call', {miejsce: a.dataset.loc || ''}); return; }
+    if (a.dataset.tryb) setMode(a.dataset.tryb);
+    if (a.dataset.okazja) setOccasion(a.dataset.okazja);
+    if (a.dataset.pakiet) { setMode('sala'); setPackageLine('Pakiet: ' + a.dataset.pakiet); }
   });
-  document.getElementById('calc-send').addEventListener('click', function(){
-    guests.value = state.dorosli + state.dzieci;
-    var line = 'Pakiet: ' + state.pakiet + ' — ' + state.dorosli + ' dorosłych, ' + state.dzieci + ' dzieci (kalkulator: ok. ' + fmt(state.total) + ' zł)';
-    msg.value = msg.value.replace(/^Pakiet:.*\n?/m, '');
-    msg.value = (line + '\n' + msg.value).trim();
+
+  function goToForm(){
+    var target = $('termin');
+    target.scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block: 'start'});
+    setTimeout(function(){
+      var first = [sel, guests, imie, tel].filter(function(f){ return !f.value; })[0] || imie;
+      first.focus({preventScroll: true});
+    }, reduce ? 0 : 600);
+  }
+
+  // Mini-formularz w hero
+  $('quick').addEventListener('submit', function(e){
+    e.preventDefault();
+    setMode('sala');
+    var qd = $('q-data').value, qg = $('q-goscie').value;
+    if (qd) { flex.checked = false; date.disabled = false; date.value = qd; }
+    if (qg) guests.value = qg;
+    track('quick_check', {data: qd ? 'tak' : 'nie', goscie: qg});
+    goToForm();
   });
+
+  // ---------- Kalkulator ----------
+  var calc = $('kalkulator'), adults = $('dorosli'), kids = $('dzieci'), xAlk = $('x-alk'), xCzas = $('x-czas');
+  var state = {};
+  function clamp(el){ var v = parseInt(el.value, 10), min = +el.min, max = +el.max; if (isNaN(v)) v = min; v = Math.max(min, Math.min(max, v)); el.value = v; return v; }
+  function update(){
+    var pkg = calc.querySelector('input[name="pakiet"]:checked');
+    var price = +pkg.dataset.price, a = clamp(adults), k = clamp(kids), half = price / 2;
+    var alk = xAlk.checked ? a * +xAlk.dataset.perAdult : 0, czas = xCzas.checked ? +xCzas.dataset.flat : 0;
+    var total = Math.round((a * price + k * half + alk + czas) / 10) * 10;
+    $('wynik').textContent = 'ok. ' + fmt(total) + ' zł';
+    $('wynik-os').textContent = 'ok. ' + fmt(Math.round(total / (a + k))) + ' zł na gościa';
+    var parts = [a + ' ' + (a === 1 ? 'dorosły' : 'dorosłych') + ' × ' + price + ' zł'];
+    if (k) parts.push(k + ' ' + (k === 1 ? 'dziecko' : 'dzieci') + ' × ' + fmt(half, half % 1 ? 2 : 0) + ' zł');
+    if (alk) parts.push('korkowe ' + fmt(alk) + ' zł');
+    if (czas) parts.push('dodatkowa godzina ' + czas + ' zł');
+    $('wynik-opis').textContent = parts.join(' + ');
+    state = {pakiet: pkg.value, dorosli: a, dzieci: k, total: total, alk: !!alk, czas: !!czas};
+  }
+  calc.addEventListener('change', update);
+  [adults, kids].forEach(function(el){ el.addEventListener('input', function(){ if (el.value !== '') update(); }); });
+  calc.querySelectorAll('[data-step]').forEach(function(b){
+    b.addEventListener('click', function(){ var el = $(b.dataset.target); el.value = (parseInt(el.value, 10) || 0) + (+b.dataset.step); update(); });
+  });
+  update();
+  $('calc-send').addEventListener('click', function(){
+    setMode('sala');
+    guests.value = guestsRange(state.dorosli + state.dzieci);
+    var extra = [state.alk ? 'własny alkohol' : '', state.czas ? '+1 godz.' : ''].filter(Boolean).join(', ');
+    setPackageLine('Pakiet: ' + state.pakiet + ' — ' + state.dorosli + ' dorosłych, ' + state.dzieci + ' dzieci' + (extra ? ', ' + extra : '') + ' (kalkulator: ok. ' + fmt(state.total) + ' zł)');
+    track('calculator_send', {pakiet: state.pakiet, kwota: state.total});
+  });
+
+  // ---------- Wysyłka ----------
+  var success = $('success'), body = $('form-body');
+  var vcf = 'BEGIN:VCARD\nVERSION:3.0\nFN:Bistro Merano – przyjęcia\nORG:Bistro Merano\nTEL;TYPE=WORK,VOICE:+48227794065\nEMAIL:bistromerano@gmail.com\nADR;TYPE=WORK:;;ul. Sosnowa 3;Otwock;;05-400;Polska\nEND:VCARD';
+  $('vcard').href = 'data:text/vcard;charset=utf-8,' + encodeURIComponent(vcf);
+
+  function showSuccess(viaMail, name, rows, mailto){
+    body.hidden = true; success.hidden = false;
+    $('success-h').textContent = 'Dziękujemy, ' + name + '!';
+    $('success-text').textContent = viaMail
+      ? 'Otworzyliśmy program pocztowy z gotową wiadomością — kliknijcie „Wyślij”. Po jej otrzymaniu oddzwonimy z numeru 22 779 40 65 w ciągu 24 godzin.'
+      : 'Oddzwonimy z numeru 22 779 40 65 w ciągu 24 godzin (zapytania z weekendu: w poniedziałek do 12:00). Zapiszcie nasz numer, żeby odebrać.';
+    $('success-sum').innerHTML = '';
+    rows.forEach(function(r){ var li = document.createElement('li'); li.innerHTML = '<span></span><b></b>'; li.firstChild.textContent = r[0]; li.lastChild.textContent = r[1]; $('success-sum').appendChild(li); });
+    var again = $('mail-again'); again.hidden = !viaMail; if (viaMail) again.href = mailto;
+    $('success-h').focus();
+  }
+  tel.addEventListener('input', function(){ tel.setCustomValidity(''); });
+  $('f-again').addEventListener('click', function(){ success.hidden = true; body.hidden = false; imie.focus(); });
 
   form.addEventListener('submit', function(e){
     e.preventDefault();
+    var digits = tel.value.replace(/\D/g, '').length;
+    tel.setCustomValidity(digits >= 9 && digits <= 12 ? '' : 'Podajcie numer telefonu (min. 9 cyfr).');
     if (!form.reportValidity()) return;
-    var f = new FormData(form);
-    var when = f.get('data') ? new Date(f.get('data') + 'T12:00').toLocaleDateString('pl-PL', {day:'numeric', month:'long', year:'numeric'}) : 'do ustalenia';
-    var subject = 'Zapytanie: ' + f.get('okazja') + ', ' + when + ', ' + f.get('goscie') + ' os.';
-    var body = [
-      'Okazja: ' + f.get('okazja'),
-      'Data: ' + when,
-      'Liczba gości: ' + f.get('goscie'),
-      'Imię: ' + f.get('imie'),
-      'Telefon: ' + f.get('telefon'),
-      f.get('email') ? 'E-mail: ' + f.get('email') : null,
-      f.get('wiadomosc') ? '\n' + f.get('wiadomosc') : null
-    ].filter(Boolean).join('\n');
-    window.location.href = 'mailto:bistromerano@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
-    status.hidden = false;
-    status.textContent = 'Dziękujemy! Otworzyliśmy program pocztowy z gotową wiadomością — wystarczy ją wysłać. Jeśli nic się nie otworzyło, zadzwońcie: 22 779 40 65.';
+    var m = mode(), cat = m === 'catering';
+    var when = (!flex.checked && date.value) ? new Date(date.value + 'T12:00').toLocaleDateString('pl-PL', {day:'numeric', month:'long', year:'numeric'}) : 'elastyczny / do ustalenia';
+    var rows = [['Rodzaj', cat ? 'Catering z dowozem' : 'Przyjęcie w sali'], ['Okazja', sel.value], ['Termin', when], [cat ? 'Liczba osób' : 'Liczba gości', guests.value]];
+    if (cat) rows.push(['Dostawa do', place.value]);
+    rows.push(['Telefon', tel.value]);
+    var lines = rows.map(function(r){ return r[0] + ': ' + r[1]; });
+    lines.splice(4 + (cat ? 1 : 0), 0, 'Imię: ' + imie.value);
+    if ($('f-email').value) lines.push('E-mail: ' + $('f-email').value);
+    if (msg.value) lines.push('', msg.value);
+    var subject = (cat ? 'Catering: ' : 'Termin: ') + sel.value + ', ' + when + ', ' + guests.value + ' os.';
+    var mailto = 'mailto:bistromerano@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\n'));
+    track('generate_lead', {tryb: m, okazja: sel.value, goscie: guests.value});
+    var endpoint = form.dataset.endpoint;
+    if (endpoint) {
+      submit.disabled = true;
+      fetch(endpoint, {method: 'POST', headers: {Accept: 'application/json'}, body: new FormData(form)})
+        .then(function(r){ if (!r.ok) throw new Error(r.status); showSuccess(false, imie.value, rows); })
+        .catch(function(){ window.location.href = mailto; showSuccess(true, imie.value, rows, mailto); })
+        .then(function(){ submit.disabled = false; });
+    } else {
+      window.location.href = mailto;
+      showSuccess(true, imie.value, rows, mailto);
+    }
   });
 
-  // Przycisk na telefonie chowa się przy formularzu i stopce
-  var sticky = document.getElementById('sticky-cta');
+  // Pasek na telefonie: widoczny po przewinięciu hero, ukryty przy formularzu i stopce
+  var sticky = $('sticky-cta');
   if ('IntersectionObserver' in window) {
-    var hidden = new Set();
+    var visible = new Set();
     var io = new IntersectionObserver(function(entries){
-      entries.forEach(function(en){ en.isIntersecting ? hidden.add(en.target) : hidden.delete(en.target); });
-      sticky.classList.toggle('hidden', hidden.size > 0);
-    }, {threshold: 0.15});
-    io.observe(document.querySelector('.hero .actions'));
-    io.observe(document.getElementById('termin'));
+      entries.forEach(function(en){ en.isIntersecting ? visible.add(en.target) : visible.delete(en.target); });
+      sticky.classList.toggle('hidden', visible.size > 0);
+    }, {threshold: 0.1});
+    ['quick', 'termin'].forEach(function(id){ io.observe($(id)); });
     io.observe(document.querySelector('.footer'));
+  } else {
+    sticky.classList.remove('hidden');
   }
 })();
 </script>
