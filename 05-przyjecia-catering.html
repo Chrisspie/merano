@@ -440,6 +440,25 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
 .footer a:hover{color:var(--paper)}
 .footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-block:22px 28px;display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;font-size:12px}
 
+.pricelist{margin-top:clamp(48px,6vw,80px)}
+.pl-top{display:flex;justify-content:space-between;align-items:end;gap:16px 40px;flex-wrap:wrap;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.pl-top h3{font-size:clamp(26px,2.8vw,36px)}
+.pl-top p{font-size:14px;color:var(--muted);max-width:34em}
+.pl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
+.pl-card{padding:22px 24px;background:var(--card);border:1px solid var(--line);border-radius:16px}
+.pl-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px 14px;flex-wrap:wrap;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.pl-head h3{font-size:22px}
+.pl-head span{font-weight:700;font-size:14px;color:var(--accent)}
+.pl-card ul{list-style:none;padding:0;margin-top:10px;display:grid;gap:6px;font-size:14px;color:var(--muted);line-height:1.5}
+.pl-card li{padding-left:16px;position:relative}
+.pl-card li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--gold-light)}
+.pl-note{margin-top:12px;font-size:13px;color:var(--ink);font-weight:700}
+.pl-photo{position:relative;border-radius:16px;overflow:hidden;min-height:260px}
+.pl-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pl-photo figcaption{position:absolute;left:12px;bottom:12px;padding:6px 12px;border-radius:999px;background:rgba(42,35,32,.8);color:var(--paper);font-size:13px}
+@media (max-width:1180px){.pl-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:620px){.pl-grid{grid-template-columns:1fr}.pl-card{padding:20px 18px}}
+
 .sticky-cta{display:none}
 
 @media (max-width:1180px){
@@ -564,7 +583,7 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
       <a href="#catering">Catering</a>
       <a href="#opinie">Opinie</a>
       <a href="#faq">Pytania</a>
-      <a href="http://www.merano.pl/menu/">Restauracja ↗</a>
+      <a href="01-atelier.html#karta">Karta restauracji</a>
     </nav>
     <a class="header-phone" href="tel:+48227794065" data-loc="naglowek" aria-label="Zadzwoń: 22 779 40 65"><svg class="i"><use href="#i-phone"/></svg><span class="num">22&nbsp;779&nbsp;40&nbsp;65</span></a>
     <a class="btn btn-sm" href="#termin">Sprawdź termin</a>
@@ -578,7 +597,7 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
         <a href="#opinie">Opinie</a>
         <a href="#faq">Pytania</a>
         <a href="#termin">Sprawdź termin</a>
-        <a href="http://www.merano.pl/menu/">Restauracja ↗</a>
+        <a href="01-atelier.html#karta">Karta restauracji</a>
       </nav>
     </details>
   </div>
@@ -629,7 +648,7 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
       <a class="fork-card dark" href="#catering" data-tryb="catering">
         <span class="kicker">Catering z&nbsp;dowozem</span>
         <b>Nasza kuchnia u&nbsp;Was: w&nbsp;domu, w&nbsp;firmie, w&nbsp;plenerze.</b>
-        <span class="meta"><span class="tbc">od 10&nbsp;osób</span> · <span class="tbc">od 59&nbsp;zł/os.</span> · Otwock i&nbsp;okolice</span>
+        <span class="meta">finger food 9&nbsp;zł netto/szt. · dania od 51&nbsp;zł netto · Otwock i&nbsp;okolice</span>
         <span class="go">Zobaczcie catering <svg class="i"><use href="#i-arrow"/></svg></span>
       </a>
     </div>
@@ -795,10 +814,10 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
           <p class="for">Na chrzciny, mniejsze komunie i&nbsp;stypy</p>
           <p class="price"><span class="tbc">149&nbsp;zł</span><small>za osobę · <span class="tbc">ok.&nbsp;4&nbsp;godziny</span></small></p>
           <ul>
-            <li><b>Przystawka serwowana</b><span>np. tatar z&nbsp;łososia z&nbsp;ogórkiem i&nbsp;koprem</span></li>
-            <li><b>Zupa</b><span>rosół z&nbsp;domowym makaronem albo krem sezonowy</span></li>
-            <li><b>Danie główne do wyboru</b><span>np. polędwiczka w&nbsp;sosie ze śliwek, filet z&nbsp;dorsza, pierogi dla dzieci</span></li>
-            <li><b>Deser</b><span>mus z&nbsp;owocami sezonowymi</span></li>
+            <li><b>Przystawka serwowana</b><span>np. tatar wołowy albo mix warzyw w&nbsp;tempurze z&nbsp;tzatziki</span></li>
+            <li><b>Zupa</b><span>domowy rosół z&nbsp;makaronem albo krem dyniowy z&nbsp;konfiturą śliwkową</span></li>
+            <li><b>Danie główne do wyboru</b><span>np. mostek wołowy z&nbsp;sosem chrzanowym, udo z&nbsp;kaczki, filet z&nbsp;dorady z&nbsp;pesto; dla dzieci nuggetsy z&nbsp;ziemniakami</span></li>
+            <li><b>Deser</b><span>np. sernik baskijski albo tiramisu</span></li>
           </ul>
           <a class="btn btn-ghost" href="#termin" data-pakiet="Obiad rodzinny">Zapytaj o&nbsp;ten pakiet</a>
         </article>
@@ -809,9 +828,9 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
           <p class="price"><span class="tbc">199&nbsp;zł</span><small>za osobę · <span class="tbc">ok.&nbsp;6&nbsp;godzin</span></small></p>
           <ul>
             <li><b>Wszystko z&nbsp;obiadu rodzinnego</b><span>przystawka, zupa, danie główne, deser</span></li>
-            <li><b>Zimne przekąski na stołach</b><span>deska wędlin i&nbsp;serów, sałatki, pasty, pieczywo</span></li>
-            <li><b>Drugie danie ciepłe na półmiskach</b><span>np. pierś z&nbsp;kaczki z&nbsp;sosem wiśniowym</span></li>
-            <li><b>Stół słodki</b><span>monoporcje i&nbsp;ciasta od szefa kuchni</span></li>
+            <li><b>Zimne przekąski na stołach</b><span>talerze polskich wędlin i&nbsp;serów, sałatki, np. z&nbsp;marynowanego łososia z&nbsp;tzatziki</span></li>
+            <li><b>Drugie danie ciepłe na półmiskach</b><span>np. podwędzane żeberka z&nbsp;konfiturą śliwkową</span></li>
+            <li><b>Stół słodki</b><span>monoporcje, np. krem pistacjowy, mus czekoladowy z&nbsp;wiśniami</span></li>
           </ul>
           <a class="btn btn-light" href="#termin" data-pakiet="Przyjęcie">Zapytaj o&nbsp;ten pakiet</a>
         </article>
@@ -821,9 +840,9 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
           <p class="price"><span class="tbc">249&nbsp;zł</span><small>za osobę · <span class="tbc">do północy</span></small></p>
           <ul>
             <li><b>Obiad serwowany</b><span>przystawka, zupa, danie główne</span></li>
-            <li><b>Bufet zimny fusion</b><span>np. bao, sałatka z&nbsp;ośmiornicą, przekąski finger food</span></li>
+            <li><b>Bufet zimny fusion</b><span>mini burgery, tortille, spring rollsy, croissanty z&nbsp;sałatką z&nbsp;kaczki</span></li>
             <li><b>Ciepła kolacja</b><span>dwa dania podawane z&nbsp;podgrzewaczy</span></li>
-            <li><b>Stół słodki i&nbsp;owoce</b><span>monoporcje, ciasta, owoce sezonowe</span></li>
+            <li><b>Stół słodki i&nbsp;owoce</b><span>monoporcje, np. tapioka z&nbsp;owocami, mus mango; owoce</span></li>
           </ul>
           <a class="btn btn-ghost" href="#termin" data-pakiet="Przyjęcie z bufetem">Zapytaj o&nbsp;ten pakiet</a>
         </article>
@@ -898,7 +917,7 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
         <h2 id="szef-h">Menu Waszego przyjęcia układa szef kuchni.</h2>
         <p class="text">Łukasz Pielak jest właścicielem i&nbsp;szefem kuchni Merano, więc menu przyjęć ustala osobiście. Łączy kuchnię polską z&nbsp;fusion i&nbsp;smakami Orientu&nbsp;— tak, żeby babcia dostała swój rosół, a&nbsp;reszta stołu coś, o&nbsp;co zapyta przy deserze.</p>
         <div class="pills" aria-label="Rodzaje kuchni"><span>Kuchnia polska</span><span>Fusion</span><span>Smaki Orientu</span><span>Menu na zamówienie</span></div>
-        <div class="actions"><a class="link" href="http://www.merano.pl/menu/">Zobaczcie kartę restauracji <svg class="i"><use href="#i-arrow"/></svg></a></div>
+        <div class="actions"><a class="link" href="01-atelier.html#karta">Zobaczcie aktualną kartę <svg class="i"><use href="#i-arrow"/></svg></a></div>
       </div>
     </div>
   </section>
@@ -940,17 +959,12 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
   <section class="section" id="catering" aria-labelledby="catering-h">
     <div class="wrap cat">
       <div class="cat-media">
-        <img src="zdjecia/desery.jpg" srcset="zdjecia/desery-800.jpg 800w, zdjecia/desery.jpg 1450w" sizes="(max-width: 860px) 100vw, 42vw" width="1450" height="967" alt="Monoporcje deserów z malinami i płatkami migdałów oraz sałatka z ośmiornicą na drewnianych podstawkach" loading="lazy">
+        <img src="zdjecia/catering-bufet.jpg" width="800" height="1067" alt="Bufet cateringowy Merano: mini burgery, tortille i&nbsp;przekąski na drewnianych podstawkach" loading="lazy">
       </div>
       <div>
         <p class="kicker">Catering z&nbsp;dowozem</p>
         <h2 id="catering-h">Catering okolicznościowy i&nbsp;firmowy: Otwock i&nbsp;okolice.</h2>
-        <p class="text">Przygotujemy i&nbsp;dowieziemy jedzenie na przyjęcie w&nbsp;domu, spotkanie w&nbsp;firmie albo wydarzenie w&nbsp;plenerze. Od zestawu przekąsek dla <span class="tbc">10&nbsp;osób</span> po pełny bufet z&nbsp;obsługą kelnerską.</p>
-        <div class="cat-types">
-          <div class="cat-type"><div><h3>Okolicznościowy</h3><span class="from tbc">od 69&nbsp;zł/os.</span></div><p>Urodziny, komunia czy chrzciny w&nbsp;domu. Zimne płyty, dania ciepłe w&nbsp;podgrzewaczach, ciasta i&nbsp;monoporcje.</p></div>
-          <div class="cat-type"><div><h3>Firmowy</h3><span class="from tbc">od 59&nbsp;zł/os.</span></div><p>Spotkania, szkolenia, eventy. Finger food, lunch dla zespołu, przerwy kawowe. Faktura VAT.</p></div>
-          <div class="cat-type"><div><h3>Świąteczny</h3><span class="from tbc">od 89&nbsp;zł/os.</span></div><p>Wigilia w&nbsp;domu lub w&nbsp;firmie: pierogi, barszcz, ryby i&nbsp;ciasta. Zamówienia <span class="tbc">do 20&nbsp;grudnia</span>.</p></div>
-        </div>
+        <p class="text">Przygotujemy i&nbsp;dowieziemy jedzenie na przyjęcie w&nbsp;domu, spotkanie w&nbsp;firmie albo wydarzenie w&nbsp;plenerze. Zupy, dania główne z&nbsp;dodatkami, finger food od 9&nbsp;zł netto za sztukę, sałatki i&nbsp;desery monoporcje&nbsp;— pełny cennik poniżej.</p>
         <p class="levels-title">Jak przyjedzie jedzenie?</p>
         <div class="levels">
           <div class="level"><b>Dowóz</b><span>Dania w&nbsp;ekologicznych opakowaniach, ciepłe w&nbsp;termoboksach.</span><span class="p tbc">w&nbsp;cenie menu</span></div>
@@ -959,12 +973,16 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
         </div>
         <ul class="logistics">
           <li><svg class="i"><use href="#i-pin"/></svg><span>Dowóz w&nbsp;Otwocku <span class="tbc">gratis</span>; <span class="tbc">Józefów, Karczew, Celestynów: 30&nbsp;zł</span></span></li>
-          <li><svg class="i"><use href="#i-check"/></svg><span>Zamówienia <span class="tbc">od 10&nbsp;osób</span>, <span class="tbc">min. 3&nbsp;dni wcześniej</span></span></li>
+          <li><svg class="i"><use href="#i-check"/></svg><span>Finger food i&nbsp;desery od 10&nbsp;szt. z&nbsp;rodzaju; zamówienie <span class="tbc">min. 3&nbsp;dni wcześniej</span></span></li>
           <li><svg class="i"><use href="#i-clock"/></svg><span>Dostawa o&nbsp;godzinie, którą wybierzecie</span></li>
           <li><svg class="i"><use href="#i-pin"/></svg><span>Odbiór osobisty przy ul.&nbsp;Sosnowej&nbsp;3</span></li>
         </ul>
-        <div class="actions"><a class="btn" href="#termin" data-okazja="Catering okolicznościowy">Poproś o&nbsp;wycenę cateringu <svg class="i"><use href="#i-arrow"/></svg></a></div>
+        <div class="actions"><a class="btn" href="#termin" data-okazja="Catering okolicznościowy">Poproś o&nbsp;wycenę cateringu <svg class="i"><use href="#i-arrow"/></svg></a><a class="link" href="#cennik-cateringu" style="align-self:center">Zobaczcie cennik</a></div>
       </div>
+    </div>
+    <div class="wrap pricelist" id="cennik-cateringu">
+      <div class="pl-top"><h3>Cennik cateringu 2026</h3><p>Zupy, dania, finger food i&nbsp;desery: ceny netto. Finger food i&nbsp;desery zamawiacie od 10&nbsp;sztuk z&nbsp;danego rodzaju.</p></div>
+      <div class="pl-grid"><article class="pl-card"><div class="pl-head"><h3>Zupy</h3><span>22&nbsp;zł netto / porcja</span></div><ul><li>żurek à la Merano</li><li>rosół</li><li>rybna</li><li>grzybowa</li><li>krem pomidorowy z&nbsp;grzankami</li><li>krem warzywny</li><li>krem dyniowy</li></ul></article><article class="pl-card"><div class="pl-head"><h3>Dania główne</h3><span>51–65&nbsp;zł netto / porcja</span></div><ul><li>mostek wołowy · 61&nbsp;zł</li><li>udo kaczki · 61&nbsp;zł</li><li>podwędzane żeberka · 61&nbsp;zł</li><li>piccata z&nbsp;kurczaka · 51&nbsp;zł</li><li>łosoś · 61&nbsp;zł</li><li>halibut · 65&nbsp;zł</li><li>dla dzieci: nuggetsy z&nbsp;opiekanymi ziemniakami · 29&nbsp;zł</li></ul><p class="pl-note">Dodatki do wyboru: miodowa kapusta, kapusta curry, buraczki, warzywa w&nbsp;emulsji ziołowej; opiekane ziemniaki, kopytka, mix kasz, purée, zapiekanka ziemniaczana.</p></article><article class="pl-card"><div class="pl-head"><h3>Finger food</h3><span>9&nbsp;zł netto / szt.</span></div><ul><li>mini burgery: z&nbsp;szarpaną wołowiną, z&nbsp;kozim serem i&nbsp;śliwką, z&nbsp;szynką dojrzewającą i&nbsp;melonem, z&nbsp;marynowanym łososiem i&nbsp;wasabi</li><li>tortille: z&nbsp;kurczakiem i&nbsp;grillowanymi warzywami, z&nbsp;mixem serów, z&nbsp;szarpaną wołowiną, z&nbsp;rukolą i&nbsp;łososiem</li><li>spring rollsy: z&nbsp;pieczonym burakiem, z&nbsp;marynowanym łososiem i&nbsp;awokado</li><li>mini croissanty: z&nbsp;sałatką z&nbsp;kaczki, z&nbsp;szarpaną wołowiną, z&nbsp;mozzarellą i&nbsp;pomidorami</li></ul><p class="pl-note">Minimum 10 sztuk z&nbsp;danego rodzaju.</p></article><article class="pl-card"><div class="pl-head"><h3>Sałatki w&nbsp;miskach</h3><span>18&nbsp;zł / osoba (ok.&nbsp;150 g)</span></div><ul><li>z&nbsp;pieczonego indyka z&nbsp;sosem cezar i&nbsp;pesto z&nbsp;pieczonej papryki</li><li>z&nbsp;bekonem, brokułami i&nbsp;suszonymi pomidorami</li><li>z&nbsp;marynowanego łososia z&nbsp;tzatziki i&nbsp;kaparami</li><li>z&nbsp;grillowanych warzyw z&nbsp;mozzarellą i&nbsp;bazylią</li><li>z&nbsp;pikantnymi krewetkami i&nbsp;mango</li><li>sałatka ziemniaczana (kartofel salad)</li></ul><p class="pl-note">Talerz polskich wędlin dla 4&nbsp;osób: 130&nbsp;zł · talerz serów dla 4&nbsp;osób: 140&nbsp;zł.</p></article><article class="pl-card"><div class="pl-head"><h3>Desery monoporcje</h3><span>10&nbsp;zł netto / szt.</span></div><ul><li>krem pistacjowy z&nbsp;owocami</li><li>mus czekoladowy z&nbsp;wiśniami</li><li>mus z&nbsp;białej czekolady z&nbsp;malinami</li><li>mus mango</li><li>mus z&nbsp;chałwy ze śliwką</li><li>tiramisu</li><li>tapioka z&nbsp;owocami</li></ul><p class="pl-note">Minimum 10 sztuk z&nbsp;danego rodzaju.</p></article><figure class="pl-photo"><img src="zdjecia/catering-przekaski.jpg" width="672" height="504" alt="Przekąski cateringowe Merano w jednorazowych łódeczkach: warzywa, mozzarella, łosoś" loading="lazy"><figcaption>Przekąski z&nbsp;cateringu Merano</figcaption></figure></div>
     </div>
   </section>
 
@@ -1057,7 +1075,7 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
         </details>
         <details>
           <summary>Ile kosztuje catering z&nbsp;dowozem i&nbsp;co dokładnie przyjedzie?</summary>
-          <p>Zestawy okolicznościowe <span class="tbc">od 69&nbsp;zł/os.</span>, firmowe <span class="tbc">od 59&nbsp;zł/os.</span>, zamówienia <span class="tbc">od 10&nbsp;osób</span> i&nbsp;<span class="tbc">min. 3&nbsp;dni wcześniej</span>. Dowóz w&nbsp;Otwocku <span class="tbc">gratis</span>. Dania ciepłe przywozimy w&nbsp;termoboksach; zastawę z&nbsp;podgrzewaczami <span class="tbc">(+15&nbsp;zł/os.)</span> i&nbsp;obsługę kelnerską <span class="tbc">(od 300&nbsp;zł)</span> dodajemy na życzenie.</p>
+          <p>Zupy kosztują 22&nbsp;zł netto za porcję, dania główne 51–65&nbsp;zł netto, finger food 9&nbsp;zł netto za sztukę, a&nbsp;desery monoporcje 10&nbsp;zł netto (finger food i&nbsp;desery od 10&nbsp;szt. z&nbsp;rodzaju). Pełna lista jest w&nbsp;<a class="link" style="padding-bottom:0" href="#cennik-cateringu">cenniku cateringu</a>. Dowóz w&nbsp;Otwocku <span class="tbc">gratis</span>. Dania ciepłe przywozimy w&nbsp;termoboksach; zastawę z&nbsp;podgrzewaczami <span class="tbc">(+15&nbsp;zł/os.)</span> i&nbsp;obsługę kelnerską <span class="tbc">(od 300&nbsp;zł)</span> dodajemy na życzenie.</p>
         </details>
         <details>
           <summary>Czy zorganizujecie stypę w&nbsp;krótkim terminie?</summary>
