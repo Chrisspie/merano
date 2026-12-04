@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Sala na przyjęcia i catering w Otwocku — komunie, chrzciny, stypy | Bistro Merano</title>
-<meta name="description" content="Sala na przyjęcia w Otwocku dla 20–70 gości, na wyłączność, nad Bistro Merano. Komunie, chrzciny, urodziny, stypy i spotkania firmowe. Menu od 149 zł/os. z obsługą. Catering z dowozem. Sprawdź wolny termin.">
+<meta name="description" content="Sala na przyjęcia w Otwocku: ponad 100 m² na piętrze Bistro Merano. Komunie, chrzciny, urodziny, stypy i spotkania firmowe. Catering: zupy 22 zł, dania 51–65 zł, finger food 9 zł netto/szt.">
 <meta name="theme-color" content="#7a2b44">
 <!-- Po przeniesieniu na merano.pl podmień adresy w og:* i w JSON-LD na docelową domenę. -->
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pl_PL">
 <meta property="og:site_name" content="Bistro Merano">
 <meta property="og:title" content="Sala na przyjęcia i catering w Otwocku — Bistro Merano">
-<meta property="og:description" content="Komunie, chrzciny, urodziny, stypy i spotkania firmowe w sali na wyłączność nad Bistro Merano. Menu szefa kuchni, obsługa i catering z dowozem.">
+<meta property="og:description" content="Komunie, chrzciny, urodziny, stypy i spotkania firmowe w sali nad Bistro Merano. Menu z kuchni szefa i catering według cennika 2026.">
 <meta property="og:url" content="https://happy-bay-010d0a503.3.azurestaticapps.net/05-przyjecia-catering.html">
 <meta property="og:image" content="https://happy-bay-010d0a503.3.azurestaticapps.net/zdjecia/sala-przyjecie.jpg">
 <meta property="og:image:alt" content="Sala Bistro Merano przygotowana na przyjęcie">
@@ -44,7 +44,7 @@
   "sameAs": ["https://www.facebook.com/bistromerano", "https://www.instagram.com/meranobistro/"],
   "makesOffer": [
     {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Sala na przyjęcia okolicznościowe: komunie, chrzciny, urodziny, stypy, spotkania firmowe", "areaServed": "Otwock"}},
-    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Catering okolicznościowy, firmowy i świąteczny z dowozem", "areaServed": "Otwock i okolice"}}
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Catering okolicznościowy i firmowy", "areaServed": "Otwock"}}
   ]
 }
 </script>
@@ -440,6 +440,37 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
 .footer a:hover{color:var(--paper)}
 .footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-block:22px 28px;display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;font-size:12px}
 
+.pricelist{margin-top:clamp(48px,6vw,80px)}
+.pl-top{display:flex;justify-content:space-between;align-items:end;gap:16px 40px;flex-wrap:wrap;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.pl-top h3{font-size:clamp(26px,2.8vw,36px)}
+.pl-top p{font-size:14px;color:var(--muted);max-width:34em}
+.pl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
+.pl-card{padding:22px 24px;background:var(--card);border:1px solid var(--line);border-radius:16px}
+.pl-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px 14px;flex-wrap:wrap;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.pl-head h3{font-size:22px}
+.pl-head span{font-weight:700;font-size:14px;color:var(--accent)}
+.pl-card ul{list-style:none;padding:0;margin-top:10px;display:grid;gap:6px;font-size:14px;color:var(--muted);line-height:1.5}
+.pl-card li{padding-left:16px;position:relative}
+.pl-card li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--gold-light)}
+.pl-note{margin-top:12px;font-size:13px;color:var(--ink);font-weight:700}
+.pl-photo{position:relative;border-radius:16px;overflow:hidden;min-height:260px}
+.pl-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pl-photo figcaption{position:absolute;left:12px;bottom:12px;padding:6px 12px;border-radius:999px;background:rgba(42,35,32,.8);color:var(--paper);font-size:13px}
+@media (max-width:1180px){.pl-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:620px){.pl-grid{grid-template-columns:1fr}.pl-card{padding:20px 18px}}
+
+.menu-foot{display:grid;grid-template-columns:1.3fr 1fr;gap:24px;align-items:center;margin-top:28px}
+.menu-cta{display:flex;justify-content:flex-end}
+.price-box{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;padding:22px 24px;border-radius:16px;background:var(--accent);color:var(--on-accent)}
+.price-box b{font:400 22px/1.2 var(--serif);flex-basis:100%}
+.price-box .btn{margin-left:auto}
+.calc-rows{display:grid;gap:16px}
+.calc-select{display:grid;gap:8px;font-size:14px;color:var(--on-dark-muted)}
+.calc select{width:100%;min-height:48px;padding:10px 12px;border:1px solid rgba(255,255,255,.28);border-radius:12px;background:var(--ink);color:var(--paper);font:15px/1.3 var(--sans)}
+.calc-warn{color:var(--gold-light)!important;font-weight:700}
+#cennik-cateringu + .wrap .calc{margin-top:40px}
+@media (max-width:860px){.menu-foot{grid-template-columns:1fr}}
+
 .sticky-cta{display:none}
 
 @media (max-width:1180px){
@@ -546,8 +577,7 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
 <aside class="projectbar" aria-label="Informacja o projekcie">
   <div class="wrap">
     <a href="index.html">← Wszystkie projekty</a>
-    <p>Projekt 05. <b>Podkreślenie kropkami*</b> = dane przykładowe do potwierdzenia, <span class="fill">[żółte pole]</span> = informacja do uzupełnienia przez Merano.</p>
-    <button type="button" id="toggle-tbc" aria-pressed="false">Ukryj oznaczenia*</button>
+    <p>Projekt 05. Menu i&nbsp;ceny pochodzą z&nbsp;dokumentów Merano: karty, oferty cateringowej 2026 i&nbsp;oferty finger food. <span class="fill">[Żółte pola]</span> trzeba uzupełnić przed publikacją.</p>
   </div>
 </aside>
 
@@ -560,11 +590,11 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
     <nav class="nav" aria-label="Menu główne">
       <a href="#okazje">Okazje</a>
       <a href="#sala">Sala</a>
-      <a href="#menu">Ceny</a>
+      <a href="#menu">Menu</a>
       <a href="#catering">Catering</a>
       <a href="#opinie">Opinie</a>
       <a href="#faq">Pytania</a>
-      <a href="http://www.merano.pl/menu/">Restauracja ↗</a>
+      <a href="01-atelier.html#karta">Karta restauracji</a>
     </nav>
     <a class="header-phone" href="tel:+48227794065" data-loc="naglowek" aria-label="Zadzwoń: 22 779 40 65"><svg class="i"><use href="#i-phone"/></svg><span class="num">22&nbsp;779&nbsp;40&nbsp;65</span></a>
     <a class="btn btn-sm" href="#termin">Sprawdź termin</a>
@@ -573,12 +603,12 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
       <nav aria-label="Menu mobilne">
         <a href="#okazje">Okazje</a>
         <a href="#sala">Sala</a>
-        <a href="#menu">Ceny</a>
+        <a href="#menu">Menu</a>
         <a href="#catering">Catering</a>
         <a href="#opinie">Opinie</a>
         <a href="#faq">Pytania</a>
         <a href="#termin">Sprawdź termin</a>
-        <a href="http://www.merano.pl/menu/">Restauracja ↗</a>
+        <a href="01-atelier.html#karta">Karta restauracji</a>
       </nav>
     </details>
   </div>
@@ -589,13 +619,12 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
     <div class="wrap hero-grid">
       <div class="hero-copy">
         <p class="kicker"><a class="kick-rating" href="#opinie"><span aria-hidden="true">★</span> 4,7 w&nbsp;Google</a> · Bistro Merano · ul.&nbsp;Sosnowa&nbsp;3, Otwock</p>
-        <h1>Sala na przyjęcia w&nbsp;Otwocku. <em><span class="tbc">Do&nbsp;70&nbsp;gości</span>, <span class="tbc">tylko dla Was</span>.</em></h1>
-        <p class="lead">Komunie, chrzciny, urodziny, stypy i&nbsp;spotkania firmowe w&nbsp;klimatyzowanej sali ponad 100&nbsp;m² nad Bistro Merano. Menu szefa kuchni z&nbsp;napojami i&nbsp;obsługą, <span class="tbc">bez opłaty za salę</span>.</p>
+        <h1>Sala na przyjęcia w&nbsp;Otwocku. <em>Ponad 100&nbsp;m² <span style="white-space:nowrap">na piętrze</span> Merano.</em></h1>
+        <p class="lead">Komunie, chrzciny, urodziny, stypy i&nbsp;spotkania firmowe w&nbsp;sali nad Bistro Merano. Menu przygotowuje kuchnia szefa Łukasza Pielaka, a&nbsp;na przyjęcie w&nbsp;domu albo w&nbsp;firmie zamówicie u&nbsp;nas catering.</p>
         <ul class="quals" aria-label="Najważniejsze informacje">
-          <li><svg class="i"><use href="#i-check"/></svg><span class="tbc">20–70&nbsp;gości</span></li>
-          <li><svg class="i"><use href="#i-check"/></svg><span class="tbc">na wyłączność</span></li>
-          <li><svg class="i"><use href="#i-check"/></svg><span class="tbc">od 149&nbsp;zł/os.</span></li>
-          <li><svg class="i"><use href="#i-check"/></svg><span class="tbc">odpowiedź w&nbsp;24 h</span></li>
+          <li><svg class="i"><use href="#i-check"/></svg><span>sala ponad 100&nbsp;m²</span></li>
+          <li><svg class="i"><use href="#i-check"/></svg><span>ogród dla mniejszych grup</span></li>
+          <li><svg class="i"><use href="#i-check"/></svg><span>catering od 9&nbsp;zł netto/szt.</span></li>
         </ul>
         <form class="quick" id="quick" aria-label="Szybkie sprawdzenie terminu">
           <label>Termin przyjęcia<input type="date" id="q-data" name="q-data"></label>
@@ -607,14 +636,14 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
         </form>
         <p class="hero-alt">
           <a href="tel:+48227794065" data-loc="hero"><svg class="i"><use href="#i-phone"/></svg>albo zadzwońcie: 22&nbsp;779&nbsp;40&nbsp;65</a>
-          <a href="#catering" data-tryb="catering">Szukacie tylko cateringu z&nbsp;dowozem? →</a>
+          <a href="#catering" data-tryb="catering">Szukacie tylko cateringu? →</a>
         </p>
       </div>
       <div class="hero-media">
         <img src="zdjecia/sala-przyjecie.jpg" srcset="zdjecia/sala-przyjecie-800.jpg 800w, zdjecia/sala-przyjecie.jpg 1450w" sizes="(max-width: 860px) 100vw, 50vw" width="1450" height="967" alt="Sala na piętrze Bistro Merano udekorowana na rodzinne przyjęcie: długie stoły z białymi obrusami, kwiaty i balony" fetchpriority="high">
         <a class="badge" href="#opinie">
           <span class="stars" aria-hidden="true">★★★★★</span>
-          <span><b>4,7 / 5 w&nbsp;Google</b><small><span class="tbc">871 opinii</span> gości · przeczytajcie</small></span>
+          <span><b>4,7 / 5 w&nbsp;Google</b><small>przeczytajcie opinie gości</small></span>
         </a>
       </div>
     </div>
@@ -622,27 +651,27 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
     <div class="wrap fork" aria-label="Czego szukacie?">
       <a class="fork-card" href="#sala">
         <span class="kicker">Przyjęcie w&nbsp;naszej sali</span>
-        <b>Sala ponad 100&nbsp;m², menu szefa kuchni i&nbsp;obsługa kelnerska.</b>
-        <span class="meta"><span class="tbc">20–70&nbsp;gości</span> · <span class="tbc">od 149&nbsp;zł/os.</span> · klimatyzacja · ogród dla mniejszych grup</span>
-        <span class="go">Zobaczcie salę i&nbsp;ceny <svg class="i"><use href="#i-arrow"/></svg></span>
+        <b>Sala ponad 100&nbsp;m² na piętrze i&nbsp;menu z&nbsp;kuchni szefa Łukasza Pielaka.</b>
+        <span class="meta">nad restauracją · klimatyzacja · ogród dla mniejszych grup</span>
+        <span class="go">Zobaczcie salę i&nbsp;menu <svg class="i"><use href="#i-arrow"/></svg></span>
       </a>
       <a class="fork-card dark" href="#catering" data-tryb="catering">
-        <span class="kicker">Catering z&nbsp;dowozem</span>
+        <span class="kicker">Catering</span>
         <b>Nasza kuchnia u&nbsp;Was: w&nbsp;domu, w&nbsp;firmie, w&nbsp;plenerze.</b>
-        <span class="meta"><span class="tbc">od 10&nbsp;osób</span> · <span class="tbc">od 59&nbsp;zł/os.</span> · Otwock i&nbsp;okolice</span>
-        <span class="go">Zobaczcie catering <svg class="i"><use href="#i-arrow"/></svg></span>
+        <span class="meta">finger food 9&nbsp;zł netto/szt. · zupy 22&nbsp;zł · dania 51–65&nbsp;zł netto</span>
+        <span class="go">Zobaczcie cennik cateringu <svg class="i"><use href="#i-arrow"/></svg></span>
       </a>
     </div>
 
-    <!-- Pasek sezonowy: aktualizować co kwartał (styczeń: komunie, wrzesień: wigilie firmowe). -->
+    <!-- Pasek sezonowy: aktualizować co kwartał. -->
     <div class="season">
       <div class="wrap season-grid">
-        <h2 class="season-label">Wolne terminy</h2>
+        <h2 class="season-label">Teraz</h2>
         <div class="season-item">
           <div>
             <small>Grudzień 2026</small>
-            <h3>Wigilie firmowe i&nbsp;catering świąteczny</h3>
-            <p>Sala: wolne <span class="tbc">15 i&nbsp;18&nbsp;grudnia</span>. Catering świąteczny zamawiacie <span class="tbc">do 20&nbsp;grudnia</span>.</p>
+            <h3>Wigilie firmowe</h3>
+            <p>Spotkanie świąteczne w&nbsp;naszej sali albo catering do biura: zupy, dania główne, finger food i&nbsp;desery.</p>
           </div>
           <a class="btn btn-light btn-sm" href="#termin" data-okazja="Spotkanie firmowe / wigilia">Zapytaj</a>
         </div>
@@ -650,7 +679,7 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
           <div>
             <small>Maj 2027</small>
             <h3>Przyjęcia komunijne</h3>
-            <p>Wolne niedziele: <span class="tbc">9, 23 i&nbsp;30 maja</span>. Zarezerwujcie salę, menu ustalimy później.</p>
+            <p>Zapytajcie o&nbsp;wolne terminy w&nbsp;maju. Menu ustalimy spokojnie później.</p>
           </div>
           <a class="btn btn-light btn-sm" href="#termin" data-okazja="Komunia">Sprawdź datę</a>
         </div>
@@ -669,40 +698,34 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
       </div>
       <div class="occasions">
         <article class="occ featured">
-          <span class="tag">Wolne niedziele w&nbsp;maju 2027</span>
+          <span class="tag">Komunie 2027</span>
           <h3>Komunia święta</h3>
-          <p>Obiad zaraz po uroczystości w&nbsp;kościele, menu dziecięce, podanie tortu i&nbsp;stół słodki. Dzieci mają swoje miejsce, dorośli&nbsp;— spokojną rozmowę.</p>
-          <p class="meta">zwykle 30–60&nbsp;gości</p>
+          <p>Obiad zaraz po uroczystości w&nbsp;kościele, dania dla dzieci i&nbsp;stół z&nbsp;deserami monoporcjami. Dzieci mają swoje miejsce, dorośli&nbsp;— spokojną rozmowę.</p>
           <a class="more" href="#termin" data-okazja="Komunia">Sprawdź termin komunii <svg class="i"><use href="#i-arrow"/></svg></a>
         </article>
         <article class="occ">
           <h3>Chrzciny</h3>
           <p>Rodzinny obiad dla dziadków, chrzestnych i&nbsp;najbliższych. Dania podajemy tak, żeby rodzice też zdążyli zjeść ciepłe.</p>
-          <p class="meta">zwykle 15–40&nbsp;gości</p>
           <a class="more" href="#termin" data-okazja="Chrzciny">Sprawdź termin chrzcin <svg class="i"><use href="#i-arrow"/></svg></a>
         </article>
         <article class="occ">
           <h3>Urodziny i&nbsp;jubileusze</h3>
           <p>Osiemnastki, okrągłe urodziny, rocznice ślubu. Kolacja serwowana albo bufet, z&nbsp;miejscem do tańca&nbsp;— tak, jak lubicie się bawić.</p>
-          <p class="meta">zwykle 20–70&nbsp;gości</p>
           <a class="more" href="#termin" data-okazja="Urodziny / jubileusz">Sprawdź termin <svg class="i"><use href="#i-arrow"/></svg></a>
         </article>
         <article class="occ">
           <h3>Spotkania firmowe i&nbsp;wigilie</h3>
           <p>Wigilie firmowe, jubileusze, szkolenia z&nbsp;lunchem i&nbsp;przerwą kawową. Menu w&nbsp;Waszym budżecie, faktura VAT.</p>
-          <p class="meta">zwykle 10–70&nbsp;osób</p>
           <a class="more" href="#termin" data-okazja="Spotkanie firmowe / wigilia">Sprawdź termin <svg class="i"><use href="#i-arrow"/></svg></a>
         </article>
         <article class="occ">
           <h3>Stypa (konsolacja)</h3>
-          <p>Ciepły posiłek i&nbsp;spokojne miejsce po pożegnaniu bliskiej osoby. Organizujemy ją z&nbsp;wyczuciem, <span class="tbc">nawet na następny dzień</span>.</p>
-          <p class="meta">wszystko ustalimy w&nbsp;jednej rozmowie</p>
+          <p>Ciepły posiłek i&nbsp;spokojne miejsce po pożegnaniu bliskiej osoby. Organizujemy ją z&nbsp;wyczuciem. Zadzwońcie, a&nbsp;ustalimy wszystko w&nbsp;jednej rozmowie.</p>
           <a class="more" href="tel:+48227794065" data-loc="stypa">Zadzwońcie: 22&nbsp;779&nbsp;40&nbsp;65 <svg class="i"><use href="#i-phone"/></svg></a>
         </article>
         <article class="occ">
           <h3>Kameralne spotkania</h3>
           <p>Zaręczyny, rocznica, niedzielny obiad w&nbsp;większym gronie. W&nbsp;restauracji na parterze albo, w&nbsp;ciepłe miesiące, w&nbsp;ogrodzie.</p>
-          <p class="meta">zwykle <span class="tbc">do 20&nbsp;gości</span></p>
           <a class="more" href="#termin" data-okazja="Kameralne spotkanie">Sprawdź termin <svg class="i"><use href="#i-arrow"/></svg></a>
         </article>
       </div>
@@ -720,24 +743,22 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
       </div>
       <div>
         <p class="kicker">Sala na piętrze</p>
-        <h2 id="sala-h">Sala na przyjęcia w&nbsp;Otwocku: ponad 100&nbsp;m² <span class="tbc">na wyłączność</span>.</h2>
-        <p class="text">Jasna sala nad restauracją, z&nbsp;dużymi oknami i&nbsp;miejscem na bufet. Stoły ustawiamy pod Wasze przyjęcie: jeden długi stół, dwa rzędy albo podkowa&nbsp;— z&nbsp;miejscem na tort i&nbsp;stół słodki.</p>
+        <h2 id="sala-h">Sala na przyjęcia w&nbsp;Otwocku: ponad 100&nbsp;m² na piętrze.</h2>
+        <p class="text">Jasna sala nad restauracją, w&nbsp;centrum Otwocka, z&nbsp;dużymi oknami i&nbsp;miejscem na bufet. Stoły ustawiamy pod Wasze przyjęcie: jeden długi stół, dwa rzędy albo podkowa.</p>
         <dl class="spec">
-          <div><dt>Liczba gości</dt><dd><span class="tbc">20–70 przy stołach</span>, <span class="tbc">do 90 na stojąco</span></dd></div>
-          <div><dt>Wyłączność</dt><dd>Osobne piętro, <span class="tbc">tylko Wasi goście</span></dd></div>
-          <div><dt>Wejście</dt><dd>Parter <span class="tbc">bez barier</span>; na piętro: <span class="fill">[schody / winda]</span></dd></div>
+          <div><dt>Powierzchnia</dt><dd>Ponad 100&nbsp;m²</dd></div>
+          <div><dt>Liczba gości</dt><dd><span class="fill">[ile osób przy stołach / na stojąco]</span></dd></div>
+          <div><dt>Położenie</dt><dd>Piętro nad restauracją</dd></div>
+          <div><dt>Wejście</dt><dd>Parter przystosowany dla wózków; na piętro: <span class="fill">[schody / winda]</span></dd></div>
           <div><dt>Parking</dt><dd><span class="fill">[gdzie i&nbsp;ile miejsc]</span></dd></div>
           <div><dt>Klimat</dt><dd>Klimatyzacja, duże okna</dd></div>
-          <div><dt>Dźwięk i&nbsp;obraz</dt><dd>Nagłośnienie, <span class="tbc">mikrofon</span>, projektor: <span class="fill">[tak / nie]</span></dd></div>
-          <div><dt>Dla dzieci</dt><dd><span class="tbc">Krzesełka do karmienia, kącik zabaw</span></dd></div>
-          <div><dt>Taniec</dt><dd><span class="tbc">Miejsce na parkiet, własny DJ do 23:00</span></dd></div>
-          <div><dt>Dekorowanie</dt><dd>Wejście do sali <span class="tbc">2&nbsp;godziny przed przyjęciem</span></dd></div>
+          <div><dt>Bufet</dt><dd>Miejsce na bufet z&nbsp;podgrzewaczami</dd></div>
           <div><dt>Ogród</dt><dd>Dla mniejszych grup, w&nbsp;ciepłe miesiące</dd></div>
         </dl>
         <div class="visit">
           <div>
             <h3>Zobaczcie salę na żywo.</h3>
-            <p>Krótki spacer, układy stołów i&nbsp;wolne terminy. <span class="tbc">15&nbsp;minut, bez zobowiązań.</span></p>
+            <p>Umówcie się na krótką wizytę: pokażemy salę i&nbsp;porozmawiamy o&nbsp;menu.</p>
           </div>
           <a class="btn btn-light" href="#termin" data-okazja="Obejrzenie sali">Umówcie wizytę</a>
         </div>
@@ -745,149 +766,24 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
     </div>
   </section>
 
-  <section class="section" id="w-cenie" aria-labelledby="cena-h">
-    <div class="wrap included">
-      <div>
-        <p class="kicker">W&nbsp;cenie przyjęcia</p>
-        <h2 id="cena-h">Przyjeżdżacie na gotowe. Bez ukrytych kosztów.</h2>
-        <div class="fees">
-          <h3>Wszystkie dopłaty w&nbsp;jednym miejscu</h3>
-          <p class="sub">Innych opłat nie ma. Każdą z&nbsp;nich zobaczycie w&nbsp;wycenie, zanim cokolwiek zarezerwujecie.</p>
-          <table>
-            <tbody>
-              <tr class="free"><th scope="row">Wynajem sali</th><td><span class="tbc">0&nbsp;zł od 20&nbsp;osób</span></td></tr>
-              <tr class="free"><th scope="row">Obsługa, nakrycie, napoje zimne, kawa i&nbsp;herbata</th><td>w&nbsp;cenie menu</td></tr>
-              <tr class="free"><th scope="row">Podanie i&nbsp;pokrojenie Waszego tortu</th><td><span class="tbc">0&nbsp;zł</span></td></tr>
-              <tr><th scope="row">Własny alkohol (korkowe)</th><td><span class="tbc">15&nbsp;zł / os.</span></td></tr>
-              <tr><th scope="row">Przedłużenie przyjęcia</th><td><span class="tbc">300&nbsp;zł / godz.</span></td></tr>
-              <tr><th scope="row">Tort z&nbsp;Merano</th><td><span class="tbc">od 120&nbsp;zł / kg</span></td></tr>
-              <tr><th scope="row">Dekoracje: kwiaty, balony, winietki</th><td><span class="tbc">od 300&nbsp;zł</span></td></tr>
-            </tbody>
-          </table>
-          <p class="foot">Ceny brutto (z&nbsp;VAT). Dla firm wystawiamy fakturę.</p>
-        </div>
-      </div>
-      <ul class="inc-list">
-        <li><svg class="i"><use href="#i-check"/></svg><div><b>Sala na czas przyjęcia</b><span class="tbc">Na wyłączność, bez opłaty przy menu od 20&nbsp;osób</span></div></li>
-        <li><svg class="i"><use href="#i-check"/></svg><div><b>Nakrycie stołów</b><span>Obrusy, serwetki, pokrowce na krzesła i&nbsp;zastawa</span></div></li>
-        <li><svg class="i"><use href="#i-check"/></svg><div><b>Obsługa kelnerska</b><span>Przez całe przyjęcie, od powitania do deseru</span></div></li>
-        <li><svg class="i"><use href="#i-check"/></svg><div><b>Menu z&nbsp;szefem kuchni</b><span>Z&nbsp;daniami dla dzieci i&nbsp;gości na diecie</span></div></li>
-        <li><svg class="i"><use href="#i-check"/></svg><div><b>Napoje bez limitu</b><span class="tbc">Woda, soki, napoje gazowane, kawa i&nbsp;herbata</span></div></li>
-        <li><svg class="i"><use href="#i-check"/></svg><div><b>Podanie tortu</b><span>Waszego albo zamówionego u&nbsp;nas</span></div></li>
-        <li><svg class="i"><use href="#i-check"/></svg><div><b>Opiekun przyjęcia</b><span>Jedna osoba od zapytania do rozliczenia</span></div></li>
-        <li><svg class="i"><use href="#i-check"/></svg><div><b>Sprzątanie po przyjęciu</b><span>Wychodzicie, kiedy chcecie&nbsp;— resztą zajmujemy się my</span></div></li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="section alt" id="menu" aria-labelledby="menu-h">
+  <section class="section" id="menu" aria-labelledby="menu-h">
     <div class="wrap">
       <div class="section-head">
         <div>
-          <p class="kicker">Menu i&nbsp;ceny</p>
-          <h2 id="menu-h">Menu i&nbsp;ceny przyjęć: trzy pakiety <span class="tbc">od 149&nbsp;zł/os.</span></h2>
+          <p class="kicker">Menu przyjęcia</p>
+          <h2 id="menu-h">Co podajemy na przyjęciach.</h2>
         </div>
-        <p class="text">Ceny brutto za osobę dorosłą, z&nbsp;napojami zimnymi, kawą, herbatą i&nbsp;obsługą. Poniżej przykładowe dania&nbsp;— ostateczne menu układamy razem, z&nbsp;tego, co akurat jest w&nbsp;sezonie.</p>
+        <p class="text">Menu przyjęcia układamy z&nbsp;dań naszej kuchni: z&nbsp;karty restauracji i&nbsp;z&nbsp;oferty cateringowej 2026. Poniżej przykłady. Razem wybierzemy zestaw dla Waszych gości.</p>
       </div>
-      <div class="packages">
-        <article class="pkg">
-          <h3>Obiad rodzinny</h3>
-          <p class="for">Na chrzciny, mniejsze komunie i&nbsp;stypy</p>
-          <p class="price"><span class="tbc">149&nbsp;zł</span><small>za osobę · <span class="tbc">ok.&nbsp;4&nbsp;godziny</span></small></p>
-          <ul>
-            <li><b>Przystawka serwowana</b><span>np. tatar z&nbsp;łososia z&nbsp;ogórkiem i&nbsp;koprem</span></li>
-            <li><b>Zupa</b><span>rosół z&nbsp;domowym makaronem albo krem sezonowy</span></li>
-            <li><b>Danie główne do wyboru</b><span>np. polędwiczka w&nbsp;sosie ze śliwek, filet z&nbsp;dorsza, pierogi dla dzieci</span></li>
-            <li><b>Deser</b><span>mus z&nbsp;owocami sezonowymi</span></li>
-          </ul>
-          <a class="btn btn-ghost" href="#termin" data-pakiet="Obiad rodzinny">Zapytaj o&nbsp;ten pakiet</a>
-        </article>
-        <article class="pkg featured">
-          <span class="pkg-badge">Najczęściej wybierany</span>
-          <h3>Przyjęcie</h3>
-          <p class="for">Na komunie, urodziny i&nbsp;rocznice</p>
-          <p class="price"><span class="tbc">199&nbsp;zł</span><small>za osobę · <span class="tbc">ok.&nbsp;6&nbsp;godzin</span></small></p>
-          <ul>
-            <li><b>Wszystko z&nbsp;obiadu rodzinnego</b><span>przystawka, zupa, danie główne, deser</span></li>
-            <li><b>Zimne przekąski na stołach</b><span>deska wędlin i&nbsp;serów, sałatki, pasty, pieczywo</span></li>
-            <li><b>Drugie danie ciepłe na półmiskach</b><span>np. pierś z&nbsp;kaczki z&nbsp;sosem wiśniowym</span></li>
-            <li><b>Stół słodki</b><span>monoporcje i&nbsp;ciasta od szefa kuchni</span></li>
-          </ul>
-          <a class="btn btn-light" href="#termin" data-pakiet="Przyjęcie">Zapytaj o&nbsp;ten pakiet</a>
-        </article>
-        <article class="pkg">
-          <h3>Przyjęcie z&nbsp;bufetem</h3>
-          <p class="for">Na jubileusze, osiemnastki i&nbsp;spotkania firmowe</p>
-          <p class="price"><span class="tbc">249&nbsp;zł</span><small>za osobę · <span class="tbc">do północy</span></small></p>
-          <ul>
-            <li><b>Obiad serwowany</b><span>przystawka, zupa, danie główne</span></li>
-            <li><b>Bufet zimny fusion</b><span>np. bao, sałatka z&nbsp;ośmiornicą, przekąski finger food</span></li>
-            <li><b>Ciepła kolacja</b><span>dwa dania podawane z&nbsp;podgrzewaczy</span></li>
-            <li><b>Stół słodki i&nbsp;owoce</b><span>monoporcje, ciasta, owoce sezonowe</span></li>
-          </ul>
-          <a class="btn btn-ghost" href="#termin" data-pakiet="Przyjęcie z bufetem">Zapytaj o&nbsp;ten pakiet</a>
-        </article>
+      <div class="pl-grid"><article class="pl-card"><div class="pl-head"><h3>Na powitanie</h3></div><ul><li>mini burgery z&nbsp;kozim serem i&nbsp;śliwką</li><li>tortille z&nbsp;szarpaną wołowiną</li><li>spring rollsy z&nbsp;pieczonym burakiem</li><li>mini croissanty z&nbsp;sałatką z&nbsp;kaczki</li></ul><p class="pl-note">Finger food z&nbsp;oferty 2026</p></article><article class="pl-card"><div class="pl-head"><h3>Przystawki i&nbsp;sałatki</h3></div><ul><li>tatar wołowy</li><li>mix warzyw w&nbsp;tempurze z&nbsp;tzatziki</li><li>sałatka z&nbsp;marynowanego łososia z&nbsp;tzatziki i&nbsp;kaparami</li><li>talerze polskich wędlin i&nbsp;serów</li></ul></article><article class="pl-card"><div class="pl-head"><h3>Zupy</h3></div><ul><li>domowy rosół</li><li>żurek à la Merano</li><li>krem dyniowy</li><li>zupa rybna</li></ul></article><article class="pl-card"><div class="pl-head"><h3>Dania główne</h3></div><ul><li>mostek wołowy</li><li>udo kaczki</li><li>podwędzane żeberka</li><li>piccata z&nbsp;kurczaka</li><li>łosoś albo halibut</li></ul><p class="pl-note">Z&nbsp;dodatkami: kopytka, opiekane ziemniaki, purée, mix kasz, miodowa kapusta, buraczki</p></article><article class="pl-card"><div class="pl-head"><h3>Dla dzieci i&nbsp;wegetarian</h3></div><ul><li>nuggetsy z&nbsp;opiekanymi ziemniakami</li><li>domowy rosół</li><li>bao z&nbsp;serem halloumi</li><li>naleśnik z&nbsp;szakszuką</li><li>pasta z&nbsp;sosem pomidorowym</li></ul></article><article class="pl-card"><div class="pl-head"><h3>Desery</h3></div><ul><li>krem pistacjowy z&nbsp;owocami</li><li>mus czekoladowy z&nbsp;wiśniami</li><li>mus z&nbsp;białej czekolady z&nbsp;malinami</li><li>tapioka z&nbsp;owocami</li></ul></article></div>
+      <div class="menu-foot">
+        <p class="text">Przy każdym daniu w&nbsp;karcie podajemy alergeny, a&nbsp;menu możemy też ułożyć od zera. <a class="link" style="padding-bottom:0" href="01-atelier.html#karta">Zobaczcie aktualną kartę</a></p>
+        <div class="menu-cta"><a class="btn" href="#termin" data-okazja="Komunia">Zapytajcie o&nbsp;menu i&nbsp;wycenę <svg class="i"><use href="#i-arrow"/></svg></a></div>
       </div>
-      <div class="pkg-notes">
-        <p><b>Dzieci</b><span class="tbc">Do 10&nbsp;lat&nbsp;— połowa ceny</span>, z&nbsp;menu dziecięcym.</p>
-        <p><b>Diety i&nbsp;alergie</b>Wegetariańskie, wegańskie i&nbsp;bezglutenowe wersje dań <span class="tbc">bez dopłaty</span>.</p>
-        <p><b>Kuchnia</b>Polska, fusion i&nbsp;smaki Orientu. Menu możemy też ułożyć od zera.</p>
-      </div>
-
-      <form class="calc" id="kalkulator" aria-labelledby="calc-h" onsubmit="return false">
-        <div>
-          <p class="kicker">Kalkulator</p>
-          <h3 id="calc-h">Policzcie koszt przyjęcia z&nbsp;dopłatami</h3>
-          <fieldset>
-            <legend>Pakiet</legend>
-            <div class="chips">
-              <label><input type="radio" name="pakiet" value="Obiad rodzinny" data-price="149"><span>Obiad rodzinny</span></label>
-              <label><input type="radio" name="pakiet" value="Przyjęcie" data-price="199" checked><span>Przyjęcie</span></label>
-              <label><input type="radio" name="pakiet" value="Przyjęcie z bufetem" data-price="249"><span>Z&nbsp;bufetem</span></label>
-            </div>
-          </fieldset>
-          <fieldset>
-            <legend>Liczba gości</legend>
-            <div class="steppers">
-              <div>
-                <label class="step-label" for="dorosli">Dorośli</label>
-                <div class="stepper">
-                  <button type="button" data-step="-1" data-target="dorosli" aria-label="Mniej dorosłych">−</button>
-                  <input id="dorosli" type="number" inputmode="numeric" min="1" max="120" value="40">
-                  <button type="button" data-step="1" data-target="dorosli" aria-label="Więcej dorosłych">+</button>
-                </div>
-              </div>
-              <div>
-                <label class="step-label" for="dzieci">Dzieci do 10&nbsp;lat</label>
-                <div class="stepper">
-                  <button type="button" data-step="-1" data-target="dzieci" aria-label="Mniej dzieci">−</button>
-                  <input id="dzieci" type="number" inputmode="numeric" min="0" max="60" value="8">
-                  <button type="button" data-step="1" data-target="dzieci" aria-label="Więcej dzieci">+</button>
-                </div>
-              </div>
-            </div>
-          </fieldset>
-          <fieldset>
-            <legend>Dopłaty</legend>
-            <div class="opts">
-              <label class="opt"><input type="checkbox" id="x-alk" data-per-adult="15"><span>Własny alkohol (korkowe <span class="tbc">15&nbsp;zł/os. dorosłej</span>)</span></label>
-              <label class="opt"><input type="checkbox" id="x-czas" data-flat="300"><span>Przedłużenie o&nbsp;godzinę (<span class="tbc">300&nbsp;zł</span>)</span></label>
-            </div>
-          </fieldset>
-        </div>
-        <div class="result" aria-live="polite">
-          <small>Szacunkowy koszt całkowity</small>
-          <output id="wynik" for="dorosli dzieci">ok.&nbsp;8760&nbsp;zł</output>
-          <p class="per" id="wynik-os">ok.&nbsp;183&nbsp;zł na gościa</p>
-          <p id="wynik-opis">40&nbsp;dorosłych × 199&nbsp;zł + 8&nbsp;dzieci × 99,50&nbsp;zł</p>
-          <p>Brutto, z&nbsp;napojami i&nbsp;obsługą. Dokładną wycenę wyślemy po krótkiej rozmowie o&nbsp;menu.</p>
-          <a class="btn btn-light" href="#termin" id="calc-send">Wyślij zapytanie z&nbsp;tą wyceną <svg class="i"><use href="#i-arrow"/></svg></a>
-        </div>
-      </form>
     </div>
   </section>
 
-  <section class="section" id="szef" aria-labelledby="szef-h">
+  <section class="section alt" id="szef" aria-labelledby="szef-h">
     <div class="wrap chef">
       <div class="chef-media">
         <img src="zdjecia/lukasz-pielak.jpg" width="683" height="1024" alt="Łukasz Pielak, szef kuchni Bistro Merano, w białym kitlu" loading="lazy">
@@ -898,7 +794,7 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
         <h2 id="szef-h">Menu Waszego przyjęcia układa szef kuchni.</h2>
         <p class="text">Łukasz Pielak jest właścicielem i&nbsp;szefem kuchni Merano, więc menu przyjęć ustala osobiście. Łączy kuchnię polską z&nbsp;fusion i&nbsp;smakami Orientu&nbsp;— tak, żeby babcia dostała swój rosół, a&nbsp;reszta stołu coś, o&nbsp;co zapyta przy deserze.</p>
         <div class="pills" aria-label="Rodzaje kuchni"><span>Kuchnia polska</span><span>Fusion</span><span>Smaki Orientu</span><span>Menu na zamówienie</span></div>
-        <div class="actions"><a class="link" href="http://www.merano.pl/menu/">Zobaczcie kartę restauracji <svg class="i"><use href="#i-arrow"/></svg></a></div>
+        <div class="actions"><a class="link" href="01-atelier.html#karta">Zobaczcie aktualną kartę <svg class="i"><use href="#i-arrow"/></svg></a></div>
       </div>
     </div>
   </section>
@@ -908,63 +804,95 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
       <div class="section-head">
         <div>
           <p class="kicker">Jak to działa</p>
-          <h2 id="jak-h">Od pierwszego telefonu do ostatniego kawałka tortu.</h2>
+          <h2 id="jak-h">Od pierwszego telefonu do ostatniego deseru.</h2>
         </div>
-        <p class="text">Cztery kroki i&nbsp;jedna osoba po naszej stronie. Na każdym etapie wiecie, co się dzieje i&nbsp;ile to kosztuje.</p>
+        <p class="text">Cztery proste kroki. Na każdym etapie wiecie, co zamawiacie i&nbsp;ile to kosztuje.</p>
       </div>
       <ol class="steps">
-        <li><span class="n">01</span><h3>Zapytanie</h3><p>Zostawcie termin i&nbsp;liczbę gości albo zadzwońcie. Oddzwonimy <span class="tbc">w&nbsp;ciągu 24&nbsp;godzin</span> z&nbsp;wolnymi terminami, przykładowym menu i&nbsp;wyceną.</p></li>
-        <li><span class="n">02</span><h3>Rozmowa i&nbsp;menu</h3><p>Spotykamy się w&nbsp;Merano: oglądacie salę, ustalamy menu, układ stołów i&nbsp;dekoracje. <span class="tbc">Wybrane dania możecie spróbować wcześniej.</span></p></li>
-        <li><span class="n">03</span><h3>Rezerwacja</h3><p>Termin potwierdza <span class="tbc">zaliczka 20%</span>. Liczbę gości możecie zmienić <span class="tbc">do 7&nbsp;dni przed przyjęciem</span>.</p></li>
-        <li><span class="n">04</span><h3>Dzień przyjęcia</h3><p>Sala nakryta, kuchnia gotowa, obsługa czeka. Wy witacie gości i&nbsp;świętujecie, my pilnujemy reszty.</p></li>
+        <li><span class="n">01</span><h3>Zapytanie</h3><p>Zostawcie termin i&nbsp;liczbę gości albo zadzwońcie. Oddzwonimy z&nbsp;wolnymi terminami i&nbsp;propozycją menu.</p></li>
+        <li><span class="n">02</span><h3>Rozmowa i&nbsp;menu</h3><p>Spotykamy się w&nbsp;Merano: oglądacie salę, wybieramy dania z&nbsp;karty i&nbsp;oferty, ustalamy układ stołów.</p></li>
+        <li><span class="n">03</span><h3>Rezerwacja</h3><p>Potwierdzamy termin, menu i&nbsp;liczbę gości. Wiecie dokładnie, co zamawiacie.</p></li>
+        <li><span class="n">04</span><h3>Dzień przyjęcia</h3><p>Sala nakryta, kuchnia gotowa, obsługa czeka. Wy witacie gości i&nbsp;świętujecie.</p></li>
       </ol>
-      <div class="promise">
-        <div>
-          <p class="kicker">Bez wpadek</p>
-          <h3>Na dniu przyjęcia gwarantujemy:</h3>
-          <div class="coord">
-            <span class="avatar" aria-hidden="true"><svg class="i"><use href="#i-user"/></svg></span>
-            <div><b><span class="fill">[Imię]</span>, opiekun(ka) przyjęć</b><span>prowadzi Wasze przyjęcie i&nbsp;jest na sali w&nbsp;dniu imprezy</span></div>
-          </div>
-        </div>
-        <ul class="promise-list">
-          <li><svg class="i"><use href="#i-check"/></svg><div><b>Ciepłe dania na czas.</b><p>Podajemy według harmonogramu ustalonego z&nbsp;Wami. Zupa trafia na stół, gdy wszyscy siedzą.</p></div></li>
-          <li><svg class="i"><use href="#i-check"/></svg><div><b>Półmiski nie pustoszeją.</b><p>Jeśli czegoś zabraknie, <span class="tbc">dokładamy bez dopłaty</span>.</p></div></li>
-          <li><svg class="i"><use href="#i-check"/></svg><div><b>Płacicie za faktycznych gości.</b><p>Rozliczenie <span class="tbc">po przyjęciu</span>, według potwierdzonej liczby osób.</p></div></li>
-          <li><svg class="i"><use href="#i-check"/></svg><div><b>Plan B na pogodę i&nbsp;spóźnienia.</b><p>Przyjęcie w&nbsp;ogrodzie ma zawsze rezerwę w&nbsp;środku, a&nbsp;kuchnia czeka, jeśli msza się przedłuży.</p></div></li>
-        </ul>
-      </div>
     </div>
   </section>
 
   <section class="section" id="catering" aria-labelledby="catering-h">
     <div class="wrap cat">
       <div class="cat-media">
-        <img src="zdjecia/desery.jpg" srcset="zdjecia/desery-800.jpg 800w, zdjecia/desery.jpg 1450w" sizes="(max-width: 860px) 100vw, 42vw" width="1450" height="967" alt="Monoporcje deserów z malinami i płatkami migdałów oraz sałatka z ośmiornicą na drewnianych podstawkach" loading="lazy">
+        <img src="zdjecia/catering-bufet.jpg" width="800" height="1067" alt="Bufet cateringowy Merano: mini burgery, tortille i&nbsp;przekąski na drewnianych podstawkach" loading="lazy">
       </div>
       <div>
-        <p class="kicker">Catering z&nbsp;dowozem</p>
-        <h2 id="catering-h">Catering okolicznościowy i&nbsp;firmowy: Otwock i&nbsp;okolice.</h2>
-        <p class="text">Przygotujemy i&nbsp;dowieziemy jedzenie na przyjęcie w&nbsp;domu, spotkanie w&nbsp;firmie albo wydarzenie w&nbsp;plenerze. Od zestawu przekąsek dla <span class="tbc">10&nbsp;osób</span> po pełny bufet z&nbsp;obsługą kelnerską.</p>
-        <div class="cat-types">
-          <div class="cat-type"><div><h3>Okolicznościowy</h3><span class="from tbc">od 69&nbsp;zł/os.</span></div><p>Urodziny, komunia czy chrzciny w&nbsp;domu. Zimne płyty, dania ciepłe w&nbsp;podgrzewaczach, ciasta i&nbsp;monoporcje.</p></div>
-          <div class="cat-type"><div><h3>Firmowy</h3><span class="from tbc">od 59&nbsp;zł/os.</span></div><p>Spotkania, szkolenia, eventy. Finger food, lunch dla zespołu, przerwy kawowe. Faktura VAT.</p></div>
-          <div class="cat-type"><div><h3>Świąteczny</h3><span class="from tbc">od 89&nbsp;zł/os.</span></div><p>Wigilia w&nbsp;domu lub w&nbsp;firmie: pierogi, barszcz, ryby i&nbsp;ciasta. Zamówienia <span class="tbc">do 20&nbsp;grudnia</span>.</p></div>
-        </div>
-        <p class="levels-title">Jak przyjedzie jedzenie?</p>
-        <div class="levels">
-          <div class="level"><b>Dowóz</b><span>Dania w&nbsp;ekologicznych opakowaniach, ciepłe w&nbsp;termoboksach.</span><span class="p tbc">w&nbsp;cenie menu</span></div>
-          <div class="level"><b>Dowóz z&nbsp;zastawą</b><span>Porcelana, półmiski i&nbsp;podgrzewacze; odbieramy je następnego dnia.</span><span class="p tbc">+15&nbsp;zł/os.</span></div>
-          <div class="level"><b>Z&nbsp;obsługą</b><span>Kelner rozstawia bufet, podaje i&nbsp;sprząta po przyjęciu.</span><span class="p tbc">od 300&nbsp;zł</span></div>
-        </div>
+        <p class="kicker">Catering</p>
+        <h2 id="catering-h">Catering okolicznościowy i&nbsp;firmowy w&nbsp;Otwocku.</h2>
+        <p class="text">Przygotujemy jedzenie na przyjęcie w&nbsp;domu, spotkanie w&nbsp;firmie albo wydarzenie w&nbsp;plenerze. Zupy, dania główne z&nbsp;dodatkami, finger food po 9&nbsp;zł netto za sztukę, sałatki i&nbsp;desery monoporcje&nbsp;— pełny cennik poniżej.</p>
         <ul class="logistics">
-          <li><svg class="i"><use href="#i-pin"/></svg><span>Dowóz w&nbsp;Otwocku <span class="tbc">gratis</span>; <span class="tbc">Józefów, Karczew, Celestynów: 30&nbsp;zł</span></span></li>
-          <li><svg class="i"><use href="#i-check"/></svg><span>Zamówienia <span class="tbc">od 10&nbsp;osób</span>, <span class="tbc">min. 3&nbsp;dni wcześniej</span></span></li>
-          <li><svg class="i"><use href="#i-clock"/></svg><span>Dostawa o&nbsp;godzinie, którą wybierzecie</span></li>
-          <li><svg class="i"><use href="#i-pin"/></svg><span>Odbiór osobisty przy ul.&nbsp;Sosnowej&nbsp;3</span></li>
+          <li><svg class="i"><use href="#i-check"/></svg><span>Finger food i&nbsp;desery od 10 szt. z&nbsp;danego rodzaju</span></li>
+          <li><svg class="i"><use href="#i-check"/></svg><span>Dania główne z&nbsp;dodatkami do wyboru</span></li>
+          <li><svg class="i"><use href="#i-phone"/></svg><span>Zamówienia: <a href="tel:+48227794065" data-loc="catering">22&nbsp;779&nbsp;40&nbsp;65</a></span></li>
+          <li><svg class="i"><use href="#i-mail"/></svg><span><a href="mailto:bistromerano@gmail.com?subject=Catering">bistromerano@gmail.com</a></span></li>
         </ul>
-        <div class="actions"><a class="btn" href="#termin" data-okazja="Catering okolicznościowy">Poproś o&nbsp;wycenę cateringu <svg class="i"><use href="#i-arrow"/></svg></a></div>
+        <div class="actions"><a class="btn" href="#termin" data-okazja="Catering okolicznościowy">Poproś o&nbsp;wycenę cateringu <svg class="i"><use href="#i-arrow"/></svg></a><a class="link" href="#cennik-cateringu" style="align-self:center">Zobaczcie cennik</a></div>
       </div>
+    </div>
+    <div class="wrap pricelist" id="cennik-cateringu">
+      <div class="pl-top"><h3>Cennik cateringu 2026</h3><p>Wszystkie ceny netto. Finger food i&nbsp;desery zamawiacie od 10&nbsp;sztuk z&nbsp;danego rodzaju.</p></div>
+      <div class="pl-grid"><article class="pl-card"><div class="pl-head"><h3>Zupy</h3><span>22&nbsp;zł netto / porcja</span></div><ul><li>żurek à la Merano</li><li>rosół</li><li>rybna</li><li>grzybowa</li><li>krem pomidorowy z&nbsp;grzankami</li><li>krem warzywny</li><li>krem dyniowy</li></ul></article><article class="pl-card"><div class="pl-head"><h3>Dania główne</h3><span>51–65&nbsp;zł netto / porcja</span></div><ul><li>mostek wołowy · 61&nbsp;zł</li><li>udo kaczki · 61&nbsp;zł</li><li>podwędzane żeberka · 61&nbsp;zł</li><li>piccata z&nbsp;kurczaka · 51&nbsp;zł</li><li>łosoś · 61&nbsp;zł</li><li>halibut · 65&nbsp;zł</li><li>dla dzieci: nuggetsy z&nbsp;opiekanymi ziemniakami · 29&nbsp;zł</li></ul><p class="pl-note">Dodatki do wyboru: miodowa kapusta, kapusta curry, buraczki, warzywa w&nbsp;emulsji ziołowej; opiekane ziemniaki, kopytka, mix kasz, purée, zapiekanka ziemniaczana.</p></article><article class="pl-card"><div class="pl-head"><h3>Finger food</h3><span>9&nbsp;zł netto / szt.</span></div><ul><li>mini burgery: z&nbsp;szarpaną wołowiną, z&nbsp;kozim serem i&nbsp;śliwką, z&nbsp;szynką dojrzewającą i&nbsp;melonem, z&nbsp;marynowanym łososiem i&nbsp;wasabi</li><li>tortille: z&nbsp;kurczakiem i&nbsp;grillowanymi warzywami, z&nbsp;mixem serów, z&nbsp;szarpaną wołowiną, z&nbsp;rukolą i&nbsp;łososiem</li><li>spring rollsy: z&nbsp;pieczonym burakiem, z&nbsp;marynowanym łososiem i&nbsp;awokado</li><li>mini croissanty: z&nbsp;sałatką z&nbsp;kaczki, z&nbsp;szarpaną wołowiną, z&nbsp;mozzarellą i&nbsp;pomidorami</li></ul><p class="pl-note">Minimum 10 sztuk z&nbsp;danego rodzaju.</p></article><article class="pl-card"><div class="pl-head"><h3>Sałatki w&nbsp;miskach</h3><span>18&nbsp;zł netto / osoba (ok.&nbsp;150&nbsp;g)</span></div><ul><li>z&nbsp;pieczonego indyka z&nbsp;sosem cezar i&nbsp;pesto z&nbsp;pieczonej papryki</li><li>z&nbsp;bekonem, brokułami i&nbsp;suszonymi pomidorami</li><li>z&nbsp;marynowanego łososia z&nbsp;tzatziki i&nbsp;kaparami</li><li>z&nbsp;grillowanych warzyw z&nbsp;mozzarellą i&nbsp;bazylią</li><li>z&nbsp;pikantnymi krewetkami i&nbsp;mango</li><li>sałatka ziemniaczana (kartofel salad)</li></ul><p class="pl-note">Talerz polskich wędlin dla 4&nbsp;osób: 130&nbsp;zł netto · talerz serów dla 4&nbsp;osób: 140&nbsp;zł netto.</p></article><article class="pl-card"><div class="pl-head"><h3>Desery monoporcje</h3><span>10&nbsp;zł netto / szt.</span></div><ul><li>krem pistacjowy z&nbsp;owocami</li><li>mus czekoladowy z&nbsp;wiśniami</li><li>mus z&nbsp;białej czekolady z&nbsp;malinami</li><li>mus mango</li><li>mus z&nbsp;chałwy ze śliwką</li><li>tiramisu</li><li>tapioka z&nbsp;owocami</li></ul><p class="pl-note">Minimum 10 sztuk z&nbsp;danego rodzaju.</p></article><figure class="pl-photo"><img src="zdjecia/catering-przekaski.jpg" width="672" height="504" alt="Przekąski cateringowe Merano w jednorazowych łódeczkach: warzywa, mozzarella, łosoś" loading="lazy"><figcaption>Przekąski z&nbsp;cateringu Merano</figcaption></figure></div>
+    </div>
+    <div class="wrap">
+      <form class="calc" id="kalkulator" aria-labelledby="calc-h" onsubmit="return false">
+        <div>
+          <p class="kicker">Kalkulator cateringu</p>
+          <h3 id="calc-h">Policzcie koszt cateringu według cennika 2026</h3>
+          <fieldset>
+            <legend>Liczba osób</legend>
+            <div class="steppers">
+              <div>
+                <label class="step-label" for="dorosli">Dorośli</label>
+                <div class="stepper"><button type="button" data-step="-1" data-target="dorosli" aria-label="Mniej dorosłych">−</button><input id="dorosli" type="number" inputmode="numeric" min="1" max="300" value="20"><button type="button" data-step="1" data-target="dorosli" aria-label="Więcej dorosłych">+</button></div>
+              </div>
+              <div>
+                <label class="step-label" for="dzieci">Dzieci: nuggetsy z&nbsp;ziemniakami (29&nbsp;zł)</label>
+                <div class="stepper"><button type="button" data-step="-1" data-target="dzieci" aria-label="Mniej dzieci">−</button><input id="dzieci" type="number" inputmode="numeric" min="0" max="100" value="0"><button type="button" data-step="1" data-target="dzieci" aria-label="Więcej dzieci">+</button></div>
+              </div>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Na osobę dorosłą</legend>
+            <div class="calc-rows">
+              <label class="opt"><input type="checkbox" id="c-zupa" checked><span>Zupa (22&nbsp;zł)</span></label>
+              <label class="calc-select" for="c-danie">Danie główne z&nbsp;dodatkami
+                <select id="c-danie">
+                  <option value="0">bez dania głównego</option>
+                  <option value="51">piccata z&nbsp;kurczaka (51&nbsp;zł)</option>
+                  <option value="61" selected>mostek wołowy, udo kaczki, żeberka lub łosoś (61&nbsp;zł)</option>
+                  <option value="65">halibut (65&nbsp;zł)</option>
+                </select>
+              </label>
+              <label class="opt"><input type="checkbox" id="c-salatka"><span>Sałatka w&nbsp;misce, ok.&nbsp;150 g (18&nbsp;zł)</span></label>
+              <div class="steppers">
+                <div>
+                  <label class="step-label" for="c-ff">Finger food, szt. (9&nbsp;zł)</label>
+                  <div class="stepper"><button type="button" data-step="-1" data-target="c-ff" aria-label="Mniej finger food">−</button><input id="c-ff" type="number" inputmode="numeric" min="0" max="12" value="3"><button type="button" data-step="1" data-target="c-ff" aria-label="Więcej finger food">+</button></div>
+                </div>
+                <div>
+                  <label class="step-label" for="c-des">Desery, szt. (10&nbsp;zł)</label>
+                  <div class="stepper"><button type="button" data-step="-1" data-target="c-des" aria-label="Mniej deserów">−</button><input id="c-des" type="number" inputmode="numeric" min="0" max="4" value="1"><button type="button" data-step="1" data-target="c-des" aria-label="Więcej deserów">+</button></div>
+                </div>
+              </div>
+            </div>
+          </fieldset>
+        </div>
+        <div class="result" aria-live="polite">
+          <small>Koszt jedzenia (netto)</small>
+          <output id="wynik" for="dorosli dzieci">2400&nbsp;zł</output>
+          <p class="per" id="wynik-os">120&nbsp;zł netto na osobę dorosłą</p>
+          <p id="wynik-opis"></p>
+          <p class="calc-warn" id="wynik-min" hidden></p>
+          <p>Wszystkie ceny netto według oferty cateringowej Merano 2026.</p>
+          <a class="btn btn-light" href="#termin" id="calc-send">Wyślij zapytanie z&nbsp;tym zestawem <svg class="i"><use href="#i-arrow"/></svg></a>
+        </div>
+      </form>
     </div>
   </section>
 
@@ -977,7 +905,7 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
         </div>
         <a class="rating" href="https://www.google.com/maps/place/?q=place_id:ChIJc4MYfIkqGUcRKydgJwmicEI" target="_blank" rel="noopener">
           <span class="stars" aria-hidden="true">★★★★★</span>
-          <span><b>4,7 / 5 w&nbsp;Google</b><small><span class="tbc">871 opinii</span> · zobaczcie wszystkie ↗</small></span>
+          <span><b>4,7 / 5 w&nbsp;Google</b><small>zobaczcie wszystkie opinie ↗</small></span>
         </a>
       </div>
       <div class="reviews">
@@ -1017,51 +945,39 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
       <div class="faq-list">
         <details open>
           <summary>Ile osób zmieści sala?</summary>
-          <p>Przy stołach <span class="tbc">od 20 do 70&nbsp;osób</span>, na stojąco <span class="tbc">do 90</span>. Mniejsze spotkania, <span class="tbc">do 20&nbsp;osób</span>, organizujemy w&nbsp;restauracji na parterze albo, w&nbsp;ciepłe miesiące, w&nbsp;ogrodzie.</p>
-        </details>
-        <details>
-          <summary>Czy sala będzie tylko dla nas?</summary>
-          <p>Tak. Sala na piętrze <span class="tbc">jest na czas przyjęcia do Waszej wyłącznej dyspozycji</span> i&nbsp;jest oddzielona od gości restauracji na parterze.</p>
+          <p>Sala ma ponad 100&nbsp;m². <span class="fill">[Do uzupełnienia: liczba gości przy stołach i&nbsp;na stojąco.]</span> Mniejsze spotkania organizujemy w&nbsp;restauracji na parterze albo, w&nbsp;ciepłe miesiące, w&nbsp;ogrodzie.</p>
         </details>
         <details>
           <summary>Sala jest na piętrze. Czy dotrą do niej seniorzy i&nbsp;osoby na wózku?</summary>
-          <p>Wejście do restauracji na parterze jest <span class="tbc">dostępne dla osób na wózkach</span>. <span class="fill">[Do sali na piętrze prowadzi winda / schody z&nbsp;poręczą, … stopni; obsługa pomaga wejść gościom, którym jest trudniej.]</span> Dla mniejszych grup możemy przygotować przyjęcie na parterze. Napiszcie o&nbsp;tym w&nbsp;zapytaniu, a&nbsp;przygotujemy miejsca najbliżej wejścia.</p>
+          <p>Wejście do restauracji na parterze jest przystosowane dla wózków. <span class="fill">[Do sali na piętrze prowadzi winda / schody z&nbsp;poręczą, … stopni.]</span> Dla mniejszych grup możemy przygotować przyjęcie na parterze.</p>
         </details>
         <details>
-          <summary>Ile kosztuje przyjęcie i&nbsp;czy są dodatkowe opłaty?</summary>
-          <p>Menu kosztuje <span class="tbc">od 149&nbsp;zł za osobę dorosłą</span>, z&nbsp;napojami, kawą, herbatą i&nbsp;obsługą, a&nbsp;dzieci <span class="tbc">do 10&nbsp;lat płacą połowę</span>. Wszystkie możliwe dopłaty są wypisane w&nbsp;<a class="link" style="padding-bottom:0" href="#w-cenie">tabeli dopłat</a>, a&nbsp;całość policzycie w&nbsp;<a class="link" style="padding-bottom:0" href="#kalkulator">kalkulatorze</a>.</p>
+          <summary>Ile kosztuje przyjęcie w&nbsp;sali?</summary>
+          <p>Menu przyjęcia układamy z&nbsp;dań z&nbsp;karty restauracji i&nbsp;oferty cateringowej 2026, a&nbsp;wycenę przygotujemy po rozmowie o&nbsp;liczbie gości i&nbsp;daniach. Ceny dań cateringowych znajdziecie w&nbsp;<a class="link" style="padding-bottom:0" href="#cennik-cateringu">cenniku</a>.</p>
         </details>
         <details>
-          <summary>Czy możemy przynieść własny tort i&nbsp;alkohol?</summary>
-          <p>Tak. Tort przechowamy, podamy i&nbsp;pokroimy <span class="tbc">bez opłaty</span>. Własny alkohol schłodzimy i&nbsp;podamy; korkowe wynosi <span class="tbc">15&nbsp;zł od osoby dorosłej</span>.</p>
+          <summary>Co zjedzą dzieci i&nbsp;goście na diecie?</summary>
+          <p>Dla dzieci mamy nuggetsy z&nbsp;opiekanymi ziemniakami. W&nbsp;karcie są dania wegetariańskie, np. bao z&nbsp;halloumi, naleśnik z&nbsp;szakszuką i&nbsp;pasta z&nbsp;sosem pomidorowym, a&nbsp;przy każdym daniu podajemy alergeny. O&nbsp;alergiach gości powiedzcie nam przy ustalaniu menu.</p>
         </details>
         <details>
-          <summary>Czy przygotujecie dania dla dzieci i&nbsp;osób na diecie?</summary>
-          <p>Tak. Mamy menu dziecięce oraz wersje wegetariańskie, wegańskie i&nbsp;bezglutenowe. Alergie zapisujemy przy ustalaniu menu, a&nbsp;kuchnia przygotowuje dla tych gości osobne porcje.</p>
+          <summary>Ile kosztuje catering i&nbsp;jakie jest minimum?</summary>
+          <p>Zupy kosztują 22&nbsp;zł netto za porcję, dania główne 51–65&nbsp;zł netto, finger food 9&nbsp;zł netto za sztukę, desery monoporcje 10&nbsp;zł netto, a&nbsp;sałatki 18&nbsp;zł netto za osobę. Finger food i&nbsp;desery zamawiacie od 10 sztuk z&nbsp;danego rodzaju. Koszt całego zamówienia policzycie w&nbsp;<a class="link" style="padding-bottom:0" href="#kalkulator">kalkulatorze</a>.</p>
         </details>
         <details>
-          <summary>Jak wygląda rezerwacja i&nbsp;zaliczka?</summary>
-          <p>Po ustaleniu menu potwierdzamy termin <span class="tbc">zaliczką 20%</span>. Resztę rozliczamy <span class="tbc">po przyjęciu</span>, za faktyczną liczbę gości.</p>
-        </details>
-        <details>
-          <summary>Co, jeśli zmieni się liczba gości albo musimy odwołać przyjęcie?</summary>
-          <p>Liczbę gości możecie zmienić bez kosztów <span class="tbc">do 7&nbsp;dni przed przyjęciem</span>&nbsp;— płacicie za faktyczną liczbę osób. Przy odwołaniu <span class="fill">[do … dni przed terminem zaliczkę zwracamy w&nbsp;całości / przenosimy na inny termin]</span>.</p>
-        </details>
-        <details>
-          <summary>Do której godziny może trwać przyjęcie?</summary>
-          <p>Obiad rodzinny trwa zwykle <span class="tbc">około 4&nbsp;godzin</span>, przyjęcie wieczorne może trwać <span class="tbc">do północy</span>. Każda dodatkowa godzina kosztuje <span class="tbc">300&nbsp;zł</span>.</p>
+          <summary>Z&nbsp;czego można skomponować catering?</summary>
+          <p>Z&nbsp;zup (żurek à la Merano, rosół, rybna, grzybowa i&nbsp;kremy), dań głównych z&nbsp;dodatkami, finger foodu (mini burgery, tortille, spring rollsy, mini croissanty), sałatek w&nbsp;miskach, talerzy wędlin i&nbsp;serów oraz deserów monoporcji. Pełna lista jest w&nbsp;<a class="link" style="padding-bottom:0" href="#cennik-cateringu">cenniku</a>.</p>
         </details>
         <details>
           <summary>Gdzie zaparkować?</summary>
           <p><span class="fill">[Najbliższy parking, liczba miejsc i&nbsp;dojście od stacji PKP Otwock.]</span> Dokładny dojazd wyślemy razem z&nbsp;potwierdzeniem rezerwacji, żebyście mogli przekazać go gościom.</p>
         </details>
         <details>
-          <summary>Ile kosztuje catering z&nbsp;dowozem i&nbsp;co dokładnie przyjedzie?</summary>
-          <p>Zestawy okolicznościowe <span class="tbc">od 69&nbsp;zł/os.</span>, firmowe <span class="tbc">od 59&nbsp;zł/os.</span>, zamówienia <span class="tbc">od 10&nbsp;osób</span> i&nbsp;<span class="tbc">min. 3&nbsp;dni wcześniej</span>. Dowóz w&nbsp;Otwocku <span class="tbc">gratis</span>. Dania ciepłe przywozimy w&nbsp;termoboksach; zastawę z&nbsp;podgrzewaczami <span class="tbc">(+15&nbsp;zł/os.)</span> i&nbsp;obsługę kelnerską <span class="tbc">(od 300&nbsp;zł)</span> dodajemy na życzenie.</p>
+          <summary>Jak zorganizować u&nbsp;Was stypę?</summary>
+          <p>Zadzwońcie pod <a href="tel:+48227794065" data-loc="faq-stypa">22&nbsp;779&nbsp;40&nbsp;65</a>. Sprawdzimy wolny termin i&nbsp;ustalimy menu w&nbsp;jednej rozmowie.</p>
         </details>
         <details>
-          <summary>Czy zorganizujecie stypę w&nbsp;krótkim terminie?</summary>
-          <p>Tak, <span class="tbc">nawet na następny dzień</span>. Zadzwońcie pod <a href="tel:+48227794065" data-loc="faq-stypa">22&nbsp;779&nbsp;40&nbsp;65</a>&nbsp;— menu, godzinę i&nbsp;liczbę osób ustalimy w&nbsp;jednej rozmowie.</p>
+          <summary>W&nbsp;jakich godzinach jesteście otwarci?</summary>
+          <p>Restauracja jest otwarta od poniedziałku do czwartku w&nbsp;godz. 10:00–21:00, w&nbsp;piątek i&nbsp;sobotę 10:00–23:00, a&nbsp;w&nbsp;niedzielę 11:00–21:00. W&nbsp;tych godzinach odbieramy też telefon.</p>
         </details>
       </div>
     </div>
@@ -1072,7 +988,7 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
       <div class="ask-intro">
         <p class="kicker">Sprawdź termin</p>
         <h2 id="termin-h">Sprawdźcie, czy Wasz termin jest wolny.</h2>
-        <p class="lead">5 pól, 30 sekund. Oddzwonimy <span class="tbc">w&nbsp;ciągu 24&nbsp;godzin</span> z&nbsp;wolnymi terminami, przykładowym menu i&nbsp;wyceną. Bez zobowiązań i&nbsp;bez zaliczki na tym etapie.</p>
+        <p class="lead">Zostawcie termin i&nbsp;liczbę gości. Oddzwonimy z&nbsp;wolnymi terminami i&nbsp;propozycją menu. Zapytanie do niczego nie zobowiązuje.</p>
       </div>
       <div class="ask-contacts">
         <div class="coord-card">
@@ -1081,11 +997,10 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
         </div>
         <ul class="contact-list">
           <li><svg class="i"><use href="#i-phone"/></svg><div><small>Wolicie porozmawiać?</small><a class="big" href="tel:+48227794065" data-loc="termin">22&nbsp;779&nbsp;40&nbsp;65</a><span class="note">Odbieramy w&nbsp;godzinach otwarcia: pn–czw 10–21, pt–sob 10–23, nd 11–21</span></div></li>
-          <li><svg class="i"><use href="#i-sms"/></svg><div><small>SMS lub WhatsApp</small><span class="fill">[numer komórkowy]</span></div></li>
           <li><svg class="i"><use href="#i-mail"/></svg><div><small>E-mail</small><a href="mailto:bistromerano@gmail.com">bistromerano@gmail.com</a></div></li>
           <li><svg class="i"><use href="#i-pin"/></svg><div><small>Adres</small><a href="https://www.google.com/maps/place/?q=place_id:ChIJc4MYfIkqGUcRKydgJwmicEI" target="_blank" rel="noopener">ul.&nbsp;Sosnowa&nbsp;3, 05-400 Otwock ↗</a></div></li>
         </ul>
-        <p class="urgent">Stypa albo pilny termin? Dzwońcie śmiało, także wieczorem: <a href="tel:+48227794065" data-loc="termin-pilne">22&nbsp;779&nbsp;40&nbsp;65</a></p>
+        <p class="urgent">Stypa albo pilny termin? Zadzwońcie w&nbsp;godzinach otwarcia: <a href="tel:+48227794065" data-loc="termin-pilne">22&nbsp;779&nbsp;40&nbsp;65</a></p>
       </div>
       <!-- Docelowo wpisz w data-endpoint adres obsługi formularza (np. Formspree, Web3Forms albo formularz WordPress). Pusty = awaryjnie program pocztowy. -->
       <form class="form" id="zapytanie" novalidate data-endpoint="">
@@ -1095,7 +1010,7 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
           <fieldset class="seg">
             <legend>Czego szukacie?</legend>
             <label><input type="radio" name="tryb" value="sala" id="t-sala" checked><span>Przyjęcie w&nbsp;sali</span></label>
-            <label><input type="radio" name="tryb" value="catering" id="t-catering"><span>Catering z&nbsp;dowozem</span></label>
+            <label><input type="radio" name="tryb" value="catering" id="t-catering"><span>Catering</span></label>
           </fieldset>
           <div class="fields">
             <div class="field full">
@@ -1115,7 +1030,7 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
               </select>
             </div>
             <div class="field full" id="w-miejsce" hidden>
-              <label for="f-miejsce">Miejscowość dostawy *</label>
+              <label for="f-miejsce">Miejscowość *</label>
               <input id="f-miejsce" name="miejsce" type="text" autocomplete="address-level2" placeholder="np. Józefów">
             </div>
             <div class="field">
@@ -1141,7 +1056,7 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
             </details>
           </div>
           <button class="btn" type="submit" id="f-submit">Sprawdź dostępność terminu <svg class="i"><use href="#i-arrow"/></svg></button>
-          <p class="sla"><svg class="i"><use href="#i-clock"/></svg><span>Oddzwonimy <span class="tbc">w&nbsp;ciągu 24&nbsp;godzin</span> (zapytania z&nbsp;weekendu: <span class="tbc">w&nbsp;poniedziałek do 12:00</span>). Bez zobowiązań.</span></p>
+          <p class="sla"><svg class="i"><use href="#i-clock"/></svg><span>Oddzwonimy z&nbsp;wolnymi terminami i&nbsp;propozycją menu. Bez zobowiązań.</span></p>
           <p class="form-note">Numer telefonu wykorzystamy tylko do odpowiedzi na to zapytanie.</p>
         </div>
         <div class="success" id="success" hidden>
@@ -1207,13 +1122,6 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
   function track(ev, p){ try { var o = {event: ev}; for (var k in p) o[k] = p[k]; window.dataLayer.push(o); } catch (e) {} }
   var $ = function(id){ return document.getElementById(id); };
 
-  // Oznaczenia projektu
-  var toggle = $('toggle-tbc');
-  toggle.addEventListener('click', function(){
-    var clean = root.classList.toggle('clean');
-    toggle.setAttribute('aria-pressed', clean ? 'true' : 'false');
-    toggle.textContent = clean ? 'Pokaż oznaczenia*' : 'Ukryj oznaczenia*';
-  });
 
   // Menu mobilne zamyka się po wyborze
   var mm = document.querySelector('.menu-mobile');
@@ -1241,7 +1149,7 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
     if (OCC[m].indexOf(keep) > -1) sel.value = keep;
     var cat = m === 'catering';
     placeWrap.hidden = !cat; place.required = cat;
-    $('l-data').textContent = cat ? 'Termin dostawy' : 'Termin przyjęcia';
+    $('l-data').textContent = cat ? 'Termin cateringu' : 'Termin przyjęcia';
     $('l-goscie').textContent = cat ? 'Liczba osób *' : 'Liczba gości *';
     submit.firstChild.textContent = cat ? 'Poproś o wycenę cateringu ' : 'Sprawdź dostępność terminu ';
     $('form-h').textContent = cat ? 'Zapytanie o catering' : 'Zapytanie o termin';
@@ -1257,7 +1165,7 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
     sel.value = v;
   }
   function setPackageLine(line){
-    msg.value = (line + '\n' + msg.value.replace(/^Pakiet:.*\n?/m, '')).trim();
+    msg.value = (line + '\n' + msg.value.replace(/^(Pakiet|Zestaw):.*\n?/m, '')).trim();
     more.open = true;
   }
   document.addEventListener('click', function(e){
@@ -1289,36 +1197,43 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
     goToForm();
   });
 
-  // ---------- Kalkulator ----------
-  var calc = $('kalkulator'), adults = $('dorosli'), kids = $('dzieci'), xAlk = $('x-alk'), xCzas = $('x-czas');
+  // ---------- Kalkulator cateringu (ceny netto z oferty 2026) ----------
+  var calc = $('kalkulator'), adults = $('dorosli'), kids = $('dzieci');
+  var zupa = $('c-zupa'), danie = $('c-danie'), sal = $('c-salatka'), ff = $('c-ff'), des = $('c-des');
   var state = {};
   function clamp(el){ var v = parseInt(el.value, 10), min = +el.min, max = +el.max; if (isNaN(v)) v = min; v = Math.max(min, Math.min(max, v)); el.value = v; return v; }
   function update(){
-    var pkg = calc.querySelector('input[name="pakiet"]:checked');
-    var price = +pkg.dataset.price, a = clamp(adults), k = clamp(kids), half = price / 2;
-    var alk = xAlk.checked ? a * +xAlk.dataset.perAdult : 0, czas = xCzas.checked ? +xCzas.dataset.flat : 0;
-    var total = Math.round((a * price + k * half + alk + czas) / 10) * 10;
-    $('wynik').textContent = 'ok. ' + fmt(total) + ' zł';
-    $('wynik-os').textContent = 'ok. ' + fmt(Math.round(total / (a + k))) + ' zł na gościa';
-    var parts = [a + ' ' + (a === 1 ? 'dorosły' : 'dorosłych') + ' × ' + price + ' zł'];
-    if (k) parts.push(k + ' ' + (k === 1 ? 'dziecko' : 'dzieci') + ' × ' + fmt(half, half % 1 ? 2 : 0) + ' zł');
-    if (alk) parts.push('korkowe ' + fmt(alk) + ' zł');
-    if (czas) parts.push('dodatkowa godzina ' + czas + ' zł');
-    $('wynik-opis').textContent = parts.join(' + ');
-    state = {pakiet: pkg.value, dorosli: a, dzieci: k, total: total, alk: !!alk, czas: !!czas};
+    var a = clamp(adults), k = clamp(kids), f = clamp(ff), d = clamp(des);
+    var per = (zupa.checked ? 22 : 0) + (+danie.value) + (sal.checked ? 18 : 0) + f * 9 + d * 10;
+    var total = a * per + k * 29;
+    $('wynik').textContent = fmt(total) + ' zł';
+    $('wynik-os').textContent = fmt(per) + ' zł netto na osobę dorosłą';
+    $('wynik-opis').textContent = a + ' ' + (a === 1 ? 'osoba dorosła' : 'dorosłych') + ' × ' + fmt(per) + ' zł' + (k ? ' + ' + k + ' ' + (k === 1 ? 'dziecko' : 'dzieci') + ' × 29 zł' : '');
+    var low = [];
+    if (f && a * f < 10) low.push('finger food');
+    if (d && a * d < 10) low.push('deserów');
+    var warn = $('wynik-min'); warn.hidden = !low.length;
+    if (low.length) warn.textContent = 'Minimum to 10 szt. z danego rodzaju: zwiększcie liczbę ' + low.join(' i ') + '.';
+    var items = [];
+    if (zupa.checked) items.push('zupa');
+    if (+danie.value) items.push(danie.options[danie.selectedIndex].text.split(' (')[0]);
+    if (sal.checked) items.push('sałatka');
+    if (f) items.push(f + ' szt. finger food');
+    if (d) items.push(d + ' ' + (d === 1 ? 'deser' : 'desery'));
+    state = {a: a, k: k, per: per, total: total, items: items};
   }
   calc.addEventListener('change', update);
-  [adults, kids].forEach(function(el){ el.addEventListener('input', function(){ if (el.value !== '') update(); }); });
+  calc.querySelectorAll('input[type=number]').forEach(function(el){ el.addEventListener('input', function(){ if (el.value !== '') update(); }); });
   calc.querySelectorAll('[data-step]').forEach(function(b){
     b.addEventListener('click', function(){ var el = $(b.dataset.target); el.value = (parseInt(el.value, 10) || 0) + (+b.dataset.step); update(); });
   });
   update();
   $('calc-send').addEventListener('click', function(){
-    setMode('sala');
-    guests.value = guestsRange(state.dorosli + state.dzieci);
-    var extra = [state.alk ? 'własny alkohol' : '', state.czas ? '+1 godz.' : ''].filter(Boolean).join(', ');
-    setPackageLine('Pakiet: ' + state.pakiet + ' — ' + state.dorosli + ' dorosłych, ' + state.dzieci + ' dzieci' + (extra ? ', ' + extra : '') + ' (kalkulator: ok. ' + fmt(state.total) + ' zł)');
-    track('calculator_send', {pakiet: state.pakiet, kwota: state.total});
+    setMode('catering');
+    if (!sel.value) sel.value = 'Catering okolicznościowy';
+    guests.value = guestsRange(state.a + state.k);
+    setPackageLine('Zestaw: ' + (state.items.join(', ') || 'do ustalenia') + ' — ' + state.a + ' dorosłych' + (state.k ? ', ' + state.k + ' dzieci' : '') + ' (kalkulator: ' + fmt(state.total) + ' zł netto)');
+    track('calculator_send', {kwota: state.total});
   });
 
   // ---------- Wysyłka ----------
@@ -1330,8 +1245,8 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
     body.hidden = true; success.hidden = false;
     $('success-h').textContent = 'Dziękujemy, ' + name + '!';
     $('success-text').textContent = viaMail
-      ? 'Otworzyliśmy program pocztowy z gotową wiadomością — kliknijcie „Wyślij”. Po jej otrzymaniu oddzwonimy z numeru 22 779 40 65 w ciągu 24 godzin.'
-      : 'Oddzwonimy z numeru 22 779 40 65 w ciągu 24 godzin (zapytania z weekendu: w poniedziałek do 12:00). Zapiszcie nasz numer, żeby odebrać.';
+      ? 'Otworzyliśmy program pocztowy z gotową wiadomością — kliknijcie „Wyślij”. Po jej otrzymaniu oddzwonimy z numeru 22 779 40 65.'
+      : 'Oddzwonimy z numeru 22 779 40 65 z wolnymi terminami i propozycją menu. Zapiszcie nasz numer, żeby odebrać.';
     $('success-sum').innerHTML = '';
     rows.forEach(function(r){ var li = document.createElement('li'); li.innerHTML = '<span></span><b></b>'; li.firstChild.textContent = r[0]; li.lastChild.textContent = r[1]; $('success-sum').appendChild(li); });
     var again = $('mail-again'); again.hidden = !viaMail; if (viaMail) again.href = mailto;
@@ -1347,8 +1262,8 @@ svg.i{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
     if (!form.reportValidity()) return;
     var m = mode(), cat = m === 'catering';
     var when = (!flex.checked && date.value) ? new Date(date.value + 'T12:00').toLocaleDateString('pl-PL', {day:'numeric', month:'long', year:'numeric'}) : 'elastyczny / do ustalenia';
-    var rows = [['Rodzaj', cat ? 'Catering z dowozem' : 'Przyjęcie w sali'], ['Okazja', sel.value], ['Termin', when], [cat ? 'Liczba osób' : 'Liczba gości', guests.value]];
-    if (cat) rows.push(['Dostawa do', place.value]);
+    var rows = [['Rodzaj', cat ? 'Catering' : 'Przyjęcie w sali'], ['Okazja', sel.value], ['Termin', when], [cat ? 'Liczba osób' : 'Liczba gości', guests.value]];
+    if (cat) rows.push(['Miejscowość', place.value]);
     rows.push(['Telefon', tel.value]);
     var lines = rows.map(function(r){ return r[0] + ': ' + r[1]; });
     lines.splice(4 + (cat ? 1 : 0), 0, 'Imię: ' + imie.value);
